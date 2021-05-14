@@ -1,7 +1,8 @@
-import { ActionStatus } from "@/enums/action-status.enum";
+import { ActionStatus } from "src/enums/action-status.enum";
 
 export interface IAction {
-  amount: number;
+  amount?: number;
+  amountNote?: string;
   status: ActionStatus;
   validity: string;
 }
