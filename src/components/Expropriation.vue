@@ -26,11 +26,12 @@
         geführt wird.
       </p>
       <ul v-if="stats">
-        <li v-bind:for="{ year, list } in stats">
-          {{ year }}:
-          <ul v-if="list">
-            bar
-            <li v-bind:for="{ state } in list">{{ state }}</li>
+        <li v-for="{ year, list } in stats" :key="[year, list]">
+          <ul>
+            <b>{{ year }}</b>
+            <li v-for="{ state, actions } in list" :key="[state, actions]">
+              {{ state }}: <i>{{ actions[0].amount + actions[1].amount }}</i>
+            </li>
           </ul>
         </li>
       </ul>
@@ -49,10 +50,6 @@ import { IStats } from "src/interfaces/stats.interface";
 })
 export default class Expropriation extends Vue {
   stats!: IStats[];
-
-  created(): void {
-    this.stats.forEach((stat) => console.log(stat));
-  }
 }
 </script>
 
