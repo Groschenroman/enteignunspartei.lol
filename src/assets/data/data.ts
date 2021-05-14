@@ -1,5 +1,6 @@
 export default {
-  "2020": [
+  "year": "2020",
+  "list": [
     {
       state: "Brandenburg",
       actions: [
