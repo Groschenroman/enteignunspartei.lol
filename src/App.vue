@@ -2,7 +2,7 @@
   <Header />
   <main>
     <Hero />
-    <Expropriation />
+    <Expropriation :statistics="statistics" />
     <Analysis />
     <Demands />
   </main>
@@ -18,6 +18,8 @@ import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 
+import { default as data } from "./assets/data/data";
+
 @Options({
   components: {
     Header,
@@ -28,7 +30,13 @@ import Hero from "./components/Hero.vue";
     Footer,
   },
 })
-export default class App extends Vue {}
+export default class App extends Vue {
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  statistics!: any;
+  created(): void {
+    this.statistics = data;
+  }
+}
 </script>
 
 <style></style>
