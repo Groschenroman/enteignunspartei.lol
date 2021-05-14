@@ -14,7 +14,7 @@
         mb-8
       "
     >
-      Wir sehen, was wir ernten
+      Wir ernten, was wir sehen
     </h3>
     <div class="max-w-max xl:max-w-xl mx-auto px-5 grid grid-cols-2 gap-4">
       <p>
