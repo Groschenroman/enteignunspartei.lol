@@ -25,25 +25,34 @@
         1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
         geführt wird.
       </p>
-      <p>
-        {{ statistics }}
-      </p>
+      <ul v-if="stats">
+        <li v-bind:for="{ year, list } in stats">
+          {{ year }}:
+          <ul v-if="list">
+            bar
+            <li v-bind:for="{ state } in list">{{ state }}</li>
+          </ul>
+        </li>
+      </ul>
     </div>
   </section>
 </template>
 
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
-import { IStatistics } from "@/interfaces/statistics.interface";
+import { IStats } from "src/interfaces/stats.interface";
 
 @Options({
   props: {
-    statistics: Object,
+    stats: Array,
   },
 })
 export default class Expropriation extends Vue {
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  statistics!: IStatistics;
+  stats!: IStats[];
+
+  created(): void {
+    this.stats.forEach((stat) => console.log(stat));
+  }
 }
 </script>
 
