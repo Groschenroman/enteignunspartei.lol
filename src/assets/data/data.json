@@ -1,6 +1,177 @@
 {
   "stats": [
     {
+      "year": "2018",
+      "list": [
+        {
+          "state": "Brandenburg",
+          "actions": [
+            {
+              "amount": 19,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Berlin",
+          "actions": [
+            {
+              "amount": 3,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ],
+          "affected": ["A 113", "A 100"]
+        },
+        {
+          "state": "Bremen",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Hamburg",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Niedersachsen",
+          "actions": [
+            {
+              "amount": 32,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Saarland",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Sachsen",
+          "actions": [
+            {
+              "amount": 61,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "state": "Thüringen",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2019",
+      "list": [
+        {
+          "state": "Brandenburg",
+          "actions": [
+            {
+              "amount": 22,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Hessen",
+          "actions": [
+            {
+              "amount": 3,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Mecklenburg-Vorpommern",
+          "actions": [
+            {
+              "amount": 1,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Niedersachsen",
+          "actions": [
+            {
+              "amount": 7,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Nordrhein-Westfalen",
+          "actions": [
+            {
+              "amount": 19,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Sachsen",
+          "actions": [
+            {
+              "amount": 26,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Sachsen-Anhalt",
+          "actions": [
+            {
+              "amount": 29,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "state": "Schleswig-Holstein",
+          "actions": [
+            {
+              "amount": 5,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "year": "2020",
       "list": [
         {
