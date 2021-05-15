@@ -31,7 +31,9 @@
             <b>{{ year }}</b>
             <li v-for="{ state, actions } in list" :key="[state, actions]">
               {{ state }}:
-              <i>{{ actions[0].amount + actions[1].amount }}</i>
+              <i>{{
+                actions[0].amount + (actions[1] ? actions[1].amount : 0)
+              }}</i>
             </li>
           </ul>
           insgesamt: <i>{{ actionsTotal }}</i>
