@@ -30,9 +30,11 @@
           <ul>
             <b>{{ year }}</b>
             <li v-for="{ state, actions } in list" :key="[state, actions]">
-              {{ state }}: <i>{{ actions[0].amount + actions[1].amount }}</i>
+              {{ state }}:
+              <i>{{ actions[0].amount + actions[1].amount }}</i>
             </li>
           </ul>
+          insgesamt: <i>{{ actionsTotal }}</i>
         </li>
       </ul>
     </div>
@@ -42,6 +44,8 @@
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
 import { IStats } from "src/interfaces/stats.interface";
+import { IStatsItem } from "src/interfaces/stats-item.interface";
+import { IAction } from "src/interfaces/action.interface";
 
 @Options({
   props: {
@@ -50,6 +54,16 @@ import { IStats } from "src/interfaces/stats.interface";
 })
 export default class Expropriation extends Vue {
   stats!: IStats[];
+
+  get actionsTotal(): number {
+    return this.stats.map((stat: IStats) =>
+      stat.list
+        .flatMap((item: IStatsItem) => item.actions)
+        .filter((action: IAction) => action.status !== "planned")
+        .flatMap((action: IAction) => action.amount || 0)
+        .reduce((accumulator, amount) => accumulator + amount)
+    )[0];
+  }
 }
 </script>
 
