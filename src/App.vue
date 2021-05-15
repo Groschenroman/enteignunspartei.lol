@@ -11,6 +11,7 @@
 
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
+
 import Analysis from "./components/Analysis.vue";
 import Demands from "./components/Demands.vue";
 import Expropriation from "./components/Expropriation.vue";

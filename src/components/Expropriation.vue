@@ -24,7 +24,9 @@
         dabei Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit
         1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
         geführt wird.
+        <br />
       </p>
+      <div></div>
       <ul v-if="stats">
         <li v-for="{ year, list } in stats" :key="[year, list]">
           <ul>
@@ -39,12 +41,23 @@
           insgesamt: <i>{{ actionsTotal }}</i>
         </li>
       </ul>
+      <div id="map" class="h-full"></div>
     </div>
   </section>
 </template>
 
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
+
+import Map from "ol/Map";
+import View from "ol/View";
+import { defaults as defaultControls, ScaleLine } from "ol/control";
+import { Tile as TileLayer, Vector as VectorLayer } from "ol/layer";
+import { OSM, Vector as VectorSource } from "ol/source";
+import XYZSource from "ol/source/XYZ";
+import { fromLonLat } from "ol/proj";
+import "ol/ol.css";
+
 import { IStats } from "src/interfaces/stats.interface";
 import { IStatsItem } from "src/interfaces/stats-item.interface";
 import { IAction } from "src/interfaces/action.interface";
@@ -56,6 +69,45 @@ import { IAction } from "src/interfaces/action.interface";
 })
 export default class Expropriation extends Vue {
   stats!: IStats[];
+  map = new Map({});
+
+  mounted(): void {
+    this.initMap();
+  }
+
+  initMap(): void {
+    const mapCenter = [10, 51]; // Germany
+    // create vector layer
+    const source = new VectorSource();
+    const vector = new VectorLayer({
+      source,
+    });
+    // create title layer
+    const raster = new TileLayer({
+      // source: new OSM(),
+      source: new XYZSource({
+        url: "https://stamen-tiles.a.ssl.fastly.net/toner/{z}/{x}/{y}.png",
+        attributions: [
+          "Map tiles by <a href='http://stamen.com' class='text-blue-900 underline hover:no-underline'>Stamen Design</a>, under <a href='http://creativecommons.org/licenses/by/3.0' class='text-blue-900 underline hover:no-underline'>CC BY 3.0</a>. <br />Data by <a href='http://openstreetmap.org' class='text-blue-900 underline hover:no-underline'>OpenStreetMap</a>, under <a href='http://www.openstreetmap.org/copyright' class='text-blue-900 underline hover:no-underline'>ODbL</a>.",
+        ],
+      }),
+    });
+    // create map with 2 layer
+    this.map = new Map({
+      controls: defaultControls().extend([
+        new ScaleLine({
+          units: "degrees",
+        }),
+      ]),
+      target: "map",
+      layers: [raster, vector],
+      view: new View({
+        projection: "EPSG:3857",
+        center: fromLonLat(mapCenter),
+        zoom: 6,
+      }),
+    });
+  }
 
   get actionsTotal(): number {
     return this.stats.map((stat: IStats) =>
