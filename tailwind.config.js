@@ -7,6 +7,7 @@ module.exports = {
         "md-down": { max: "768px" },
         lg: "900px",
         "lg-down": { min: "0px", max: "900px" },
+        "2lg": "1024px",
       },
       colors: {
         primary: "#F7A600",
@@ -16,7 +17,11 @@ module.exports = {
         chivo: "Chivo, sans-serif",
       },
       maxWidth: {
+        "2xs": "17.5rem", // 280px
         xl: "1216px",
+      },
+      zIndex: {
+        "-10": "-10",
       },
     },
   },
