@@ -1,9 +1,10 @@
 <template>
   <section class="text-white w-screen h-screen bg-cover bg-fixed">
-    <div class="h-full mx-auto px-5 flex flex-col justify-center headlines">
-      <h1
+    <h1 class="h-full mx-auto px-5 flex flex-col justify-center headlines">
+      <span
         :class="{ animate: isMounted }"
         class="
+          block
           max-w-max
           text-4xl
           md:text-6xl
@@ -16,14 +17,16 @@
           md:mx-0
           px-3
           py-2
+          title
         "
       >
         Auf Enteignung<br />
         kann Deutschland nicht bauen.
-      </h1>
-      <h2
+      </span>
+      <span
         :class="{ animate: isMounted }"
         class="
+          block
           max-w-max
           text-4xl
           md:text-6xl
@@ -37,11 +40,12 @@
           px-3
           py-2
           mt-3
+          sub-title
         "
       >
         Hören wir als CDU damit auf.
-      </h2>
-    </div>
+      </span>
+    </h1>
   </section>
 </template>
 
@@ -86,20 +90,20 @@ section {
     @apply max-w-xl;
   }
 }
-h1,
-h2 {
+.title,
+.sub-title {
   transform: translateY(100%);
   @apply opacity-0;
 }
-h1.animate,
-h2.animate {
+.title.animate,
+.sub-title.animate {
   animation: fadeInUp 800ms ease-in-out forwards;
 }
-h2.animate {
+.sub-title.animate {
   animation-delay: 0.6s;
 }
-h1::after,
-h2::after {
+.title::after,
+.sub-title::after {
   content: "";
   @apply absolute;
   @apply bg-contain;
@@ -111,10 +115,10 @@ h2::after {
   @apply w-12;
   @apply -z-10;
 }
-h1::after {
+.title::after {
   background: url("../assets/img/bevel-turquoise-r.svg") no-repeat;
 }
-h2::after {
+.sub-title::after {
   background: url("../assets/img/bevel-yellow-r.svg") no-repeat;
 }
 </style>
