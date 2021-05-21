@@ -1,6 +1,6 @@
 <template>
   <section id="enteignungen" class="w-screen bg-white py-12">
-    <h3
+    <h2
       class="
         max-w-max
         xl:max-w-xl
@@ -15,11 +15,120 @@
       "
     >
       Eigentum verpflichtet – zum Schutz desselben
-    </h3>
+    </h2>
     <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
-      <ul v-if="statistics" class="grid grid-cols-4 gap-4">
+      <p class="mb-10">
+        <strong
+          >Seit Jahren steigen die Zahlen der Enteignungen bundesweit</strong
+        >. Es handelt sich dabei fast ausschließlich um Verfahren im
+        Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
+        dafür bilden maßgeblich zwei Gesetze.
+      </p>
+      <article class="flex items-stretch mb-4">
+        <header>
+          <div
+            class="
+              bg-primary
+              mr-6
+              bg-contain bg-no-repeat bg-right-top
+              gesetze-icon
+            "
+          >
+            <i class="fa fa-book"></i>
+          </div>
+        </header>
+        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+          <blockquote>
+            <span class="block font-semibold text-2xl leading-none mb-3">
+              <b>Artikel 14</b> Grundgesetz
+            </span>
+            <ol class="ml-4 list-decimal">
+              <li>
+                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
+                Schranken werden durch die Gesetze bestimmt.
+              </li>
+              <li>
+                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
+                Allgemeinheit dienen.
+              </li>
+              <li>
+                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
+                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
+                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
+                Entschädigung ist unter gerechter Abwägung der Interessen der
+                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
+                der Entschädigung steht im Streitfalle der Rechtsweg vor den
+                ordentlichen Gerichten offen.
+              </li>
+            </ol>
+            <cite class="block mt-2 cursor-pointer text-blue-800"
+              ><a
+                href="https://www.gesetze-im-internet.de/gg/art_14.html"
+                target="_blank"
+                >Gesetze im Internet | Bundesamt für Justiz</a
+              ></cite
+            >
+          </blockquote>
+        </main>
+      </article>
+      <article class="flex items-stretch mb-4">
+        <header>
+          <div
+            class="
+              bg-primary
+              mr-6
+              bg-contain bg-no-repeat bg-right-top
+              gesetze-icon
+            "
+          >
+            <i class="fa fa-book"></i>
+          </div>
+        </header>
+        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+          <blockquote>
+            <span class="block font-semibold text-2xl leading-none mb-3">
+              <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
+            </span>
+            <ol class="ml-4 list-decimal">
+              <li>
+                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
+                Schranken werden durch die Gesetze bestimmt.
+              </li>
+              <li>
+                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
+                Allgemeinheit dienen.
+              </li>
+              <li>
+                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
+                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
+                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
+                Entschädigung ist unter gerechter Abwägung der Interessen der
+                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
+                der Entschädigung steht im Streitfalle der Rechtsweg vor den
+                ordentlichen Gerichten offen.
+              </li>
+            </ol>
+            <cite class="block mt-2 cursor-pointer text-blue-800"
+              ><a
+                href="https://www.gesetze-im-internet.de/fstrg/__19.html"
+                target="_blank"
+                >Gesetze im Internet | Bundesamt für Justiz</a
+              ></cite
+            >
+          </blockquote>
+        </main>
+      </article>
+      <p class="mb-10">
+        Laut Angaben des Bundesverkehrsministeriums fanden allein im vergangenen
+        Jahr insgesamt 200 Enteignungsverfahren im Zusammenhang mit dem Bau von
+        Autobahnen und Bundesstraßen statt. Mit 61 Enteignungen war Sachsen
+        dabei Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit
+        1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
+        geführt wird.
+      </p>
+      <ul v-if="states" class="grid grid-cols-4 gap-4">
         <li
-          v-for="{ state, annualActions } in statistics"
+          v-for="{ state, annualActions } in states"
           :key="[state, annualActions]"
         >
           <ul>
@@ -28,10 +137,13 @@
               v-for="{ year, actions } in annualActions"
               :key="[year, actions]"
             >
-              {{ year }}:
-              <i>{{
-                actions[0].amount + (actions[1] ? actions[1].amount : 0)
-              }}</i>
+              <span v-if="year && actions">
+                {{ year }}:
+                <i>{{
+                  actions[0].amount + (actions[1] ? actions[1].amount : 0)
+                }}</i>
+              </span>
+              <span v-else>keine Angaben</span>
             </li>
           </ul>
         </li>
@@ -39,14 +151,6 @@
       <div class="bg-black text-white text-center py-2 px-5 my-4">
         insgesamt: <i>{{ actionsTotal }}</i>
       </div>
-      <p class="mb-10 columns">
-        Laut Angaben des Bundesverkehrsministeriums fanden allein im vergangenen
-        Jahr insgesamt 200 Enteignungsverfahren im Zusammenhang mit dem Bau von
-        Autobahnen und Bundesstraßen statt. Mit 61 Enteignungen war Sachsen
-        dabei Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit
-        1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
-        geführt wird.
-      </p>
       <div id="map"></div>
     </div>
   </section>
@@ -68,17 +172,20 @@ import Map from "ol/Map";
 import View from "ol/View";
 // Custom stuff
 import { IState } from "src/interfaces/state.interface";
-import { IAnnualActions } from "src/interfaces/annual-actions.interface";
+import { IAnnualStateActions } from "src/interfaces/annual-state-actions.interface";
 import { IAction } from "src/interfaces/action.interface";
+import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interface";
 
 @Options({
   props: {
-    statistics: Array,
+    states: Array,
+    annualTotals: Array,
   },
 })
 export default class Expropriation extends Vue {
   // Statistical data
-  statistics!: IState[];
+  states!: IState[];
+  annualTotals!: IAnnualTotalActions[];
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   styleCache = {} as { [key: string]: any };
 
@@ -150,16 +257,27 @@ export default class Expropriation extends Vue {
   }
 
   public get actionsTotal(): number {
-    const stats = this.statistics.map((state: IState) =>
-      state.annualActions.map((item: IAnnualActions) =>
-        item.actions
-          .filter((action: IAction) => action.status !== "planned")
-          .flatMap((action: IAction) => action.amount || 0)
-          .reduce((accumulator, amount) => accumulator + amount)
+    const actionsLastYear = this.states
+      .map((state: IState) => {
+        return state.annualActions.filter(
+          (annualAction: IAnnualStateActions) => {
+            return annualAction.year === 2020;
+          }
+        );
+      })
+      .flat(2)
+      .flatMap((stateActions: IAnnualStateActions) =>
+        stateActions.actions.filter(
+          (action: IAction) => action.status !== "planned"
+        )
       )
-    );
-    const totals = stats.flat(2);
-    return totals[0];
+      .reduce((accumulator: number, currentValue: IAction): number => {
+        if (currentValue && currentValue?.amount > 0) {
+          accumulator += currentValue?.amount;
+        }
+        return accumulator || 0;
+      }, 0);
+    return actionsLastYear;
   }
 
   protected getFeatureStyle(feature: FeatureLike, sel = null): Style[] {
@@ -237,6 +355,14 @@ export default class Expropriation extends Vue {
 </script>
 
 <style scoped>
+.gesetze-icon {
+  background-image: url("../assets/img/bevel-white-l.svg");
+  font-size: 40px;
+  line-height: 1;
+  padding: 20px 30px 20px 20px;
+  width: 85px;
+  height: 81px;
+}
 #map {
   height: 80vh;
   min-height: 400px;

@@ -1,10 +1,10 @@
 {
-  "stats": [
+  "states": [
     {
       "state": "Baden-Württemberg",
       "annualActions": [
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 12,
@@ -45,7 +45,7 @@
       "state": "Bayern",
       "annualActions": [
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 16,
@@ -86,7 +86,7 @@
       "state": "Berlin",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 3,
@@ -97,7 +97,7 @@
           "affected": ["A 113", "A 100"]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 3,
@@ -128,7 +128,7 @@
       "state": "Brandenburg",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 19,
@@ -138,7 +138,7 @@
           ]
         },
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 22,
@@ -148,7 +148,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 18,
@@ -191,7 +191,7 @@
       "state": "Bremen",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 0,
@@ -201,7 +201,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 0,
@@ -232,7 +232,7 @@
       "state": "Hamburg",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 0,
@@ -242,7 +242,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 0,
@@ -272,7 +272,7 @@
       "state": "Hessen",
       "annualActions": [
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 3,
@@ -282,7 +282,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 1,
@@ -313,7 +313,7 @@
       "state": "Mecklenburg-Vorpommern",
       "annualActions": [
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 1,
@@ -323,7 +323,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 0,
@@ -354,7 +354,7 @@
       "state": "Niedersachsen",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 32,
@@ -364,7 +364,7 @@
           ]
         },
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 7,
@@ -374,7 +374,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 6,
@@ -406,7 +406,7 @@
       "state": "Nordrhein-Westfalen",
       "annualActions": [
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 19,
@@ -416,7 +416,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 12,
@@ -447,7 +447,7 @@
       "state": "Rheinland-Pfalz",
       "annualActions": [
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 5,
@@ -478,7 +478,7 @@
       "state": "Saarland",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 0,
@@ -488,7 +488,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 1,
@@ -519,7 +519,7 @@
       "state": "Sachsen",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 61,
@@ -529,7 +529,7 @@
           ]
         },
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 26,
@@ -539,7 +539,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 23,
@@ -583,7 +583,7 @@
       "state": "Sachsen-Anhalt",
       "annualActions": [
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 29,
@@ -593,7 +593,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 28,
@@ -624,7 +624,7 @@
       "state": "Schleswig-Holstein",
       "annualActions": [
         {
-          "year": "2019",
+          "year": 2019,
           "actions": [
             {
               "amount": 5,
@@ -634,7 +634,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 11,
@@ -666,7 +666,7 @@
       "state": "Thüringen",
       "annualActions": [
         {
-          "year": "2018",
+          "year": 2018,
           "actions": [
             {
               "amount": 0,
@@ -676,7 +676,7 @@
           ]
         },
         {
-          "year": "2020",
+          "year": 2020,
           "actions": [
             {
               "amount": 6,
@@ -702,6 +702,80 @@
           "affected": ["A 71", "B88"]
         }
       ]
+    }
+  ],
+  "annualTotals": [
+    {
+      "year": 2009,
+      "total": 108,
+      "finished": 41,
+      "ongoing": 67
+    },
+    {
+      "year": 2010,
+      "total": 113,
+      "finished": 34,
+      "ongoing": 79
+    },
+    {
+      "year": 2011,
+      "total": 150,
+      "finished": 52,
+      "ongoing": 98
+    },
+    {
+      "year": 2012,
+      "total": 134,
+      "finished": 43,
+      "ongoing": 91
+    },
+    {
+      "year": 2013,
+      "total": 146,
+      "finished": 50,
+      "ongoing": 96
+    },
+    {
+      "year": 2014,
+      "total": 135,
+      "finished": 43,
+      "ongoing": 92
+    },
+    {
+      "year": 2015,
+      "total": 159,
+      "finished": 50,
+      "ongoing": 109
+    },
+    {
+      "year": 2016,
+      "total": 150,
+      "finished": 49,
+      "ongoing": 101
+    },
+    {
+      "year": 2017,
+      "total": 136,
+      "finished": 28,
+      "ongoing": 108
+    },
+    {
+      "year": 2018,
+      "total": 128,
+      "finished": 24,
+      "ongoing": 104
+    },
+    {
+      "year": 2019,
+      "total": 135,
+      "finished": 27,
+      "ongoing": 108
+    },
+    {
+      "year": 2020,
+      "total": 185,
+      "finished": 21,
+      "ongoing": 164
     }
   ]
 }

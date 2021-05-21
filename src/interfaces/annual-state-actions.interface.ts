@@ -1,7 +1,7 @@
 import { IAction } from "./action.interface";
 
-export interface IAnnualActions {
-  year: string;
+export interface IAnnualStateActions {
+  year: number;
   actions: IAction[];
   affected: string[];
 }

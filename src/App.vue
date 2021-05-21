@@ -2,7 +2,7 @@
   <Header />
   <main>
     <Hero />
-    <Expropriation :statistics="statistics" />
+    <Expropriation :states="states" :annualTotals="annualTotals" />
     <Analysis />
     <Demands />
   </main>
@@ -20,7 +20,9 @@ import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 
 import * as data from "./assets/data/data.json";
+import { IDb } from "./interfaces/db.interface";
 import { IState } from "./interfaces/state.interface";
+import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface";
 
 @Options({
   components: {
@@ -33,10 +35,13 @@ import { IState } from "./interfaces/state.interface";
   },
 })
 export default class App extends Vue {
-  statistics!: IState[];
+  states!: IState[];
+  annualTotals!: IAnnualTotalActions[];
 
   created(): void {
-    this.statistics = data.stats as IState[];
+    const { states, annualTotals } = data as IDb;
+    this.states = states;
+    this.annualTotals = annualTotals;
   }
 }
 </script>
