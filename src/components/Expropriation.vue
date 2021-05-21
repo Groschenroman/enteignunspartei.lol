@@ -17,116 +17,25 @@
       Eigentum verpflichtet – zum Schutz desselben
     </h2>
     <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
-      <p class="mb-10">
+      <p class="mb-4">
         <strong
-          >Seit Jahren steigen die Zahlen der Enteignungen bundesweit</strong
-        >. Es handelt sich dabei fast ausschließlich um Verfahren im
-        Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
-        dafür bilden maßgeblich zwei Gesetze.
+          >Seit Jahren steigt die Zahl der Enteignungen in Deutschland</strong
+        >. Allein in den letzten 10 Jahren fanden bundesweit im Schnitt XX
+        Enteignungsverfahren statt. Während immer weniger Verfahren beendet
+        werden können, im Zusammenhang mit dem Bau von Autobahnen und
+        Bundesstraßen statt. Mit 61 Enteignungen war Sachsen dabei
+        Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit 1990 von
+        unserer Partei mit Wirtschaftskompetenz und Sachverstand geführt wird.
       </p>
-      <article class="flex items-stretch mb-4">
-        <header>
-          <div
-            class="
-              bg-primary
-              mr-6
-              bg-contain bg-no-repeat bg-right-top
-              gesetze-icon
-            "
-          >
-            <i class="fa fa-book"></i>
-          </div>
-        </header>
-        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
-          <blockquote>
-            <span class="block font-semibold text-2xl leading-none mb-3">
-              <b>Artikel 14</b> Grundgesetz
-            </span>
-            <ol class="ml-4 list-decimal">
-              <li>
-                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
-                Schranken werden durch die Gesetze bestimmt.
-              </li>
-              <li>
-                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
-                Allgemeinheit dienen.
-              </li>
-              <li>
-                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
-                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
-                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
-                Entschädigung ist unter gerechter Abwägung der Interessen der
-                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
-                der Entschädigung steht im Streitfalle der Rechtsweg vor den
-                ordentlichen Gerichten offen.
-              </li>
-            </ol>
-            <cite class="block mt-2 cursor-pointer text-blue-800"
-              ><a
-                href="https://www.gesetze-im-internet.de/gg/art_14.html"
-                target="_blank"
-                >Gesetze im Internet | Bundesamt für Justiz</a
-              ></cite
-            >
-          </blockquote>
-        </main>
-      </article>
-      <article class="flex items-stretch mb-4">
-        <header>
-          <div
-            class="
-              bg-primary
-              mr-6
-              bg-contain bg-no-repeat bg-right-top
-              gesetze-icon
-            "
-          >
-            <i class="fa fa-book"></i>
-          </div>
-        </header>
-        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
-          <blockquote>
-            <span class="block font-semibold text-2xl leading-none mb-3">
-              <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
-            </span>
-            <ol class="ml-4 list-decimal">
-              <li>
-                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
-                Schranken werden durch die Gesetze bestimmt.
-              </li>
-              <li>
-                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
-                Allgemeinheit dienen.
-              </li>
-              <li>
-                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
-                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
-                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
-                Entschädigung ist unter gerechter Abwägung der Interessen der
-                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
-                der Entschädigung steht im Streitfalle der Rechtsweg vor den
-                ordentlichen Gerichten offen.
-              </li>
-            </ol>
-            <cite class="block mt-2 cursor-pointer text-blue-800"
-              ><a
-                href="https://www.gesetze-im-internet.de/fstrg/__19.html"
-                target="_blank"
-                >Gesetze im Internet | Bundesamt für Justiz</a
-              ></cite
-            >
-          </blockquote>
-        </main>
-      </article>
-      <p class="mb-10">
-        Laut Angaben des Bundesverkehrsministeriums fanden allein im vergangenen
-        Jahr insgesamt 200 Enteignungsverfahren im Zusammenhang mit dem Bau von
-        Autobahnen und Bundesstraßen statt. Mit 61 Enteignungen war Sachsen
-        dabei Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit
-        1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
-        geführt wird.
-      </p>
-      <ul v-if="states" class="grid grid-cols-4 gap-4">
+      <div
+        id="chart"
+        style="height: 60vh; width: 80vw"
+        class="chart-container"
+      ></div>
+      <span class="mt-3 text-right text-xs text-gray-500">
+        Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
+      </span>
+      <!-- <ul v-if="states" class="grid grid-cols-4 gap-4">
         <li
           v-for="{ state, annualActions } in states"
           :key="[state, annualActions]"
@@ -147,10 +56,7 @@
             </li>
           </ul>
         </li>
-      </ul>
-      <div class="bg-black text-white text-center py-2 px-5 my-4">
-        insgesamt: <i>{{ actionsTotal }}</i>
-      </div>
+      </ul> -->
       <div id="map"></div>
     </div>
   </section>
@@ -158,6 +64,12 @@
 
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
+// Chart
+import {
+  ColumnChart,
+  ColumnChartOptions,
+  BoxSeriesData,
+} from "@toast-ui/chart";
 // OpenLayers
 import "ol/ol.css";
 import { defaults as interactionDefaults } from "ol/interaction";
@@ -166,7 +78,10 @@ import { fromLonLat } from "ol/proj";
 import { Point } from "ol/geom";
 import { Stamen, Vector as VectorSource } from "ol/source";
 import { Tile as TileLayer, Vector as VectorLayer } from "ol/layer";
-import Chart, { Options as ChartOptions } from "ol-ext/style/Chart";
+import {
+  default as MapChart,
+  Options as ChartOptions,
+} from "ol-ext/style/Chart";
 import Feature, { FeatureLike } from "ol/Feature";
 import Map from "ol/Map";
 import View from "ol/View";
@@ -189,9 +104,12 @@ export default class Expropriation extends Vue {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   styleCache = {} as { [key: string]: any };
 
+  // Chart stuff
+  chart!: ColumnChart;
+
   // Map stuff
   mapCenter = [10.4, 51.3]; // Germany
-  // => SWITCH LAT-LON VALUES TO LON-LAT
+  // => TODO: SWITCH LAT-LON VALUES TO LON-LAT
   map!: Map;
 
   vw = Math.max(
@@ -204,56 +122,12 @@ export default class Expropriation extends Vue {
   );
 
   mounted(): void {
+    this.initChart();
     this.initMap();
   }
 
-  initMap(): void {
-    const layer = new TileLayer({
-      source: new Stamen({
-        layer: "toner",
-      }),
-    });
-
-    this.map = new Map({
-      target: "map",
-      // layers: [raster, vector],
-      layers: [layer],
-      view: new View({
-        center: fromLonLat(this.mapCenter),
-        zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
-        maxZoom: 7,
-      }),
-      interactions: interactionDefaults({ mouseWheelZoom: false }),
-    });
-
-    // 30 random features with data: array of 4 values
-    const ext = this.map.getView().calculateExtent(this.map.getSize());
-    const features = [];
-    for (let i = 0; i < 30; ++i) {
-      let n,
-        nb = 0,
-        data = [];
-      for (let k = 0; k < 4; k++) {
-        n = Math.round(8 * Math.random());
-        data.push(n);
-        nb += n;
-      }
-      features[i] = new Feature({
-        geometry: new Point([
-          ext[0] + (ext[2] - ext[0]) * Math.random(),
-          ext[1] + (ext[3] - ext[1]) * Math.random(),
-        ]),
-        data,
-        sum: nb,
-      });
-    }
-    const vector = new VectorLayer({
-      source: new VectorSource({ features }),
-      style: (f) => {
-        return this.getFeatureStyle(f);
-      },
-    });
-    this.map.addLayer(vector);
+  unmounted(): void {
+    this.chart.destroy();
   }
 
   public get actionsTotal(): number {
@@ -315,7 +189,7 @@ export default class Expropriation extends Vue {
       } as ChartOptions;
       style = [
         new Style({
-          image: new Chart(chartOptions),
+          image: new MapChart(chartOptions),
         }),
       ];
 
@@ -351,17 +225,144 @@ export default class Expropriation extends Vue {
     this.styleCache[k] = style;
     return style;
   }
+
+  private initChart(): void {
+    const el = document.getElementById("chart") as HTMLElement;
+    const categories = this.annualTotals?.map(
+      (annualTotal: IAnnualTotalActions) => `${annualTotal.year}`
+    );
+    const finished = {
+      name: "Abgeschlossen",
+      data: this.annualTotals?.map(
+        (annualTotal: IAnnualTotalActions) => annualTotal.finished
+      ),
+    };
+    const ongoing = {
+      name: "Nicht abgeschlossen",
+      data: this.annualTotals?.map(
+        (annualTotal: IAnnualTotalActions) => annualTotal.ongoing
+      ),
+    };
+    const series = [finished, ongoing];
+    const data = {
+      categories,
+      series,
+    } as BoxSeriesData;
+    const options = {
+      chart: {
+        title: "Enteignungen in Deutschland von 2009 bis 2020",
+        width: "auto",
+        height: "auto",
+      },
+      series: {
+        stack: {
+          type: "normal",
+        },
+        dataLabels: {
+          visible: true,
+          formatter: (value) => `${value}`,
+          anchor: "center",
+          stackTotal: {
+            visible: true,
+            formatter: (value) => `Gesamt ${value}`,
+          },
+        },
+      },
+      responsive: {
+        animation: {
+          duration: 600,
+        },
+        rules: [
+          {
+            condition: ({ width: w }) => {
+              return w <= 1200;
+            },
+            options: {
+              legend: {
+                align: "bottom",
+              },
+            },
+          },
+          {
+            condition: ({ width: w }) => {
+              return w <= 640;
+            },
+            options: {
+              legend: {
+                visible: false,
+              },
+              exportMenu: {
+                visible: false,
+              },
+            },
+          },
+        ],
+      },
+      usageStatistics: false,
+    } as ColumnChartOptions;
+    this.chart = new ColumnChart({ el, data, options });
+  }
+
+  private initMap(): void {
+    const layer = new TileLayer({
+      source: new Stamen({
+        layer: "toner",
+      }),
+    });
+
+    this.map = new Map({
+      target: "map",
+      // layers: [raster, vector],
+      layers: [layer],
+      view: new View({
+        center: fromLonLat(this.mapCenter),
+        zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
+        maxZoom: 7,
+      }),
+      interactions: interactionDefaults({ mouseWheelZoom: false }),
+    });
+
+    // 30 random features with data: array of 4 values
+    const ext = this.map.getView().calculateExtent(this.map.getSize());
+    const features = [];
+    for (let i = 0; i < 30; ++i) {
+      let n,
+        nb = 0,
+        data = [];
+      for (let k = 0; k < 4; k++) {
+        n = Math.round(8 * Math.random());
+        data.push(n);
+        nb += n;
+      }
+      features[i] = new Feature({
+        geometry: new Point([
+          ext[0] + (ext[2] - ext[0]) * Math.random(),
+          ext[1] + (ext[3] - ext[1]) * Math.random(),
+        ]),
+        data,
+        sum: nb,
+      });
+    }
+    const vector = new VectorLayer({
+      source: new VectorSource({ features }),
+      style: (f) => {
+        return this.getFeatureStyle(f);
+      },
+    });
+    this.map.addLayer(vector);
+  }
 }
 </script>
 
 <style scoped>
-.gesetze-icon {
-  background-image: url("../assets/img/bevel-white-l.svg");
-  font-size: 40px;
-  line-height: 1;
-  padding: 20px 30px 20px 20px;
-  width: 85px;
-  height: 81px;
+.chart-container {
+  @apply max-w-6xl;
+  @apply mx-auto;
+}
+th,
+td {
+  @apply py-2;
+  @apply px-4;
 }
 #map {
   height: 80vh;

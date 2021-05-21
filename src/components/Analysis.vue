@@ -35,41 +35,109 @@
         durch den Grunewald zogen und Parolen riefen wie: "Wir enteignen euch
         alle!"
       </p>
-      <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Beatae,
-        corrupti praesentium, dicta ullam natus molestiae cumque sunt odit harum
-        ex repellat eius nihil consequuntur eveniet. Nulla soluta quae maiores
-        a. Quo assumenda eum minus quaerat voluptatum. Fugit eum officia facilis
-        minima alias. Suscipit incidunt saepe corporis itaque enim modi velit,
-        quaerat dolorem pariatur totam error aliquid odio, vitae aut? Quo.
-        Asperiores doloribus quis ducimus nobis aspernatur et reprehenderit
-        nesciunt omnis soluta nulla animi esse repellendus dolore, commodi
-        molestiae iusto, eaque aut explicabo nam tenetur error optio odio
-        recusandae? Dolore, alias. Dolore soluta nobis pariatur odio maxime
-        officiis quidem, cumque eligendi quas quod necessitatibus iste molestias
-        tempore reprehenderit unde, totam aliquid vitae, perspiciatis animi
-        reiciendis maiores? Aut recusandae explicabo sapiente aperiam. Modi
-        corporis praesentium quisquam dicta reprehenderit totam sunt alias aut
-        fugit assumenda aliquid natus et excepturi vero consectetur aspernatur
-        quos, eius voluptatum, necessitatibus ab? Nostrum vel molestias ea odio
-        pariatur? Quos aliquam beatae labore repellendus, aperiam laborum libero
-        rem error earum at blanditiis nam atque numquam itaque molestiae, illum
-        cupiditate corrupti, sit minus! Libero porro quos dignissimos mollitia
-        laborum unde. Dolore ullam corporis iusto velit labore quidem, magni
-        reiciendis at culpa minus reprehenderit, voluptatibus qui aliquam
-        exercitationem eaque facere odio impedit debitis non, incidunt libero
-        rerum ad esse quis! Dicta? Repudiandae fugiat officiis voluptatem
-        tempora eligendi totam cumque. Voluptatum enim ab animi eum, ipsum
-        excepturi nemo quae libero. Dignissimos corrupti quod amet et nostrum
-        quis fuga similique aspernatur pariatur quae. Corporis expedita
-        exercitationem porro consequatur quo sit asperiores rem optio itaque
-        architecto? Possimus sequi cupiditate aut quasi, praesentium eius. Quos
-        molestias minima quibusdam consequuntur cumque animi natus! Sit, nam
-        odio? Eos delectus sed adipisci cumque rem dolorum quisquam. Odio itaque
-        minima quas numquam consequuntur voluptatum magni, recusandae error
-        dolore commodi similique. Debitis dolores et perspiciatis exercitationem
-        esse iste, doloremque provident.
+    </div>
+    <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
+      <p class="mb-10">
+        <strong
+          >Seit Jahren steigen die Zahlen der Enteignungen bundesweit</strong
+        >. Es handelt sich dabei fast ausschließlich um Verfahren im
+        Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
+        dafür bilden maßgeblich zwei Gesetze.
       </p>
+      <article class="flex items-stretch mb-4">
+        <header>
+          <div
+            class="
+              bg-primary
+              mr-6
+              bg-contain bg-no-repeat bg-right-top
+              gesetze-icon
+            "
+          >
+            <i class="fa fa-book"></i>
+          </div>
+        </header>
+        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+          <blockquote>
+            <span class="block font-semibold text-2xl leading-none mb-3">
+              <b>Artikel 14</b> Grundgesetz
+            </span>
+            <ol class="ml-4 list-decimal">
+              <li>
+                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
+                Schranken werden durch die Gesetze bestimmt.
+              </li>
+              <li>
+                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
+                Allgemeinheit dienen.
+              </li>
+              <li>
+                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
+                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
+                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
+                Entschädigung ist unter gerechter Abwägung der Interessen der
+                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
+                der Entschädigung steht im Streitfalle der Rechtsweg vor den
+                ordentlichen Gerichten offen.
+              </li>
+            </ol>
+            <cite class="block mt-2 cursor-pointer text-blue-800"
+              ><a
+                href="https://www.gesetze-im-internet.de/gg/art_14.html"
+                target="_blank"
+                >Gesetze im Internet | Bundesamt für Justiz</a
+              ></cite
+            >
+          </blockquote>
+        </main>
+      </article>
+      <article class="flex items-stretch mb-4">
+        <header>
+          <div
+            class="
+              bg-primary
+              mr-6
+              bg-contain bg-no-repeat bg-right-top
+              gesetze-icon
+            "
+          >
+            <i class="fa fa-book"></i>
+          </div>
+        </header>
+        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+          <blockquote>
+            <span class="block font-semibold text-2xl leading-none mb-3">
+              <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
+            </span>
+            <ol class="ml-4 list-decimal">
+              <li>
+                Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
+                Schranken werden durch die Gesetze bestimmt.
+              </li>
+              <li>
+                Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle der
+                Allgemeinheit dienen.
+              </li>
+              <li>
+                Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
+                Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
+                erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
+                Entschädigung ist unter gerechter Abwägung der Interessen der
+                Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
+                der Entschädigung steht im Streitfalle der Rechtsweg vor den
+                ordentlichen Gerichten offen.
+              </li>
+            </ol>
+            <cite class="block mt-2 cursor-pointer text-blue-800"
+              ><a
+                href="https://www.gesetze-im-internet.de/fstrg/__19.html"
+                target="_blank"
+                >Gesetze im Internet | Bundesamt für Justiz</a
+              ></cite
+            >
+          </blockquote>
+        </main>
+      </article>
     </div>
   </section>
 </template>
@@ -87,6 +155,14 @@ export default defineComponent({
 </script>
 
 <style scoped>
+.gesetze-icon {
+  background-image: url("../assets/img/bevel-white-l.svg");
+  font-size: 40px;
+  line-height: 1;
+  padding: 20px 30px 20px 20px;
+  width: 85px;
+  height: 81px;
+}
 .columns {
   columns: 2 50%;
 }

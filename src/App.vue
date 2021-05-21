@@ -40,8 +40,8 @@ export default class App extends Vue {
 
   created(): void {
     const { states, annualTotals } = data as IDb;
-    this.states = states;
-    this.annualTotals = annualTotals;
+    this.states = states ?? [];
+    this.annualTotals = annualTotals ?? [];
   }
 }
 </script>
