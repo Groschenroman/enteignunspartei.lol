@@ -2,7 +2,7 @@
   <Header />
   <main>
     <Hero />
-    <Expropriation :stats="stats" />
+    <Expropriation :statistics="statistics" />
     <Analysis />
     <Demands />
   </main>
@@ -20,7 +20,7 @@ import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 
 import * as data from "./assets/data/data.json";
-import { IStats } from "./interfaces/stats.interface";
+import { IState } from "./interfaces/state.interface";
 
 @Options({
   components: {
@@ -33,10 +33,10 @@ import { IStats } from "./interfaces/stats.interface";
   },
 })
 export default class App extends Vue {
-  stats!: IStats[];
+  statistics!: IState[];
 
   created(): void {
-    this.stats = data.stats as IStats[];
+    this.statistics = data.stats as IState[];
   }
 }
 </script>

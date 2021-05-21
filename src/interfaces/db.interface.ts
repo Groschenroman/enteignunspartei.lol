@@ -1,5 +1,5 @@
-import { IStats } from "./stats.interface";
+import { IState } from "./state.interface";
 
 export interface IDb {
-  stats: IStats[];
+  stats: IState[];
 }

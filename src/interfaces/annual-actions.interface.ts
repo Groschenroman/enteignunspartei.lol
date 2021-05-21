@@ -1,8 +1,7 @@
-import { State } from "src/enums/states.enum";
 import { IAction } from "./action.interface";
 
-export interface IStatsItem {
-  state: State;
+export interface IAnnualActions {
+  year: string;
   actions: IAction[];
   affected: string[];
 }

@@ -1,20 +1,92 @@
 {
   "stats": [
     {
-      "year": "2018",
-      "list": [
+      "state": "Baden-Württemberg",
+      "annualActions": [
         {
-          "state": "Brandenburg",
+          "year": "2020",
           "actions": [
             {
-              "amount": 19,
+              "amount": 12,
               "status": "ongoing",
-              "validity": "Stand 14.05.2019"
+              "validity": "Stand 12.02.2021"
+            },
+            {
+              "amount": 0,
+              "status": "finished",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 4,
+              "status": "new",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 14,
+              "status": "planned",
+              "validity": "für 2021–2024"
             }
+          ],
+          "affected": [
+            "A 6",
+            "A 81",
+            "B28",
+            "B28 neu",
+            "B32",
+            "B34",
+            "B39",
+            "B14/B311",
+            "B463"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "state": "Bayern",
+      "annualActions": [
         {
-          "state": "Berlin",
+          "year": "2020",
+          "actions": [
+            {
+              "amount": 16,
+              "status": "ongoing",
+              "validity": "Stand 12.02.2021"
+            },
+            {
+              "amount": 0,
+              "status": "finished",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 2,
+              "status": "new",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 5,
+              "status": "planned",
+              "validity": "für 2021–2024"
+            }
+          ],
+          "affected": [
+            "A 6",
+            "A 8",
+            "A 94",
+            "B15",
+            "B10",
+            "B299",
+            "B286",
+            "B299/B304",
+            "B27"
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Berlin",
+      "annualActions": [
+        {
+          "year": "2018",
           "actions": [
             {
               "amount": 3,
@@ -25,72 +97,48 @@
           "affected": ["A 113", "A 100"]
         },
         {
-          "state": "Bremen",
+          "year": "2020",
           "actions": [
+            {
+              "amount": 3,
+              "status": "ongoing",
+              "validity": "Stand 12.02.2021"
+            },
             {
               "amount": 0,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
-            }
-          ]
-        },
-        {
-          "state": "Hamburg",
-          "actions": [
+              "status": "finished",
+              "validity": "in 2020"
+            },
             {
               "amount": 0,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
-            }
-          ]
-        },
-        {
-          "state": "Niedersachsen",
-          "actions": [
-            {
-              "amount": 32,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
-            }
-          ]
-        },
-        {
-          "state": "Saarland",
-          "actions": [
+              "status": "new",
+              "validity": "in 2020"
+            },
             {
               "amount": 0,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
+              "status": "planned",
+              "validity": "für 2021–2024"
             }
-          ]
-        },
-        {
-          "state": "Sachsen",
-          "actions": [
-            {
-              "amount": 61,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
-            }
-          ]
-        },
-        {
-          "state": "Thüringen",
-          "actions": [
-            {
-              "amount": 0,
-              "status": "ongoing",
-              "validity": "Stand 14.05.2019"
-            }
-          ]
+          ],
+          "affected": ["A 100", "A 113"]
         }
       ]
     },
     {
-      "year": "2019",
-      "list": [
+      "state": "Brandenburg",
+      "annualActions": [
         {
-          "state": "Brandenburg",
+          "year": "2018",
+          "actions": [
+            {
+              "amount": 19,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
+        },
+        {
+          "year": "2019",
           "actions": [
             {
               "amount": 22,
@@ -100,82 +148,7 @@
           ]
         },
         {
-          "state": "Hessen",
-          "actions": [
-            {
-              "amount": 3,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Mecklenburg-Vorpommern",
-          "actions": [
-            {
-              "amount": 1,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Niedersachsen",
-          "actions": [
-            {
-              "amount": 7,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Nordrhein-Westfalen",
-          "actions": [
-            {
-              "amount": 19,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Sachsen",
-          "actions": [
-            {
-              "amount": 26,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Sachsen-Anhalt",
-          "actions": [
-            {
-              "amount": 29,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        },
-        {
-          "state": "Schleswig-Holstein",
-          "actions": [
-            {
-              "amount": 5,
-              "status": "ongoing",
-              "validity": "Stand 18.02.2020"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "list": [
-        {
-          "state": "Brandenburg",
+          "year": "2020",
           "actions": [
             {
               "amount": 18,
@@ -211,107 +184,24 @@
             "B96a",
             "B101n"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "state": "Bremen",
+      "annualActions": [
         {
-          "state": "Berlin",
+          "year": "2018",
           "actions": [
             {
-              "amount": 3,
+              "amount": 0,
               "status": "ongoing",
-              "validity": "Stand 12.02.2021"
-            },
-            {
-              "amount": 0,
-              "status": "finished",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 0,
-              "status": "new",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 0,
-              "status": "planned",
-              "validity": "für 2021–2024"
+              "validity": "Stand 14.05.2019"
             }
-          ],
-          "affected": ["A 100", "A 113"]
-        },
-        {
-          "state": "Baden-Württemberg",
-          "actions": [
-            {
-              "amount": 12,
-              "status": "ongoing",
-              "validity": "Stand 12.02.2021"
-            },
-            {
-              "amount": 0,
-              "status": "finished",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 4,
-              "status": "new",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 14,
-              "status": "planned",
-              "validity": "für 2021–2024"
-            }
-          ],
-          "affected": [
-            "A 6",
-            "A 81",
-            "B28",
-            "B28 neu",
-            "B32",
-            "B34",
-            "B39",
-            "B14/B311",
-            "B463"
           ]
         },
         {
-          "state": "Bayern",
-          "actions": [
-            {
-              "amount": 16,
-              "status": "ongoing",
-              "validity": "Stand 12.02.2021"
-            },
-            {
-              "amount": 0,
-              "status": "finished",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 2,
-              "status": "new",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 5,
-              "status": "planned",
-              "validity": "für 2021–2024"
-            }
-          ],
-          "affected": [
-            "A 6",
-            "A 8",
-            "A 94",
-            "B15",
-            "B10",
-            "B299",
-            "B286",
-            "B299/B304",
-            "B27"
-          ]
-        },
-        {
-          "state": "Bremen",
+          "year": "2020",
           "actions": [
             {
               "amount": 0,
@@ -334,11 +224,65 @@
               "status": "planned",
               "validity": "für 2021–2024"
             }
-          ],
-          "affected": []
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Hamburg",
+      "annualActions": [
+        {
+          "year": "2018",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
         },
         {
-          "state": "Hessen",
+          "year": "2020",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 12.02.2021"
+            },
+            {
+              "amount": 0,
+              "status": "finished",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 0,
+              "status": "new",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 0,
+              "status": "planned",
+              "validity": "für 2021–2024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "state": "Hessen",
+      "annualActions": [
+        {
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 3,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "year": "2020",
           "actions": [
             {
               "amount": 1,
@@ -362,35 +306,24 @@
             }
           ],
           "affected": ["B49"]
-        },
+        }
+      ]
+    },
+    {
+      "state": "Mecklenburg-Vorpommern",
+      "annualActions": [
         {
-          "state": "Hamburg",
+          "year": "2019",
           "actions": [
             {
-              "amount": 0,
+              "amount": 1,
               "status": "ongoing",
-              "validity": "Stand 12.02.2021"
-            },
-            {
-              "amount": 0,
-              "status": "finished",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 0,
-              "status": "new",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 0,
-              "status": "planned",
-              "validity": "für 2021–2024"
+              "validity": "Stand 18.02.2020"
             }
-          ],
-          "affected": []
+          ]
         },
         {
-          "state": "Mecklenburg-Vorpommern",
+          "year": "2020",
           "actions": [
             {
               "amount": 0,
@@ -414,9 +347,34 @@
             }
           ],
           "affected": ["A 14"]
+        }
+      ]
+    },
+    {
+      "state": "Niedersachsen",
+      "annualActions": [
+        {
+          "year": "2018",
+          "actions": [
+            {
+              "amount": 32,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
         },
         {
-          "state": "Niedersachsen",
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 7,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "year": "2020",
           "actions": [
             {
               "amount": 6,
@@ -441,9 +399,24 @@
             }
           ],
           "affected": ["A 7", "B51", "B211", "B214"]
+        }
+      ]
+    },
+    {
+      "state": "Nordrhein-Westfalen",
+      "annualActions": [
+        {
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 19,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
         },
         {
-          "state": "Nordrhein-Westfalen",
+          "year": "2020",
           "actions": [
             {
               "amount": 12,
@@ -467,9 +440,14 @@
             }
           ],
           "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"]
-        },
+        }
+      ]
+    },
+    {
+      "state": "Rheinland-Pfalz",
+      "annualActions": [
         {
-          "state": "Rheinland-Pfalz",
+          "year": "2020",
           "actions": [
             {
               "amount": 5,
@@ -493,9 +471,24 @@
             }
           ],
           "affected": ["B50/B327", "B50 (neu)", "B420", "B417"]
+        }
+      ]
+    },
+    {
+      "state": "Saarland",
+      "annualActions": [
+        {
+          "year": "2018",
+          "actions": [
+            {
+              "amount": 0,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
         },
         {
-          "state": "Saarland",
+          "year": "2020",
           "actions": [
             {
               "amount": 1,
@@ -519,9 +512,34 @@
             }
           ],
           "affected": ["B423"]
+        }
+      ]
+    },
+    {
+      "state": "Sachsen",
+      "annualActions": [
+        {
+          "year": "2018",
+          "actions": [
+            {
+              "amount": 61,
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
+            }
+          ]
         },
         {
-          "state": "Sachsen",
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 26,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "year": "2020",
           "actions": [
             {
               "amount": 23,
@@ -558,9 +576,65 @@
             "B174",
             "B186"
           ]
+        }
+      ]
+    },
+    {
+      "state": "Sachsen-Anhalt",
+      "annualActions": [
+        {
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 29,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
         },
         {
-          "state": "Schleswig-Holstein",
+          "year": "2020",
+          "actions": [
+            {
+              "amount": 28,
+              "status": "ongoing",
+              "validity": "Stand 12.02.2021"
+            },
+            {
+              "amount": 0,
+              "status": "finished",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 1,
+              "status": "new",
+              "validity": "in 2020"
+            },
+            {
+              "amount": 5,
+              "status": "planned",
+              "validity": "für 2021–2024"
+            }
+          ],
+          "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"]
+        }
+      ]
+    },
+    {
+      "state": "Schleswig-Holstein",
+      "annualActions": [
+        {
+          "year": "2019",
+          "actions": [
+            {
+              "amount": 5,
+              "status": "ongoing",
+              "validity": "Stand 18.02.2020"
+            }
+          ]
+        },
+        {
+          "year": "2020",
           "actions": [
             {
               "amount": 11,
@@ -585,35 +659,24 @@
             }
           ],
           "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"]
-        },
+        }
+      ]
+    },
+    {
+      "state": "Thüringen",
+      "annualActions": [
         {
-          "state": "Sachsen-Anhalt",
+          "year": "2018",
           "actions": [
             {
-              "amount": 28,
-              "status": "ongoing",
-              "validity": "Stand 12.02.2021"
-            },
-            {
               "amount": 0,
-              "status": "finished",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 1,
-              "status": "new",
-              "validity": "in 2020"
-            },
-            {
-              "amount": 5,
-              "status": "planned",
-              "validity": "für 2021–2024"
+              "status": "ongoing",
+              "validity": "Stand 14.05.2019"
             }
-          ],
-          "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"]
+          ]
         },
         {
-          "state": "Thüringen",
+          "year": "2020",
           "actions": [
             {
               "amount": 6,

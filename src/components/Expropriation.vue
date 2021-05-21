@@ -17,6 +17,28 @@
       Eigentum verpflichtet – zum Schutz desselben
     </h3>
     <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
+      <ul v-if="statistics" class="grid grid-cols-4 gap-4">
+        <li
+          v-for="{ state, annualActions } in statistics"
+          :key="[state, annualActions]"
+        >
+          <ul>
+            <b>{{ state }}</b>
+            <li
+              v-for="{ year, actions } in annualActions"
+              :key="[year, actions]"
+            >
+              {{ year }}:
+              <i>{{
+                actions[0].amount + (actions[1] ? actions[1].amount : 0)
+              }}</i>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <div class="bg-black text-white text-center py-2 px-5 my-4">
+        insgesamt: <i>{{ actionsTotal }}</i>
+      </div>
       <p class="mb-10 columns">
         Laut Angaben des Bundesverkehrsministeriums fanden allein im vergangenen
         Jahr insgesamt 200 Enteignungsverfahren im Zusammenhang mit dem Bau von
@@ -25,20 +47,6 @@
         1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
         geführt wird.
       </p>
-      <!-- <ul v-if="stats">
-        <li v-for="{ year, list } in stats" :key="[year, list]">
-          <ul>
-            <b>{{ year }}</b>
-            <li v-for="{ state, actions } in list" :key="[state, actions]">
-              {{ state }}:
-              <i>{{
-                actions[0].amount + (actions[1] ? actions[1].amount : 0)
-              }}</i>
-            </li>
-          </ul>
-          insgesamt: <i>{{ actionsTotal }}</i>
-        </li>
-      </ul> -->
       <div id="map"></div>
     </div>
   </section>
@@ -59,23 +67,24 @@ import Feature, { FeatureLike } from "ol/Feature";
 import Map from "ol/Map";
 import View from "ol/View";
 // Custom stuff
-import { IStats } from "src/interfaces/stats.interface";
-import { IStatsItem } from "src/interfaces/stats-item.interface";
+import { IState } from "src/interfaces/state.interface";
+import { IAnnualActions } from "src/interfaces/annual-actions.interface";
 import { IAction } from "src/interfaces/action.interface";
 
 @Options({
   props: {
-    stats: Array,
+    statistics: Array,
   },
 })
 export default class Expropriation extends Vue {
   // Statistical data
-  stats!: IStats[];
+  statistics!: IState[];
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   styleCache = {} as { [key: string]: any };
 
   // Map stuff
   mapCenter = [10.4, 51.3]; // Germany
+  // => SWITCH LAT-LON VALUES TO LON-LAT
   map!: Map;
 
   vw = Math.max(
@@ -92,30 +101,6 @@ export default class Expropriation extends Vue {
   }
 
   initMap(): void {
-    // const convertedData = this.stats.map((annualStat: IStats) => {
-    //   const { year } = annualStat;
-    //   if (year === "2020") {
-    //     const annualList = annualStat.list.map((item: IStatsItem) => {
-    //       const { state } = item;
-    //       const properties = { ...item };
-    //       const coordinates = [10.4, 49];
-    //       const newFeature = new Feature({
-    //         type: "Feature",
-    //         geometry: new Point(coordinates),
-    //         properties,
-    //         id: state,
-    //       });
-    //       return newFeature;
-    //     });
-    //     console.log(annualList);
-    //   }
-    // }) as unknown;
-    // this.features = convertedData as Feature<Geometry>[];
-    // this.geoJsonObject = {
-    //   type: "FeatureCollection",
-    //   features: this.features,
-    // };
-
     const layer = new TileLayer({
       source: new Stamen({
         layer: "toner",
@@ -165,13 +150,16 @@ export default class Expropriation extends Vue {
   }
 
   public get actionsTotal(): number {
-    return this.stats.map((stat: IStats) =>
-      stat.list
-        .flatMap((item: IStatsItem) => item.actions)
-        .filter((action: IAction) => action.status !== "planned")
-        .flatMap((action: IAction) => action.amount || 0)
-        .reduce((accumulator, amount) => accumulator + amount)
-    )[0];
+    const stats = this.statistics.map((state: IState) =>
+      state.annualActions.map((item: IAnnualActions) =>
+        item.actions
+          .filter((action: IAction) => action.status !== "planned")
+          .flatMap((action: IAction) => action.amount || 0)
+          .reduce((accumulator, amount) => accumulator + amount)
+      )
+    );
+    const totals = stats.flat(2);
+    return totals[0];
   }
 
   protected getFeatureStyle(feature: FeatureLike, sel = null): Style[] {
