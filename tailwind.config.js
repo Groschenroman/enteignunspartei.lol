@@ -28,6 +28,7 @@ module.exports = {
   variants: {
     extend: {
       order: ["responsive"],
+      backgroundColor: ["responsive", "hover", "odd", "even"],
     },
   },
   plugins: [],
