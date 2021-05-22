@@ -81,7 +81,7 @@
                 ordentlichen Gerichten offen.
               </li>
             </ol>
-            <cite class="block mt-2 cursor-pointer text-blue-800"
+            <cite class="block mt-2 cursor-pointer text-secondary"
               ><a
                 href="https://www.gesetze-im-internet.de/gg/art_14.html"
                 target="_blank"
@@ -128,7 +128,7 @@
                 ordentlichen Gerichten offen.
               </li>
             </ol>
-            <cite class="block mt-2 cursor-pointer text-blue-800"
+            <cite class="block mt-2 cursor-pointer text-secondary"
               ><a
                 href="https://www.gesetze-im-internet.de/fstrg/__19.html"
                 target="_blank"

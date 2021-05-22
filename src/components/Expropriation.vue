@@ -1,22 +1,21 @@
 <template>
-  <section id="enteignungen" class="w-screen bg-white py-12">
-    <h2
-      class="
-        max-w-max
-        xl:max-w-xl
-        mx-auto
-        px-5
-        font-black
-        text-3xl
-        leading-9
-        tracking-wide
-        uppercase
-      "
-    >
-      Eigentum verpflichtet – zum Schutz desselben
-    </h2>
-    <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5 mt-8">
-      <p>
+  <section id="enteignungen" class="w-screen bg-white py-16">
+    <div class="max-w-max xl:max-w-xl mx-auto px-5">
+      <h2
+        class="
+          max-w-max
+          xl:max-w-xl
+          mx-auto
+          font-black
+          text-3xl
+          leading-9
+          tracking-wide
+          uppercase
+        "
+      >
+        Eigentum verpflichtet – zum Schutz desselben
+      </h2>
+      <p class="mt-16">
         <strong
           >Seit Jahren steigt die Zahl der Enteignungen in Deutschland.</strong
         >
@@ -28,58 +27,53 @@
         weniger Enteignungsverfahren abgeschlossen, sondern es werden obendrein
         sogar immer mehr solcher Verfahren eröffnet.
       </p>
-      <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-8 px-5">
+      <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
         Enteignungen in Deutschland von 2009 bis 2020
       </h3>
-      <div
-        id="chart"
-        style="height: 70vh; width: 90vw"
-        class="chart-container"
-      ></div>
-      <div class="max-w-6xl mx-auto px-5 text-center text-xs text-gray-500">
+      <div id="chart" style="height: 70vh; width: 90vw"></div>
+      <div class="max-w-6xl mx-auto text-center text-xs text-gray-500">
         Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
         <span class="whitespace-nowrap"
           >(<a
             href="/Antwort-BMVI-Enteignungen-2009-2020.pdf"
             target="_blank"
-            class="text-blue-800 underline hover:no-underline"
+            title="Auflistung des BMVI über Enteignungsverfahren in Deutschland von 2009 bis 2020"
+            class="text-secondary underline hover:no-underline"
             download
             >PDF Download</a
           >)</span
         >
       </div>
-      <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5 mt-8">
-        <p>
-          <strong>Aber es kommt noch dicker.</strong> Die Zahl für das Jahr 2020
-          entsprach dem Stand von Ende Mai und ist daher unvollständig. Eine
-          Anfrage im Haushaltsausschuss des Bundestages lieferte in diesem
-          Frühjahr eine genauere Zahl und schlüsselt die Enteignungsverfahren
-          nach Bundesländern auf. Wir sind erschüttert zu sehen, dass
-        </p>
-      </div>
-      <!-- <ul v-if="states" class="grid grid-cols-4 gap-4">
-        <li
-          v-for="{ state, annualActions } in states"
-          :key="[state, annualActions]"
+      <p class="mt-16">
+        <strong>Aber es kommt noch dicker.</strong> Die Zahl für das Jahr 2020
+        im Diagramm ist auf dem Stand von Ende Mai 2020 und daher noch
+        unvollständig. Eine Anfrage im Haushaltsausschuss des Bundestages
+        lieferte in diesem Frühjahr einen genaueren Wert und schlüsselt die
+        Enteignungsverfahren nach Bundesländern auf. Sowohl diese Daten als auch
+        <a
+          href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
+          target="_blank"
+          title="200 Enteignungen für den Straßenbau | Tagesspiegel"
+          class="text-secondary underline hover:no-underline"
+          >wiederkehrende</a
+        >&nbsp;
+        <a
+          href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
+          target="_blank"
+          title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
+          class="text-secondary underline hover:no-underline"
+          >Presseberichte</a
         >
-          <ul>
-            <b>{{ state }}</b>
-            <li
-              v-for="{ year, actions } in annualActions"
-              :key="[year, actions]"
-            >
-              <span v-if="year && actions">
-                {{ year }}:
-                <i>{{
-                  actions[0].amount + (actions[1] ? actions[1].amount : 0)
-                }}</i>
-              </span>
-              <span v-else>keine Angaben</span>
-            </li>
-          </ul>
-        </li>
-      </ul> -->
-      <div id="map" class="mt-5"></div>
+        zeigen, dass Sachsen im Ländervergleich immer wieder mit Abstand die
+        meisten Enteignungen durchführt. Wir sind erschüttert, dass ausgerechnet
+        ein Bundesland, das seit der Wende von unserer Partei mit Sachverstand
+        und Wirtschaftskompetenz regiert und von den Bürgern dafür verdient
+        gewürdigt wird, in Sachen Enteignung eine so unrühmliche Rolle spielt.
+      </p>
+      <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
+        Enteignungen im Jahr 2020
+      </h3>
+      <div id="map" class="mt-11"></div>
     </div>
   </section>
 </template>
@@ -399,23 +393,14 @@ export default class Expropriation extends Vue {
 </script>
 
 <style scoped>
-.chart-container {
+#chart,
+#map {
   @apply max-w-6xl;
   @apply mx-auto;
 }
-th,
-td {
-  @apply py-2;
-  @apply px-4;
-}
 #map {
+  width: 75vw;
   height: 80vh;
   min-height: 400px;
-}
-@screen md {
-  .columns {
-    columns: auto 2;
-    hyphens: auto;
-  }
 }
 </style>
