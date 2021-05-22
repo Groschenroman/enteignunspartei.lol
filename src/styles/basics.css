@@ -2,3 +2,8 @@ body {
   @apply font-chivo;
   scroll-behavior: smooth;
 }
+
+.underline, hover\:underline {
+  text-decoration-skip: ink;
+  text-decoration-skip-ink: auto;
+}
