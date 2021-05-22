@@ -11,30 +11,52 @@
         leading-9
         tracking-wide
         uppercase
-        mb-8
       "
     >
       Eigentum verpflichtet – zum Schutz desselben
     </h2>
-    <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
-      <p class="mb-4">
+    <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5 mt-8">
+      <p>
         <strong
-          >Seit Jahren steigt die Zahl der Enteignungen in Deutschland</strong
-        >. Allein in den letzten 10 Jahren fanden bundesweit im Schnitt XX
-        Enteignungsverfahren statt. Während immer weniger Verfahren beendet
-        werden können, im Zusammenhang mit dem Bau von Autobahnen und
-        Bundesstraßen statt. Mit 61 Enteignungen war Sachsen dabei
-        Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit 1990 von
-        unserer Partei mit Wirtschaftskompetenz und Sachverstand geführt wird.
+          >Seit Jahren steigt die Zahl der Enteignungen in Deutschland.</strong
+        >
+        Allein in den letzten 11 Jahren fanden bundesweit im Schnitt
+        {{ annualTotalsAverage }}
+        Enteignungsverfahren statt, wie sich den Angaben des
+        Bundesverkehrsministeriums vom August letzten Jahres entnehmen lässt.
+        Zwei Tendenzen sind dabei besonders alarmierend: Nicht nur werden immer
+        weniger Enteignungsverfahren abgeschlossen, sondern es werden obendrein
+        sogar immer mehr solcher Verfahren eröffnet.
       </p>
+      <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-8 px-5">
+        Enteignungen in Deutschland von 2009 bis 2020
+      </h3>
       <div
         id="chart"
-        style="height: 60vh; width: 80vw"
+        style="height: 70vh; width: 90vw"
         class="chart-container"
       ></div>
-      <span class="mt-3 text-right text-xs text-gray-500">
+      <div class="max-w-6xl mx-auto px-5 text-center text-xs text-gray-500">
         Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
-      </span>
+        <span class="whitespace-nowrap"
+          >(<a
+            href="/Antwort-BMVI-Enteignungen-2009-2020.pdf"
+            target="_blank"
+            class="text-blue-800 underline hover:no-underline"
+            download
+            >PDF Download</a
+          >)</span
+        >
+      </div>
+      <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5 mt-8">
+        <p>
+          <strong>Aber es kommt noch dicker.</strong> Die Zahl für das Jahr 2020
+          entsprach dem Stand von Ende Mai und ist daher unvollständig. Eine
+          Anfrage im Haushaltsausschuss des Bundestages lieferte in diesem
+          Frühjahr eine genauere Zahl und schlüsselt die Enteignungsverfahren
+          nach Bundesländern auf. Wir sind erschüttert zu sehen, dass
+        </p>
+      </div>
       <!-- <ul v-if="states" class="grid grid-cols-4 gap-4">
         <li
           v-for="{ state, annualActions } in states"
@@ -57,7 +79,7 @@
           </ul>
         </li>
       </ul> -->
-      <div id="map"></div>
+      <div id="map" class="mt-5"></div>
     </div>
   </section>
 </template>
@@ -152,6 +174,19 @@ export default class Expropriation extends Vue {
         return accumulator || 0;
       }, 0);
     return actionsLastYear;
+  }
+
+  public get annualTotalsAverage(): number {
+    const amount = this.annualTotals?.map(
+      (annualTotal: IAnnualTotalActions) => annualTotal.total
+    ).length;
+    const sum = this.annualTotals?.reduce(
+      (totalsSum: number, currentTotal: IAnnualTotalActions) => {
+        return (totalsSum += currentTotal.total);
+      },
+      0
+    );
+    return Math.floor(sum / amount);
   }
 
   protected getFeatureStyle(feature: FeatureLike, sel = null): Style[] {
@@ -250,7 +285,6 @@ export default class Expropriation extends Vue {
     } as BoxSeriesData;
     const options = {
       chart: {
-        title: "Enteignungen in Deutschland von 2009 bis 2020",
         width: "auto",
         height: "auto",
       },
@@ -288,6 +322,11 @@ export default class Expropriation extends Vue {
               return w <= 640;
             },
             options: {
+              series: {
+                datalabels: {
+                  visible: false,
+                },
+              },
               legend: {
                 visible: false,
               },
@@ -297,6 +336,11 @@ export default class Expropriation extends Vue {
             },
           },
         ],
+      },
+      theme: {
+        series: {
+          colors: ["#00B3CD", "#F7A600"],
+        },
       },
       usageStatistics: false,
     } as ColumnChartOptions;
