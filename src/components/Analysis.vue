@@ -1,6 +1,6 @@
 <template>
-  <section id="einschaetzungen" class="w-screen bg-primary text-white py-12">
-    <h3
+  <section id="einschaetzungen" class="w-screen bg-primary text-white py-16">
+    <h2
       class="
         max-w-max
         xl:max-w-xl
@@ -11,12 +11,13 @@
         leading-9
         tracking-wide
         uppercase
-        mb-8
       "
     >
       Wir ernten, was wir sehen
-    </h3>
-    <div class="max-w-max xl:max-w-xl mx-auto px-5 grid grid-cols-2 gap-4">
+    </h2>
+    <div
+      class="max-w-max xl:max-w-xl mx-auto mt-12 px-5 grid grid-cols-2 gap-4"
+    >
       <p>
         Seit Mitte Februar sammelt die Initiative "Deutsche Wohnen &amp; Co
         enteignen" Unterschriften für ein Volksbegehren. Demnach sollen private
@@ -37,18 +38,19 @@
       </p>
     </div>
     <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
-      <p class="mb-10">
+      <p class="mt-12">
         <strong
           >Seit Jahren steigen die Zahlen der Enteignungen bundesweit</strong
         >. Es handelt sich dabei fast ausschließlich um Verfahren im
         Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
         dafür bilden maßgeblich zwei Gesetze.
       </p>
-      <article class="flex items-stretch mb-4">
+      <article class="flex items-stretch mt-16">
         <header>
           <div
             class="
-              bg-primary
+              bg-white
+              text-black
               mr-6
               bg-contain bg-no-repeat bg-right-top
               gesetze-icon
@@ -57,7 +59,18 @@
             <i class="fa fa-book"></i>
           </div>
         </header>
-        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+        <main
+          class="
+            block
+            w-full
+            bg-gray-300
+            text-gray-600
+            py-6
+            px-8
+            mb-4
+            rounded-sm
+          "
+        >
           <blockquote>
             <span class="block font-semibold text-2xl leading-none mb-3">
               <b>Artikel 14</b> Grundgesetz
@@ -81,7 +94,7 @@
                 ordentlichen Gerichten offen.
               </li>
             </ol>
-            <cite class="block mt-2 cursor-pointer text-secondary"
+            <cite class="block mt-2 cursor-pointer text-blue-900"
               ><a
                 href="https://www.gesetze-im-internet.de/gg/art_14.html"
                 target="_blank"
@@ -91,11 +104,12 @@
           </blockquote>
         </main>
       </article>
-      <article class="flex items-stretch mb-4">
+      <article class="flex items-stretch mt-16">
         <header>
           <div
             class="
-              bg-primary
+              bg-white
+              text-black
               mr-6
               bg-contain bg-no-repeat bg-right-top
               gesetze-icon
@@ -104,7 +118,18 @@
             <i class="fa fa-book"></i>
           </div>
         </header>
-        <main class="block w-full bg-gray-200 py-6 px-8 mb-4 rounded-sm">
+        <main
+          class="
+            block
+            w-full
+            bg-gray-300
+            text-gray-600
+            py-6
+            px-8
+            mb-4
+            rounded-sm
+          "
+        >
           <blockquote>
             <span class="block font-semibold text-2xl leading-none mb-3">
               <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
@@ -128,7 +153,7 @@
                 ordentlichen Gerichten offen.
               </li>
             </ol>
-            <cite class="block mt-2 cursor-pointer text-secondary"
+            <cite class="block mt-2 cursor-pointer text-blue-900"
               ><a
                 href="https://www.gesetze-im-internet.de/fstrg/__19.html"
                 target="_blank"
@@ -156,7 +181,7 @@ export default defineComponent({
 
 <style scoped>
 .gesetze-icon {
-  background-image: url("../assets/img/bevel-white-l.svg");
+  background-image: url("../assets/img/bevel-yellow-l.svg");
   font-size: 40px;
   line-height: 1;
   padding: 20px 30px 20px 20px;
