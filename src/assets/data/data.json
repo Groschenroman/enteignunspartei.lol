@@ -2,6 +2,7 @@
   "states": [
     {
       "state": "Baden-Württemberg",
+      "stateCode": "BW",
       "annualActions": [
         {
           "year": 2020,
@@ -43,6 +44,7 @@
     },
     {
       "state": "Bayern",
+      "stateCode": "BY",
       "annualActions": [
         {
           "year": 2020,
@@ -84,6 +86,7 @@
     },
     {
       "state": "Berlin",
+      "stateCode": "BE",
       "annualActions": [
         {
           "year": 2018,
@@ -126,6 +129,7 @@
     },
     {
       "state": "Brandenburg",
+      "stateCode": "BB",
       "annualActions": [
         {
           "year": 2018,
@@ -189,6 +193,7 @@
     },
     {
       "state": "Bremen",
+      "stateCode": "HB",
       "annualActions": [
         {
           "year": 2018,
@@ -230,6 +235,7 @@
     },
     {
       "state": "Hamburg",
+      "stateCode": "HH",
       "annualActions": [
         {
           "year": 2018,
@@ -270,6 +276,7 @@
     },
     {
       "state": "Hessen",
+      "stateCode": "HE",
       "annualActions": [
         {
           "year": 2019,
@@ -311,6 +318,7 @@
     },
     {
       "state": "Mecklenburg-Vorpommern",
+      "stateCode": "MV",
       "annualActions": [
         {
           "year": 2019,
@@ -352,6 +360,7 @@
     },
     {
       "state": "Niedersachsen",
+      "stateCode": "NI",
       "annualActions": [
         {
           "year": 2018,
@@ -404,6 +413,7 @@
     },
     {
       "state": "Nordrhein-Westfalen",
+      "stateCode": "NW",
       "annualActions": [
         {
           "year": 2019,
@@ -445,6 +455,7 @@
     },
     {
       "state": "Rheinland-Pfalz",
+      "stateCode": "RP",
       "annualActions": [
         {
           "year": 2020,
@@ -476,6 +487,7 @@
     },
     {
       "state": "Saarland",
+      "stateCode": "SL",
       "annualActions": [
         {
           "year": 2018,
@@ -517,6 +529,7 @@
     },
     {
       "state": "Sachsen",
+      "stateCode": "SN",
       "annualActions": [
         {
           "year": 2018,
@@ -581,6 +594,7 @@
     },
     {
       "state": "Sachsen-Anhalt",
+      "stateCode": "ST",
       "annualActions": [
         {
           "year": 2019,
@@ -622,6 +636,7 @@
     },
     {
       "state": "Schleswig-Holstein",
+      "stateCode": "SH",
       "annualActions": [
         {
           "year": 2019,
@@ -664,6 +679,7 @@
     },
     {
       "state": "Thüringen",
+      "stateCode": "TH",
       "annualActions": [
         {
           "year": 2018,
