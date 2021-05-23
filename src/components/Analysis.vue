@@ -46,12 +46,12 @@
         Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
         dafür bilden maßgeblich zwei Gesetze.
       </p>
-      <article class="flex items-stretch mt-16">
-        <header>
+      <article class="flex flex-col md:flex-row items-stretch mt-16">
+        <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
           <div
             class="
               bg-white
-              text-black
+              text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
               gesetze-icon
@@ -59,6 +59,19 @@
           >
             <i class="fa fa-book"></i>
           </div>
+          <h4
+            class="
+              block
+              sm:hidden
+              text-black
+              font-semibold
+              text-2xl
+              leading-none
+              mb-3
+            "
+          >
+            <b>Artikel 14</b> Grundgesetz
+          </h4>
         </header>
         <main
           class="
@@ -73,7 +86,9 @@
           "
         >
           <blockquote>
-            <span class="block font-semibold text-2xl leading-none mb-3">
+            <span
+              class="hidden sm:block font-semibold text-2xl leading-none mb-3"
+            >
               <b>Artikel 14</b> Grundgesetz
             </span>
             <ol class="ml-4 list-decimal">
@@ -105,12 +120,12 @@
           </blockquote>
         </main>
       </article>
-      <article class="flex items-stretch mt-16">
-        <header>
+      <article class="flex flex-col md:flex-row items-stretch mt-16">
+        <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
           <div
             class="
               bg-white
-              text-black
+              text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
               gesetze-icon
@@ -118,6 +133,19 @@
           >
             <i class="fa fa-book"></i>
           </div>
+          <h4
+            class="
+              block
+              sm:hidden
+              text-black
+              font-semibold
+              text-2xl
+              leading-none
+              mb-3
+            "
+          >
+            <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
+          </h4>
         </header>
         <main
           class="
@@ -132,7 +160,17 @@
           "
         >
           <blockquote>
-            <span class="block font-semibold text-2xl leading-none mb-3">
+            <span
+              class="
+                hidden
+                sm:block
+                font-semibold
+                text-2xl
+                leading-tight
+                lg:leading-none
+                mb-3
+              "
+            >
               <b>§ 19 Enteignung</b> Bundesfernstraßengesetz (FStrG)
             </span>
             <ol class="ml-4 list-decimal">
@@ -189,7 +227,7 @@ export default defineComponent({
   width: 85px;
   height: 81px;
 }
-.columns {
-  columns: 2 50%;
+h4 {
+  hyphens: auto;
 }
 </style>
