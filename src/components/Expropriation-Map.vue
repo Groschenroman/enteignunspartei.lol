@@ -3,6 +3,150 @@
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h3>
   <div id="map" class="mt-11"></div>
+  <dl
+    class="
+      max-w-6xl
+      mx-auto
+      mt-12
+      px-5
+      leading-tight
+      flex flex-col
+      xl:flex-row
+      items-center
+    "
+  >
+    <div
+      class="
+        flex flex-col
+        md:flex-row
+        items-center
+        justify-start
+        w-full
+        xl:w-1/2
+      "
+    >
+      <div class="flex justify-start items-center w-full md:w-1/2 xl:w-auto">
+        <dt
+          class="
+            relative
+            text-white
+            select-none
+            w-8
+            h-8
+            mr-3
+            flex
+            items-center
+            color
+            yellow
+          "
+        >
+          Gelb
+        </dt>
+        <dd class="sm:mr-4 xl:mr-0">Laufende Enteignungsverfahren</dd>
+      </div>
+      <div
+        class="
+          flex
+          justify-start
+          items-center
+          mt-5
+          md:mt-0
+          w-full
+          md:w-1/2
+          xl:w-auto
+        "
+      >
+        <dt
+          class="
+            relative
+            text-white
+            select-none
+            w-8
+            h-8
+            mr-3
+            flex
+            items-center
+            color
+            blue
+          "
+        >
+          Blau
+        </dt>
+        <dd>Abgeschlossene Einteignungsverfahren</dd>
+      </div>
+    </div>
+    <div
+      class="
+        flex flex-col
+        md:flex-row
+        items-center
+        justify-start
+        w-full
+        xl:w-1/2
+      "
+    >
+      <div
+        class="
+          flex
+          justify-start
+          items-center
+          mt-5
+          xl:mt-0
+          w-full
+          md:w-1/2
+          xl:w-auto
+        "
+      >
+        <dt
+          class="
+            relative
+            text-white
+            select-none
+            w-8
+            h-8
+            mr-3
+            flex
+            items-center
+            color
+            red
+          "
+        >
+          Rot
+        </dt>
+        <dd class="sm:mr-5 xl:mr-0">Neu begonnene Enteignungsverfahren</dd>
+      </div>
+      <div
+        class="
+          flex
+          justify-start
+          items-center
+          mt-5
+          xl:mt-0
+          w-full
+          md:w-1/2
+          xl:w-auto
+        "
+      >
+        <dt
+          class="
+            relative
+            text-white
+            select-none
+            w-8
+            h-8
+            mr-3
+            flex
+            items-center
+            color
+            green
+          "
+        >
+          Grün
+        </dt>
+        <dd>Geplante Enteignungsverfahren</dd>
+      </div>
+    </div>
+  </dl>
 </template>
 
 <script lang="ts">
@@ -239,5 +383,26 @@ export default class ExpropriationMap extends Vue {
   width: 75vw;
   height: 80vh;
   min-height: 400px;
+}
+.color::before {
+  content: "";
+  @apply absolute;
+  @apply z-10;
+  @apply w-8;
+  @apply h-8;
+  @apply opacity-100;
+  @apply rounded-full;
+}
+.color.yellow::before {
+  background-color: #ffa500;
+}
+.color.blue::before {
+  background-color: #0000ff;
+}
+.color.red::before {
+  background-color: #ff0000;
+}
+.color.green::before {
+  background-color: #008000;
 }
 </style>
