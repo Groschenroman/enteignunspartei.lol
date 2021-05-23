@@ -3,6 +3,7 @@ import { IAnnualStateActions } from "./annual-state-actions.interface";
 
 export interface IState {
   state: State;
-  stateCode: string,
+  stateCode: string;
+  coordinates: [number, number];
   annualActions: IAnnualStateActions[];
 }

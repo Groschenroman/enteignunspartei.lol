@@ -1,6 +1,6 @@
 <template>
   <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-12 px-5">
-    Enteignungen im Jahr 2020
+    Enteignungsverfahren im Jahr 2020 nach Ländern
   </h3>
   <div id="map" class="mt-11"></div>
 </template>
@@ -9,7 +9,7 @@
 import { Options, Vue } from "vue-class-component";
 // OpenLayers
 import "ol/ol.css";
-import { defaults as interactionDefaults } from "ol/interaction";
+import { defaults as interactionDefaults, Select } from "ol/interaction";
 import { Fill, Stroke, Style, Text } from "ol/style";
 import { fromLonLat } from "ol/proj";
 import { Point } from "ol/geom";
@@ -19,10 +19,13 @@ import {
   default as MapChart,
   Options as ChartOptions,
 } from "ol-ext/style/Chart";
+// import { Color } from "ol/color";
 import Feature, { FeatureLike } from "ol/Feature";
 import Map from "ol/Map";
 import View from "ol/View";
 import { IState } from "src/interfaces/state.interface";
+import { IAnnualStateActions } from "src/interfaces/annual-state-actions.interface";
+import { IAction } from "src/interfaces/action.interface";
 
 @Options({
   props: {
@@ -35,8 +38,7 @@ export default class ExpropriationMap extends Vue {
   // Map stuff
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   styleCache = {} as { [key: string]: any };
-  mapCenter = [10.4, 51.3]; // Germany
-  // => TODO: SWITCH LAT-LON VALUES TO LON-LAT
+  mapCenter = [10.451526, 51.165691]; // Germany
   map!: Map;
 
   vw = Math.max(
@@ -52,7 +54,7 @@ export default class ExpropriationMap extends Vue {
     this.initMap();
   }
 
-  protected getFeatureStyle(feature: FeatureLike, sel = null): Style[] {
+  protected getFeatureStyle(feature: FeatureLike, sel?: boolean): Style[] {
     const k =
       Math.random() +
       "-" +
@@ -60,22 +62,36 @@ export default class ExpropriationMap extends Vue {
       "-" +
       (sel ? "1-" : "") +
       feature.get("data");
+
     let style = this.styleCache[k];
     if (!style) {
       let radius = 15;
       // area proportional to data size: s=PI*r^2
-      radius = 8 * Math.sqrt(feature.get("sum") / Math.PI);
-      const data = feature.get("data");
+      radius = 10 * Math.sqrt(feature.get("sum") / Math.PI);
+      // data has to be an array of numbers (prerequisite of the map chart library)
+      const data = feature.get("data").flatMap((action: IAction) => {
+        const { amount } = action;
+        if (amount && amount > -1) {
+          return amount;
+        }
+        return 0;
+      });
       radius *= sel ? 1.2 : 1;
 
       // Create chart style
       const chartOptions = {
         type: "pie",
+        // colors: [
+        //   [1, 179, 205, 1] as Color,
+        //   [247, 166, 1, 1] as Color,
+        //   [204, 20, 109, 1] as Color,
+        //   [13, 112, 128, 1] as Color,
+        // ],
         colors: "classic",
         rotation: 0,
         snapToPixel: true,
-        offsetX: 5,
-        offsetY: 5,
+        offsetX: 0,
+        offsetY: 0,
         animation: 1,
         max: 100,
         radius,
@@ -85,6 +101,7 @@ export default class ExpropriationMap extends Vue {
         }),
         data,
       } as ChartOptions;
+
       style = [
         new Style({
           image: new MapChart(chartOptions),
@@ -93,30 +110,61 @@ export default class ExpropriationMap extends Vue {
 
       // Show values on select
       if (sel) {
-        console.log(sel);
         const sum = feature.get("sum");
 
         let s = 0;
         for (let i = 0; i < data.length; i++) {
-          const d = data[i];
-          const a = ((2 * s + d) / sum) * Math.PI - Math.PI / 2;
-          const v = Math.round((d / sum) * 1000);
-          if (v > 0) {
+          const amount = data[i] > -1 ? data[i] : 0;
+          const a = ((2 * s + Math.ceil(amount)) / sum) * Math.PI - Math.PI / 2;
+
+          if (amount > 0) {
+            // // Find the matching action object by the array containing only the `amount` values
+            let text = "";
+            let qualifier = "";
+            switch (i) {
+              case 0:
+                qualifier = "laufende";
+                break;
+              case 1:
+                qualifier = "abgeschlossen";
+                break;
+              case 2:
+                qualifier = "neu begonnen";
+                break;
+              default:
+                qualifier = "geplant";
+                break;
+            }
+            // Ongoing
+            if (i === 0) {
+              text =
+                amount === 1
+                  ? `${amount} ${qualifier} Enteignung`
+                  : `${amount} ${qualifier} Enteignungen`;
+            } else {
+              text =
+                amount === 0.5
+                  ? `1 Enteignung geplant`
+                  : amount === 1
+                  ? `${amount} Enteignung ${qualifier}`
+                  : `${amount} Enteignungen ${qualifier}`;
+            }
             style.push(
               new Style({
                 text: new Text({
-                  text: v / 10 + "%" /* d.toString() */,
+                  text,
                   offsetX: Math.cos(a) * (radius + 3),
                   offsetY: Math.sin(a) * (radius + 3),
                   textAlign: a < Math.PI / 2 ? "left" : "right",
                   textBaseline: "middle",
-                  stroke: new Stroke({ color: "#fff", width: 2.5 }),
-                  fill: new Fill({ color: "#333" }),
+                  fill: new Fill({ color: "#fff" }),
+                  scale: 1.4,
+                  stroke: new Stroke({ color: "#000", width: 4 }),
                 }),
               })
             );
           }
-          s += d;
+          s += amount;
         }
       }
     }
@@ -133,44 +181,53 @@ export default class ExpropriationMap extends Vue {
 
     this.map = new Map({
       target: "map",
-      // layers: [raster, vector],
       layers: [layer],
       view: new View({
         center: fromLonLat(this.mapCenter),
         zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
-        maxZoom: 7,
+        maxZoom: 8,
       }),
       interactions: interactionDefaults({ mouseWheelZoom: false }),
     });
 
-    // 30 random features with data: array of 4 values
-    const ext = this.map.getView().calculateExtent(this.map.getSize());
-    const features = [];
-    for (let i = 0; i < 30; ++i) {
-      let n,
-        nb = 0,
-        data = [];
-      for (let k = 0; k < 4; k++) {
-        n = Math.round(8 * Math.random());
-        data.push(n);
-        nb += n;
-      }
-      features[i] = new Feature({
-        geometry: new Point([
-          ext[0] + (ext[2] - ext[0]) * Math.random(),
-          ext[1] + (ext[3] - ext[1]) * Math.random(),
-        ]),
-        data,
-        sum: nb,
+    let features: Feature[] = [];
+    if (this.states) {
+      this.states.forEach((state: IState, i: number) => {
+        let data: IAction[] = [];
+        let sum = 0;
+        state.annualActions.forEach((stateActions: IAnnualStateActions) => {
+          if (stateActions.year === 2020) {
+            stateActions.actions.forEach((action: IAction) => {
+              if (action) {
+                data.push(action);
+                const { amount } = action;
+                if (amount && amount > -1) {
+                  sum += amount;
+                }
+              }
+            });
+          }
+        });
+
+        features[i] = new Feature({
+          geometry: new Point(fromLonLat(state.coordinates)),
+          data,
+          sum,
+        });
       });
+
+      const vector = new VectorLayer({
+        source: new VectorSource({ features }),
+        style: (feature: FeatureLike) => this.getFeatureStyle(feature),
+      });
+      this.map.addLayer(vector);
+
+      // Control Select
+      var select = new Select({
+        style: (feature: FeatureLike) => this.getFeatureStyle(feature, true),
+      });
+      this.map.addInteraction(select);
     }
-    const vector = new VectorLayer({
-      source: new VectorSource({ features }),
-      style: (f) => {
-        return this.getFeatureStyle(f);
-      },
-    });
-    this.map.addLayer(vector);
   }
 }
 </script>
