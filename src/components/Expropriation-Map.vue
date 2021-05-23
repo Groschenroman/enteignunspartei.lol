@@ -1,5 +1,5 @@
 <template>
-  <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-12 px-5">
+  <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-10 px-5">
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h3>
   <div id="map" class="mt-11"></div>
@@ -7,7 +7,7 @@
     class="
       max-w-6xl
       mx-auto
-      mt-12
+      mt-8
       px-5
       leading-tight
       flex flex-col
@@ -147,6 +147,23 @@
       </div>
     </div>
   </dl>
+  <div class="max-w-6xl mx-auto text-center text-sm text-gray-500 mt-10">
+    <div class="text-gray-700 mb-2">
+      <i class="fa fa-exclamation-circle text-secondary mr-2"></i
+      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
+    </div>
+    Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
+    <span class="whitespace-nowrap"
+      >(<a
+        href="/Antwort-BMVI-Enteignungen-2020-Bundesländer.pdf"
+        target="_blank"
+        title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
+        class="text-secondary underline hover:no-underline"
+        download
+        >PDF Download</a
+      >)</span
+    >
+  </div>
 </template>
 
 <script lang="ts">
@@ -157,7 +174,7 @@ import { defaults as interactionDefaults, Select } from "ol/interaction";
 import { Fill, Stroke, Style, Text } from "ol/style";
 import { fromLonLat } from "ol/proj";
 import { Point } from "ol/geom";
-import { Stamen, Vector as VectorSource } from "ol/source";
+import { OSM, Vector as VectorSource } from "ol/source";
 import { Tile as TileLayer, Vector as VectorLayer } from "ol/layer";
 import {
   default as MapChart,
@@ -225,12 +242,6 @@ export default class ExpropriationMap extends Vue {
       // Create chart style
       const chartOptions = {
         type: "pie",
-        // colors: [
-        //   [1, 179, 205, 1] as Color,
-        //   [247, 166, 1, 1] as Color,
-        //   [204, 20, 109, 1] as Color,
-        //   [13, 112, 128, 1] as Color,
-        // ],
         colors: "classic",
         rotation: 0,
         snapToPixel: true,
@@ -240,8 +251,8 @@ export default class ExpropriationMap extends Vue {
         max: 100,
         radius,
         stroke: new Stroke({
-          color: "#fff",
-          width: 2,
+          color: "#fefefe",
+          width: 1.5,
         }),
         data,
       } as ChartOptions;
@@ -301,9 +312,9 @@ export default class ExpropriationMap extends Vue {
                   offsetY: Math.sin(a) * (radius + 3),
                   textAlign: a < Math.PI / 2 ? "left" : "right",
                   textBaseline: "middle",
-                  fill: new Fill({ color: "#fff" }),
+                  fill: new Fill({ color: "#000" }),
                   scale: 1.4,
-                  stroke: new Stroke({ color: "#000", width: 4 }),
+                  stroke: new Stroke({ color: "#fefefe", width: 3 }),
                 }),
               })
             );
@@ -317,15 +328,24 @@ export default class ExpropriationMap extends Vue {
   }
 
   private initMap(): void {
-    const layer = new TileLayer({
-      source: new Stamen({
-        layer: "toner",
+    const BaseOSMLayer = new TileLayer({
+      source: new OSM(),
+    });
+    // const TonerLayer = new TileLayer({
+    //   source: new Stamen({
+    //     layer: "toner-lite",
+    //   }),
+    // });
+    const RegularLayer = new TileLayer({
+      source: new OSM({
+        opaque: false,
+        url: "https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png",
       }),
     });
 
     this.map = new Map({
       target: "map",
-      layers: [layer],
+      layers: [BaseOSMLayer, RegularLayer],
       view: new View({
         center: fromLonLat(this.mapCenter),
         zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
