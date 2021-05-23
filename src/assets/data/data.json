@@ -3,6 +3,7 @@
     {
       "state": "Baden-Württemberg",
       "stateCode": "BW",
+      "coordinates": [9.17702, 48.78232],
       "annualActions": [
         {
           "year": 2020,
@@ -45,6 +46,7 @@
     {
       "state": "Bayern",
       "stateCode": "BY",
+      "coordinates": [11.42372, 48.76508],
       "annualActions": [
         {
           "year": 2020,
@@ -87,6 +89,7 @@
     {
       "state": "Berlin",
       "stateCode": "BE",
+      "coordinates": [13.41053, 52.52437],
       "annualActions": [
         {
           "year": 2018,
@@ -130,6 +133,7 @@
     {
       "state": "Brandenburg",
       "stateCode": "BB",
+      "coordinates": [13.891171, 51.941077],
       "annualActions": [
         {
           "year": 2018,
@@ -194,6 +198,7 @@
     {
       "state": "Bremen",
       "stateCode": "HB",
+      "coordinates": [8.80717, 53.07582],
       "annualActions": [
         {
           "year": 2018,
@@ -236,6 +241,7 @@
     {
       "state": "Hamburg",
       "stateCode": "HH",
+      "coordinates": [9.99302, 53.55073],
       "annualActions": [
         {
           "year": 2018,
@@ -277,6 +283,7 @@
     {
       "state": "Hessen",
       "stateCode": "HE",
+      "coordinates": [9.27082, 50.75185],
       "annualActions": [
         {
           "year": 2019,
@@ -319,6 +326,7 @@
     {
       "state": "Mecklenburg-Vorpommern",
       "stateCode": "MV",
+      "coordinates": [12.76539, 53.7399],
       "annualActions": [
         {
           "year": 2019,
@@ -361,6 +369,7 @@
     {
       "state": "Niedersachsen",
       "stateCode": "NI",
+      "coordinates": [9.682677, 52.554495],
       "annualActions": [
         {
           "year": 2018,
@@ -414,6 +423,7 @@
     {
       "state": "Nordrhein-Westfalen",
       "stateCode": "NW",
+      "coordinates": [7.466, 51.51494],
       "annualActions": [
         {
           "year": 2019,
@@ -456,6 +466,7 @@
     {
       "state": "Rheinland-Pfalz",
       "stateCode": "RP",
+      "coordinates": [7.310417, 49.955139],
       "annualActions": [
         {
           "year": 2020,
@@ -488,6 +499,7 @@
     {
       "state": "Saarland",
       "stateCode": "SL",
+      "coordinates": [6.878378, 49.37715],
       "annualActions": [
         {
           "year": 2018,
@@ -530,6 +542,7 @@
     {
       "state": "Sachsen",
       "stateCode": "SN",
+      "coordinates": [13.11672, 51.122932],
       "annualActions": [
         {
           "year": 2018,
@@ -595,6 +608,7 @@
     {
       "state": "Sachsen-Anhalt",
       "stateCode": "ST",
+      "coordinates": [11.5790389, 51.8608995],
       "annualActions": [
         {
           "year": 2019,
@@ -637,6 +651,7 @@
     {
       "state": "Schleswig-Holstein",
       "stateCode": "SH",
+      "coordinates": [9.98195, 54.07477],
       "annualActions": [
         {
           "year": 2019,
@@ -680,6 +695,7 @@
     {
       "state": "Thüringen",
       "stateCode": "TH",
+      "coordinates": [10.95198, 50.84048],
       "annualActions": [
         {
           "year": 2018,
