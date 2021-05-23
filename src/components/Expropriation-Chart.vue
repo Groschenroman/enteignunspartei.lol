@@ -3,7 +3,7 @@
     Enteignungen in Deutschland von 2009 bis 2020
   </h3>
   <div id="chart" style="height: 70vh; width: 90vw"></div>
-  <div class="max-w-6xl mx-auto text-center text-xs text-gray-500">
+  <div class="max-w-6xl mx-auto text-center text-sm text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
@@ -120,8 +120,10 @@ export default class ExpropriationChart extends Vue {
             },
             options: {
               series: {
-                datalabels: {
-                  visible: false,
+                dataLabels: {
+                  stackTotal: {
+                    visible: false,
+                  },
                 },
               },
               legend: {
