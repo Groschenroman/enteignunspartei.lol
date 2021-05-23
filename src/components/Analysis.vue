@@ -13,7 +13,7 @@
         uppercase
       "
     >
-      Wir ernten, was wir sehen
+      Wir sind die Enteigner
     </h2>
     <div
       class="max-w-max xl:max-w-xl mx-auto mt-12 px-5 grid grid-cols-2 gap-4"
@@ -29,7 +29,8 @@
         gebracht wurde ist Glück im Unglück. Denn als Konsequenz ist nicht nur
         die investorenfeindliche Obergrenze für Mietpreise vom Tisch, sie nährt
         zugleich den Boden auf dem die Enteignungsforderungen erst recht
-        gedeihen.
+        gedeihen. Wir selber haben die Saat gesäht, die nun als Unkraut aus dem
+        Boden schießt.
       </p>
       <p>
         Am 1. Mai mussten wir wieder erleben, wie tausende Linksextremisten
