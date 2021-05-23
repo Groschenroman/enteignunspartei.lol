@@ -5,44 +5,49 @@
   <div id="map" class="mt-11"></div>
   <dl
     class="
-      max-w-6xl
+      max-w-max
+      sm:max-w-6xl
       mx-auto
       mt-8
       px-5
+      text-sm
       leading-tight
       flex flex-col
-      xl:flex-row
+      lg:flex-row
+      lg:justify-center
       items-center
     "
   >
     <div
       class="
+        w-full
+        sm:w-auto
         flex flex-col
-        md:flex-row
+        sm:flex-row
         items-center
         justify-start
-        w-full
-        xl:w-1/2
+        lg:mr-2
       "
     >
-      <div class="flex justify-start items-center w-full md:w-1/2 xl:w-auto">
+      <div class="flex justify-start items-center w-full">
         <dt
           class="
             relative
-            text-white
+            text-transparent
             select-none
-            w-8
-            h-8
-            mr-3
+            w-4
+            h-4
+            mr-2
             flex
             items-center
+            text-xs
             color
             yellow
           "
         >
           Gelb
         </dt>
-        <dd class="sm:mr-4 xl:mr-0">Laufende Enteignungsverfahren</dd>
+        <dd class="sm:mr-4 xl:mr-0 xl:whitespace-nowrap">Laufende Verfahren</dd>
       </div>
       <div
         class="
@@ -50,39 +55,41 @@
           justify-start
           items-center
           mt-5
-          md:mt-0
+          sm:mt-0
           w-full
-          md:w-1/2
-          xl:w-auto
+          xl:ml-4
+          xl:mr-2
         "
       >
         <dt
           class="
             relative
-            text-white
+            text-transparent
             select-none
-            w-8
-            h-8
-            mr-3
+            w-4
+            h-4
+            mr-2
             flex
             items-center
+            text-xs
             color
             blue
           "
         >
           Blau
         </dt>
-        <dd>Abgeschlossene Einteignungsverfahren</dd>
+        <dd class="whitespace-nowrap">Abgeschlossene Verfahren</dd>
       </div>
     </div>
     <div
       class="
+        w-full
+        sm:w-auto
         flex flex-col
-        md:flex-row
+        sm:flex-row
         items-center
         justify-start
-        w-full
-        xl:w-1/2
+        lg:ml-2
       "
     >
       <div
@@ -91,66 +98,58 @@
           justify-start
           items-center
           mt-5
-          xl:mt-0
+          lg:mt-0
           w-full
-          md:w-1/2
-          xl:w-auto
+          sm:mr-2
+          xl:ml-2
+          xl:mr-4
         "
       >
         <dt
           class="
             relative
-            text-white
+            text-transparent
             select-none
-            w-8
-            h-8
-            mr-3
+            w-4
+            h-4
+            mr-2
             flex
             items-center
+            text-xs
             color
             red
           "
         >
           Rot
         </dt>
-        <dd class="sm:mr-5 xl:mr-0">Neu begonnene Enteignungsverfahren</dd>
+        <dd class="whitespace-nowrap">Neu begonnene Verfahren</dd>
       </div>
-      <div
-        class="
-          flex
-          justify-start
-          items-center
-          mt-5
-          xl:mt-0
-          w-full
-          md:w-1/2
-          xl:w-auto
-        "
-      >
+      <div class="flex justify-start items-center mt-5 lg:mt-0 sm:ml-2 w-full">
         <dt
           class="
             relative
-            text-white
+            text-transparent
             select-none
-            w-8
-            h-8
-            mr-3
+            w-4
+            h-4
+            mr-2
             flex
             items-center
+            text-xs
             color
             green
           "
         >
           Grün
         </dt>
-        <dd>Geplante Enteignungsverfahren</dd>
+        <dd class="whitespace-nowrap">Geplante Verfahren</dd>
       </div>
     </div>
   </dl>
   <div class="max-w-6xl mx-auto text-center text-sm text-gray-500 mt-10">
     <div class="text-gray-700 mb-2">
       <i class="fa fa-exclamation-circle text-secondary mr-2"></i
-      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
+      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum
     </div>
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
@@ -215,13 +214,14 @@ export default class ExpropriationMap extends Vue {
     this.initMap();
   }
 
-  protected getFeatureStyle(feature: FeatureLike, sel?: boolean): Style[] {
+  protected getFeatureStyle(feature: FeatureLike, selected?: boolean): Style[] {
+    // Local style storage
     const k =
       Math.random() +
       "-" +
       Math.random() +
       "-" +
-      (sel ? "1-" : "") +
+      (selected ? "1-" : "") +
       feature.get("data");
 
     let style = this.styleCache[k];
@@ -237,7 +237,8 @@ export default class ExpropriationMap extends Vue {
         }
         return 0;
       });
-      radius *= sel ? 1.2 : 1;
+      // Slightly increase radius on click
+      radius *= selected ? 1.2 : 1;
 
       // Create chart style
       const chartOptions = {
@@ -263,22 +264,22 @@ export default class ExpropriationMap extends Vue {
         }),
       ];
 
-      // Show values on select
-      if (sel) {
+      // Show values on click
+      if (selected) {
         const sum = feature.get("sum");
 
         let s = 0;
+        // `data` is an array with all action amounts (incl. `-1` and `0`)
         for (let i = 0; i < data.length; i++) {
           const amount = data[i] > -1 ? data[i] : 0;
           const a = ((2 * s + Math.ceil(amount)) / sum) * Math.PI - Math.PI / 2;
 
           if (amount > 0) {
-            // // Find the matching action object by the array containing only the `amount` values
-            let text = "";
+            // Find the matching action object by the array containing only the `amount` values
             let qualifier = "";
             switch (i) {
               case 0:
-                qualifier = "laufende";
+                qualifier = "laufend";
                 break;
               case 1:
                 qualifier = "abgeschlossen";
@@ -290,20 +291,9 @@ export default class ExpropriationMap extends Vue {
                 qualifier = "geplant";
                 break;
             }
-            // Ongoing
-            if (i === 0) {
-              text =
-                amount === 1
-                  ? `${amount} ${qualifier} Enteignung`
-                  : `${amount} ${qualifier} Enteignungen`;
-            } else {
-              text =
-                amount === 0.5
-                  ? `1 Enteignung geplant`
-                  : amount === 1
-                  ? `${amount} Enteignung ${qualifier}`
-                  : `${amount} Enteignungen ${qualifier}`;
-            }
+            // Label text per pie part
+            const text =
+              amount === 0.5 ? `1 geplant` : `${amount} ${qualifier}`;
             style.push(
               new Style({
                 text: new Text({
@@ -336,7 +326,7 @@ export default class ExpropriationMap extends Vue {
     //     layer: "toner-lite",
     //   }),
     // });
-    const RegularLayer = new TileLayer({
+    const SeaMapLayer = new TileLayer({
       source: new OSM({
         opaque: false,
         url: "https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png",
@@ -345,7 +335,7 @@ export default class ExpropriationMap extends Vue {
 
     this.map = new Map({
       target: "map",
-      layers: [BaseOSMLayer, RegularLayer],
+      layers: [BaseOSMLayer, SeaMapLayer],
       view: new View({
         center: fromLonLat(this.mapCenter),
         zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
@@ -400,16 +390,21 @@ export default class ExpropriationMap extends Vue {
 #map {
   @apply max-w-6xl;
   @apply mx-auto;
-  width: 75vw;
+  width: calc(100vw - 40px);
   height: 80vh;
   min-height: 400px;
+}
+@screen sm {
+  #map {
+    width: 75vw;
+  }
 }
 .color::before {
   content: "";
   @apply absolute;
   @apply z-10;
-  @apply w-8;
-  @apply h-8;
+  @apply w-4;
+  @apply h-4;
   @apply opacity-100;
   @apply rounded-full;
 }

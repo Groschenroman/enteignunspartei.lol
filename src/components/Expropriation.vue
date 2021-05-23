@@ -19,42 +19,53 @@
         <strong
           >Seit Jahren steigt die Zahl der Enteignungen in Deutschland.</strong
         >
-        Allein in den letzten 11 Jahren fanden bundesweit im Schnitt
-        {{ annualTotalsAverage }}
-        Enteignungsverfahren statt, wie sich den Angaben des
-        Bundesverkehrsministeriums vom August letzten Jahres entnehmen lässt.
-        Zwei Tendenzen sind dabei besonders alarmierend: Nicht nur werden immer
-        weniger Enteignungsverfahren abgeschlossen, sondern es werden obendrein
-        sogar immer mehr solcher Verfahren eröffnet.
+        Laut einer Antwort, die das Bundesverkehrsministerium im August letzten
+        Jahres auf eine kleine Anfrage im Haushaltsausschuss gab, ist bundesweit
+        im Zeitraum von 2009 bis 2020 in insgesamt
+        {{ annualTotalsNumber }} Fällen privates Eigentum von Bürgerinnen und
+        Bürgern enteignet worden. Das sind im Schnitt
+        {{ annualTotalsAverage }} Enteignungen pro Jahr. Als werteorientierte
+        Christdemokraten nehmen wir diese Zahlen mit größter Besorgnis zur
+        Kenntnis. Zwei Tendenzen müssen uns dabei jedoch besonders alarmieren:
+        Nicht nur werden immer weniger Enteignungsverfahren abgeschlossen,
+        sondern es werden obendrein sogar immer mehr solcher Verfahren eröffnet.
       </p>
       <ExpropriationChart v-if="annualTotals" :annualTotals="annualTotals" />
       <p class="mt-12">
-        <strong>Aber es kommt noch dicker.</strong> Die Zahl für das Jahr 2020
-        im Diagramm ist auf dem Stand von Ende Mai 2020 und daher noch
-        unvollständig. Eine Anfrage im Haushaltsausschuss des Bundestages
-        lieferte in diesem Frühjahr einen genaueren Wert und schlüsselt die
-        Enteignungsverfahren nach Bundesländern auf. Sowohl diese Daten als auch
+        <strong>Aber damit nicht genug.</strong> Die Zahl für das vergangene
+        Jahr in obigem Diagramm ist auf dem Stand von Ende Mai 2020 und daher
+        noch unvollständig. Eine erneute Anfrage im Haushaltsausschuss des
+        Bundestages vom Februar dieses Jahres bietet eine genauere
+        Aufschlüsselung der Enteignungsverfahren nach Bundesländern. Demnach
+        gehören mit Sachsen-Anhalt, Baden-Württemberg, Brandenburg, Sachsen,
+        Nordrhein-Westfalen und Bayern ausgerechnet
+        <em>unionsgeführte</em> Länder zu den Spitzenreitern beim Enteignen von
+        Privateigentum.
+      </p>
+      <ExpropriationMap v-if="states" :states="states" />
+      <p class="mt-12">
+        Wie sich auch
         <a
           href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
           target="_blank"
           title="200 Enteignungen für den Straßenbau | Tagesspiegel"
           class="text-secondary underline hover:no-underline"
-          >wiederkehrende</a
+          >wiederkehrenden</a
         >&nbsp;
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
           title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
           class="text-secondary underline hover:no-underline"
-          >Presseberichte</a
+          >Presseberichten</a
         >
-        zeigen, dass Sachsen im Ländervergleich immer wieder mit Abstand die
-        meisten Enteignungen durchführt. Wir sind erschüttert, dass ausgerechnet
-        ein Bundesland, das seit der Wende von unserer Partei mit Sachverstand
-        und Wirtschaftskompetenz regiert und von den Bürgern dafür verdient
-        gewürdigt wird, in Sachen Enteignung eine so unrühmliche Rolle spielt.
+        entnehmen lässt, ist die Anzahl an Verfahren in Sachsen, einem
+        Bundesland, das von unserer Partei seit der Wende mit Sachverstand und
+        Wirtschaftskompetenz geführt wird, konstant hoch. Als teils langjährige
+        Christdemokraten sind wir erschüttert darüber, dass die Union in der
+        Frage des Eigentumsschutzes im gesamten Bundesgebiet eine so unrühmliche
+        Rolle spielt.
       </p>
-      <ExpropriationMap v-if="states" :states="states" />
     </div>
   </section>
 </template>
@@ -91,29 +102,13 @@ export default class Expropriation extends Vue {
   annualTotals!: IAnnualTotalActions[];
   showChart = false;
 
-  // public get actionsTotal(): number {
-  //   const actionsLastYear = this.states
-  //     .map((state: IState) => {
-  //       return state.annualActions.filter(
-  //         (annualAction: IAnnualStateActions) => {
-  //           return annualAction.year === 2020;
-  //         }
-  //       );
-  //     })
-  //     .flat(2)
-  //     .flatMap((stateActions: IAnnualStateActions) =>
-  //       stateActions.actions.filter(
-  //         (action: IAction) => action.status !== "planned"
-  //       )
-  //     )
-  //     .reduce((accumulator: number, currentValue: IAction): number => {
-  //       if (currentValue && currentValue?.amount > 0) {
-  //         accumulator += currentValue?.amount;
-  //       }
-  //       return accumulator || 0;
-  //     }, 0);
-  //   return actionsLastYear;
-  // }
+  public get annualTotalsNumber(): number {
+    return this.annualTotals
+      ?.map((annualTotal: IAnnualTotalActions) => annualTotal.total)
+      .reduce((totalsSum: number, currentTotal) => {
+        return (totalsSum += currentTotal);
+      }, 0);
+  }
 
   public get annualTotalsAverage(): number {
     const amount = this.annualTotals?.map(

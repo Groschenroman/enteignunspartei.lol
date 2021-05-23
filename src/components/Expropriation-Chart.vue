@@ -116,7 +116,7 @@ export default class ExpropriationChart extends Vue {
           },
           {
             condition: ({ width: w }) => {
-              return w <= 640;
+              return w < 690;
             },
             options: {
               series: {
@@ -126,9 +126,13 @@ export default class ExpropriationChart extends Vue {
                   },
                 },
               },
-              legend: {
-                visible: false,
-              },
+            },
+          },
+          {
+            condition: ({ width: w }) => {
+              return w <= 380;
+            },
+            options: {
               exportMenu: {
                 visible: false,
               },
