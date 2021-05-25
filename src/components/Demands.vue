@@ -43,6 +43,19 @@
         ersatzlose Streichung von Absatz 3 des Art. 14 GG sowie von Absatz 3 des
         § 19 FStrG.
       </p>
+      <br />
+      <p>
+        Als Union müssen wir zukünftig auf Enteignungen beim Bau von Autobahnen
+        und Fernstraßen verzichten. Um dabei die Fortführung des Ausbaus der
+        Infrastruktur für den Individualverkehr weiterhin zu gewährleisten,
+        werden wir mit betroffenen Grundstücks- und Immobilieneigentümern in
+        Kaufverhandlungen treten. Anders als bisher werden keine
+        Entschädigungssummen unter Marktwert als Gegenleistung für die Hinnahme
+        staatlichen Zwangs ausgezahlt. Vielmehr wird wie in allen Bereichen des
+        Marktes üblich ein angemessener Kaufpreis vereinbart und somit die
+        Vertragsfreiheit gleichermaßen bewahrt wie die Achtung und der Respekt
+        vor privatem Eigentum.
+      </p>
     </div>
   </section>
 </template>
