@@ -97,10 +97,10 @@
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
-              gesetze-icon
+              achtung-icon
             "
           >
-            <i class="fa fa-book"></i>
+            <i class="fa fa-exclamation-triangle"></i>
           </div>
           <h4
             class="
@@ -171,10 +171,10 @@
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
-              gesetze-icon
+              achtung-icon
             "
           >
-            <i class="fa fa-book"></i>
+            <i class="fa fa-exclamation-triangle"></i>
           </div>
           <h4
             class="
@@ -259,10 +259,10 @@
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
-              gesetze-icon
+              achtung-icon
             "
           >
-            <i class="fa fa-book"></i>
+            <i class="fa fa-exclamation-triangle"></i>
           </div>
           <h4
             class="
@@ -330,11 +330,11 @@ export default defineComponent({
 </script>
 
 <style scoped>
-.gesetze-icon {
+.achtung-icon {
   background-image: url("../assets/img/bevel-yellow-l.svg");
   font-size: 40px;
   line-height: 1;
-  padding: 20px 30px 20px 20px;
+  padding: 20px 30px 20px 15px;
   width: 85px;
   height: 81px;
 }
