@@ -88,9 +88,6 @@
           <li class="py-2 lg:py-5 px-3 font-semibold lg:font-normal">
             <a @click="toggleMenu()" href="#forderungen">Forderungen</a>
           </li>
-          <li class="py-2 lg:py-5 px-3 font-semibold lg:font-normal">
-            <a @click="toggleMenu()" href="#ueber-uns">Über uns</a>
-          </li>
         </ul>
         <a
           href="https://www.facebook.com/citycdu/"
