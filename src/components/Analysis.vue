@@ -41,8 +41,8 @@
       <br />
       <p>
         <strong class="tracking-wide"
-          >Wir betrachten das als einen Angriff auf das Recht auf Eigentum an
-          sich.</strong
+          >Wir verstehen das als einen Angriff auf das grundgesetzlich
+          verankerte Eigentumsrecht an sich.</strong
         >
         Unsere Kollegen aus der Fraktion im Berliner Abgeordnetenhaus haben mit
         der Seite

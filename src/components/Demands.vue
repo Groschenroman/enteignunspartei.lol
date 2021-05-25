@@ -1,64 +1,47 @@
 <template>
-  <section id="forderungen" class="w-screen bg-white py-12">
-    <h3
-      class="
-        max-w-max
-        xl:max-w-xl
-        mx-auto
-        px-5
-        font-black
-        text-3xl
-        leading-9
-        tracking-wide
-        uppercase
-        mb-8
-      "
-    >
-      Umdenken und voranschreiten
-    </h3>
-    <div class="max-w-max xl:max-w-xl mx-auto px-5 grid grid-cols-2 gap-4">
-      <p>
-        Laut Angaben des Bundesverkehrsministeriums fanden allein im vergangenen
-        Jahr insgesamt 200 Enteignungsverfahren im Zusammenhang mit dem Bau von
-        Autobahnen und Bundesstraßen statt. Mit 61 Enteignungen war Sachsen
-        dabei Spitzenreiter. Und damit ausgerechnet ein Bundesland, dass seit
-        1990 von unserer Partei mit Wirtschaftskompetenz und Sachverstand
-        geführt wird.
+  <section id="forderungen" class="w-screen bg-white py-16">
+    <div class="max-w-max xl:max-w-xl mx-auto px-5">
+      <h2
+        class="
+          max-w-max
+          xl:max-w-xl
+          mx-auto
+          font-black
+          text-3xl
+          leading-9
+          tracking-wide
+          uppercase
+        "
+      >
+        Umdenken und voranschreiten
+      </h2>
+      <p class="mt-12">
+        Als Arbeitskreis "Union für Eigentum" in der CDU
+        Charlottenburg-Wilmersdorf begrüßen wir ausdrücklich den
+        <a
+          href="file:///Users/Romanowitsch/Downloads/7397-2019-04-26-bpt-entschieden-gegen-enteignung-durch-vergesellschaftung-bauen-statt-klauen.pdf"
+          target="_blank"
+          title="Beschluss des 70. Ord. Bundesparteitags der FDP, Berlin, 26.bis 28.April 2019"
+          class="text-secondary underline hover:no-underline"
+          >Beschluss der FDP zur Abschaffung des Artikel 15 Grundgesetz</a
+        >. Er bildet eine solide Grundlage sowohl für gemeinsame Sondierungen in
+        Regierungsverantwortung als auch für einen überparteilichen Konsens
+        bürgerlicher Parteien im Sinne einer werteorientierten und
+        marktgerechten Demokratie.
       </p>
+      <br />
       <p>
-        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Beatae,
-        corrupti praesentium, dicta ullam natus molestiae cumque sunt odit harum
-        ex repellat eius nihil consequuntur eveniet. Nulla soluta quae maiores
-        a. Quo assumenda eum minus quaerat voluptatum. Fugit eum officia facilis
-        minima alias. Suscipit incidunt saepe corporis itaque enim modi velit,
-        quaerat dolorem pariatur totam error aliquid odio, vitae aut? Quo.
-        Asperiores doloribus quis ducimus nobis aspernatur et reprehenderit
-        nesciunt omnis soluta nulla animi esse repellendus dolore, commodi
-        molestiae iusto, eaque aut explicabo nam tenetur error optio odio
-        recusandae? Dolore, alias. Dolore soluta nobis pariatur odio maxime
-        officiis quidem, cumque eligendi quas quod necessitatibus iste molestias
-        tempore reprehenderit unde, totam aliquid vitae, perspiciatis animi
-        reiciendis maiores? Aut recusandae explicabo sapiente aperiam. Modi
-        corporis praesentium quisquam dicta reprehenderit totam sunt alias aut
-        fugit assumenda aliquid natus et excepturi vero consectetur aspernatur
-        quos, eius voluptatum, necessitatibus ab? Nostrum vel molestias ea odio
-        pariatur? Quos aliquam beatae labore repellendus, aperiam laborum libero
-        rem error earum at blanditiis nam atque numquam itaque molestiae, illum
-        cupiditate corrupti, sit minus! Libero porro quos dignissimos mollitia
-        laborum unde. Dolore ullam corporis iusto velit labore quidem, magni
-        reiciendis at culpa minus reprehenderit, voluptatibus qui aliquam
-        exercitationem eaque facere odio impedit debitis non, incidunt libero
-        rerum ad esse quis! Dicta? Repudiandae fugiat officiis voluptatem
-        tempora eligendi totam cumque. Voluptatum enim ab animi eum, ipsum
-        excepturi nemo quae libero. Dignissimos corrupti quod amet et nostrum
-        quis fuga similique aspernatur pariatur quae. Corporis expedita
-        exercitationem porro consequatur quo sit asperiores rem optio itaque
-        architecto? Possimus sequi cupiditate aut quasi, praesentium eius. Quos
-        molestias minima quibusdam consequuntur cumque animi natus! Sit, nam
-        odio? Eos delectus sed adipisci cumque rem dolorum quisquam. Odio itaque
-        minima quas numquam consequuntur voluptatum magni, recusandae error
-        dolore commodi similique. Debitis dolores et perspiciatis exercitationem
-        esse iste, doloremque provident.
+        Mit Rückblick auf das Regierungshandeln unserer Partei und der damit
+        verbundenen Verantwortung für die Zukunft unseres Landes und seiner
+        Bürger müssen wir jedoch noch einen Schritt weiter gehen. Der wirksame
+        Schutz des Privateigentums unserer Mitbürger im Allgemeinen sowie der
+        Investoren, Immobilien- und Grundstücksbesitzer im Besonderen ist der
+        CDU seit jeher ein Kernanliegen. Deshalb werden wir uns zusätzlich für
+        eine Gesetzesinitiative seitens der Union zur Abschaffung der
+        Enteignungsgrundlagen in Artikel 14 Grundgesetz sowie in Paragraph 19
+        des Bundesfernstraßengesetzes einsetzen. Konkret fordern wir die jeweils
+        ersatzlose Streichung von Absatz 3 des Art. 14 GG sowie von Absatz 3 des
+        § 19 FStrG.
       </p>
     </div>
   </section>
