@@ -72,8 +72,8 @@
         Wirtschaftskompetenz geführt wird, konstant hoch. Wir sind erschüttert
         darüber, dass die Union gerade in Bezug auf die Bedeutung des Schutzes
         und der Garantie von Privateigentum seit Jahrzehnten keine konsequente
-        Haltung zeigt und, mehr noch, dem Enteignungswahn all zu lang Vorschub
-        leistete.
+        Haltung zeigt. Enteignungen von Seiten der Union schaden dem Ansehen
+        unserer Partei.
       </p>
     </div>
   </section>
