@@ -80,7 +80,7 @@ export default defineComponent({
   }
 }
 section {
-  background-image: url("../assets/img/prenzlauer-berg-fassaden.jpg");
+  background-image: url("../assets/img/hero.jpg");
 }
 .headlines {
   max-width: 80vw;

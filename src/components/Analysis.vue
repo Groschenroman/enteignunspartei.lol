@@ -13,38 +13,38 @@
         uppercase
       "
     >
-      Wir sind die Enteigner
+      Wir ernten, was wir sähen
     </h2>
-    <div
-      class="max-w-max xl:max-w-xl mx-auto mt-12 px-5 grid grid-cols-2 gap-4"
-    >
+    <div class="max-w-max xl:max-w-xl mx-auto mt-12 px-5">
       <p>
-        Seit Mitte Februar sammelt die Initiative "Deutsche Wohnen &amp; Co
-        enteignen" Unterschriften für ein Volksbegehren. Demnach sollen private
-        Wohnungsunternehmen, denen mehr als 3000 Wohnungen in Berlin gehören,
-        gegen Entschädigung "vergesellschaftet" werden. Wir betrachten das als
-        einen Angriff auf das Recht auf Eigentum an sich. Was kommt als
-        nächstes? Das Eigenheim? Die eigene Wohnung? Dass das absurde Experiment
-        von SPD, Grünen und Linken namens Berliner "Mietendeckel" zu Fall
-        gebracht wurde ist Glück im Unglück. Denn als Konsequenz ist nicht nur
-        die investorenfeindliche Obergrenze für Mietpreise vom Tisch, sie nährt
-        zugleich den Boden auf dem die Enteignungsforderungen erst recht
-        gedeihen. Wir selber haben die Saat gesäht, die nun als Unkraut aus dem
-        Boden schießt.
-      </p>
-      <p>
+        <strong
+          >Man könnte auch sagen: Wir ernten, was wir gerade sehen:</strong
+        >
         Am 1. Mai mussten wir wieder erleben, wie tausende Linksextremisten
-        durch den Grunewald zogen und Parolen riefen wie: "Wir enteignen euch
-        alle!"
+        durch Grunewald radelten und munter Parolen riefen wie: "Wir enteignen
+        euch alle!" Seit Mitte Februar sammelt die Initiative "Deutsche Wohnen
+        &amp; Co enteignen" Unterschriften für ein Volksbegehren. Demnach sollen
+        private Wohnungsunternehmen, denen mehr als 3000 Wohnungen in Berlin
+        gehören, gegen Entschädigung "vergesellschaftet" werden. Wir betrachten
+        das als einen Angriff auf das Recht auf Eigentum an sich. Was kommt als
+        nächstes? Das Eigenheim? Die eigene Wohnung? Die Brieftasche? Dass das
+        absurde Experiment von SPD, Grünen und Linken namens Berliner
+        "Mietendeckel" zu Fall gebracht wurde, ist Glück im Unglück. Denn als
+        Konsequenz ist nicht nur die künstliche Deckelung für Mietpreise vom
+        Tisch, sie nährt zugleich den Boden auf dem die Enteignungsforderungen
+        erst recht gedeihen. Dabei müssen wir selbstkritisch und ohne Vorbehalte
+        erkennen, dass wir selbst die Saat gesäht haben, die nun als Unkraut aus
+        dem Boden schießt. Wir sind die Enteigner die gestern noch Straßen und
+        Autobahnen auf diese Weise bauten. Nun kommen die Enteigner, die die
+        Immobilien vergesellschaften wollen. Was für ein Wahnsinn!
       </p>
     </div>
-    <div class="max-w-max xl:max-w-xl min-h-screen mx-auto px-5">
+    <div class="max-w-max xl:max-w-xl mx-auto px-5">
       <p class="mt-12">
-        <strong
-          >Seit Jahren steigen die Zahlen der Enteignungen bundesweit</strong
-        >. Es handelt sich dabei fast ausschließlich um Verfahren im
-        Zusammenhang mit dem Bau von Autobahnen und Bundesstraßen. Die Grundlage
-        dafür bilden maßgeblich zwei Gesetze.
+        <strong>Ja, Enteignung ist laut Grundgesetz möglich.</strong> Doch ist
+        es deshalb auch ökonomisch sinnvoll? Die Enteignungen für den Bau von
+        Autobahnen und Bundesstraßen berufen sich im Wesentlichen auf zwei
+        gesetzliche Grundlagen.
       </p>
       <article class="flex flex-col md:flex-row items-stretch mt-16">
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
