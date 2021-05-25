@@ -2,7 +2,7 @@
   "states": [
     {
       "state": "Baden-Württemberg",
-      "stateCode": "BW",
+      "code": "BW",
       "coordinates": [9.17702, 48.78232],
       "annualActions": [
         {
@@ -45,7 +45,7 @@
     },
     {
       "state": "Bayern",
-      "stateCode": "BY",
+      "code": "BY",
       "coordinates": [11.42372, 48.76508],
       "annualActions": [
         {
@@ -88,7 +88,7 @@
     },
     {
       "state": "Berlin",
-      "stateCode": "BE",
+      "code": "BE",
       "coordinates": [13.41053, 52.52437],
       "annualActions": [
         {
@@ -132,7 +132,7 @@
     },
     {
       "state": "Brandenburg",
-      "stateCode": "BB",
+      "code": "BB",
       "coordinates": [13.891171, 51.941077],
       "annualActions": [
         {
@@ -197,7 +197,7 @@
     },
     {
       "state": "Bremen",
-      "stateCode": "HB",
+      "code": "HB",
       "coordinates": [8.80717, 53.07582],
       "annualActions": [
         {
@@ -240,7 +240,7 @@
     },
     {
       "state": "Hamburg",
-      "stateCode": "HH",
+      "code": "HH",
       "coordinates": [9.99302, 53.55073],
       "annualActions": [
         {
@@ -282,7 +282,7 @@
     },
     {
       "state": "Hessen",
-      "stateCode": "HE",
+      "code": "HE",
       "coordinates": [9.27082, 50.75185],
       "annualActions": [
         {
@@ -325,7 +325,7 @@
     },
     {
       "state": "Mecklenburg-Vorpommern",
-      "stateCode": "MV",
+      "code": "MV",
       "coordinates": [12.76539, 53.7399],
       "annualActions": [
         {
@@ -368,7 +368,7 @@
     },
     {
       "state": "Niedersachsen",
-      "stateCode": "NI",
+      "code": "NI",
       "coordinates": [9.682677, 52.554495],
       "annualActions": [
         {
@@ -422,7 +422,7 @@
     },
     {
       "state": "Nordrhein-Westfalen",
-      "stateCode": "NW",
+      "code": "NW",
       "coordinates": [7.466, 51.51494],
       "annualActions": [
         {
@@ -465,7 +465,7 @@
     },
     {
       "state": "Rheinland-Pfalz",
-      "stateCode": "RP",
+      "code": "RP",
       "coordinates": [7.310417, 49.955139],
       "annualActions": [
         {
@@ -498,7 +498,7 @@
     },
     {
       "state": "Saarland",
-      "stateCode": "SL",
+      "code": "SL",
       "coordinates": [6.878378, 49.37715],
       "annualActions": [
         {
@@ -541,7 +541,7 @@
     },
     {
       "state": "Sachsen",
-      "stateCode": "SN",
+      "code": "SN",
       "coordinates": [13.11672, 51.122932],
       "annualActions": [
         {
@@ -607,7 +607,7 @@
     },
     {
       "state": "Sachsen-Anhalt",
-      "stateCode": "ST",
+      "code": "ST",
       "coordinates": [11.5790389, 51.8608995],
       "annualActions": [
         {
@@ -650,7 +650,7 @@
     },
     {
       "state": "Schleswig-Holstein",
-      "stateCode": "SH",
+      "code": "SH",
       "coordinates": [9.98195, 54.07477],
       "annualActions": [
         {
@@ -694,7 +694,7 @@
     },
     {
       "state": "Thüringen",
-      "stateCode": "TH",
+      "code": "TH",
       "coordinates": [10.95198, 50.84048],
       "annualActions": [
         {
