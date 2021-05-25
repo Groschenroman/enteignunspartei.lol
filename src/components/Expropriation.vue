@@ -37,16 +37,16 @@
         Jahr in obigem Diagramm ist auf dem Stand von Ende Mai 2020 und daher
         noch unvollständig. Eine erneute Anfrage im Haushaltsausschuss des
         Bundestages vom Februar dieses Jahres bietet eine genauere
-        Aufschlüsselung der Enteignungsverfahren nach Bundesländern.
+        Aufschlüsselung der Enteignungsverfahren nach Bundesländern. Demnach
+        gehören mit Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg
+        ({{ totalsByState?.BW }}), Brandenburg ({{ totalsByState?.BB }}),
+        Sachsen ({{ totalsByState?.SN }}), Nordrhein-Westfalen ({{
+          totalsByState?.NW
+        }}), Bayern ({{ totalsByState?.BY }}) und Schleswig-Holstein ({{
+          totalsByState?.SH
+        }})
         <strong
-          >Demnach gehören mit Sachsen-Anhalt ({{ totalsByState?.ST }}),
-          Baden-Württemberg ({{ totalsByState?.BW }}), Brandenburg ({{
-            totalsByState?.BB
-          }}), Sachsen ({{ totalsByState?.SN }}), Nordrhein-Westfalen ({{
-            totalsByState?.NW
-          }}), Bayern ({{ totalsByState?.BY }}) und Schleswig-Holstein ({{
-            totalsByState?.SH
-          }}) ausgerechnet <em>unionsgeführte</em> Länder zu den Spitzenreitern
+          >ausgerechnet <em>unionsgeführte</em> Länder zu den Spitzenreitern
           beim Enteignen von Privateigentum.</strong
         >
       </p>
