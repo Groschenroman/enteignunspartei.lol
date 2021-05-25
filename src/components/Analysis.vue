@@ -1,5 +1,5 @@
 <template>
-  <section id="einschaetzungen" class="w-screen bg-primary text-white py-16">
+  <section id="einschaetzungen" class="w-screen bg-primary py-16">
     <h2
       class="
         max-w-max
@@ -11,6 +11,7 @@
         leading-9
         tracking-wide
         uppercase
+        text-white
       "
     >
       Wir ernten, was wir sähen
@@ -50,37 +51,33 @@
           href="https://www.eigentum-schuetzen.de/"
           target="_blank"
           title="Eigentum-Schützen"
-          class="text-black underline hover:no-underline"
+          class="underline hover:no-underline"
           >www.eigentum-schuetzen.de</a
         >
-        einen wichtigen Beitrag zur gesellschaftlichen Debatte um Enteignung und
-        den Wert des Privateigentums geleistet. Doch wir dürfen und können uns
-        vor der innerparteilichen Debatte in diesem Punkt nicht länger
+        einen wichtigen Beitrag zum gesellschaftlichen Diskurs über Enteignung
+        und den Wert des Privateigentums geleistet. Doch wir dürfen und können
+        uns vor der innerparteilichen Debatte in diesem Punkt nicht länger
         herumdrücken.
       </p>
       <br />
-      <p>
-        <strong class="tracking-wide"
-          >Als Union haben wir bei den Enteignungen für den Straßen- und
-          Autobahnbau stets die Interessen der Bürgerinnen und Bürger dieses
-          Landes im Blick gehabt. Zu keinem Zeitpunkt haben wir leichtfertig von
-          einem so schwerwiegenden Instrument wie dem Enteignen von
-          Privateigentum Gebrauch gemacht.</strong
-        >
-        Doch nun kommen linke Demagogen und propagieren die Vergesellschaftung
-        privater Immobilien und wer weiß was noch alles folgen soll. Wir haben
-        eine Saat gesäht, die nun wie Unkraut aus dem Boden schießt.
-      </p>
+      <h3 class="font-semibold text-xl my-8">
+        Als Union haben wir bei den Enteignungen für den Straßen- und
+        Autobahnbau stets die Interessen der Bürgerinnen und Bürger dieses
+        Landes im Blick gehabt. Zu keinem Zeitpunkt haben wir von einem so
+        schwerwiegenden Instrument wie dem Enteignen von Privateigentum
+        leichtfertig Gebrauch gemacht.
+      </h3>
       <br />
       <p>
-        Wir müssen unsere freiheitlich demokratische Grundordnung gegen die
+        Doch nun kommen linke Demagogen und propagieren die Vergesellschaftung
+        privater Immobilienkonzerne und wer weiß was noch alles folgen soll. Wir
+        haben eine Saat gesäht, die nun wie Unkraut aus dem Boden schießt. Wir
+        müssen unsere freiheitlich demokratische Grundordnung gegen die
         Ideologie des Sozialismus verteidigen! Und das heißt im konkreten Fall,
-        unseren Grundrechtskatalog von jenen Reliquien sozialistischer Kräfte zu
+        unseren Grundrechtskatalog von jenen überflüssigen Reliquien zu
         befreien, die ihn bedrohen.
       </p>
       <br />
-      Ja, Enteignung ist laut Grundgesetz möglich - aber ist es deshalb auch
-      ökonomisch sinnvoll?
       <p>
         <strong class="tracking-wide"
           >Ja, Enteignung ist laut Grundgesetz möglich - aber ist es deshalb
