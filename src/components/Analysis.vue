@@ -332,6 +332,7 @@ export default defineComponent({
   font-size: 40px;
   line-height: 1;
   padding: 20px 30px 20px 15px;
+  min-width: 85px;
   width: 85px;
   height: 81px;
 }
