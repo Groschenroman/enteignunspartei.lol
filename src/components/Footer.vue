@@ -39,7 +39,7 @@
         geht's zur Homepage des Kreisverbands CDU Charlottenburg-Wilmdersdorf
       </p>
     </section>
-    <section class="max-w-xl mx-auto px-5 py-50">
+    <section class="max-w-xl mx-auto px-6 lg:px-5 py-50">
       <a
         href="/"
         title="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
@@ -76,20 +76,32 @@
         class="
           bg-secondary
           h-full
-          w-1/4
           py-5
-          text-sm
+          text-2xs
+          leading-snug
+          sm:text-xs
+          md:leading-normal
           font-light
-          text-right
+          text-left
+          md:text-right
           copyright
         "
       >
-        <p>
-          @{{ year }} Union für Eigentum<br />
-          Alle Rechte vorbehalten.
-        </p>
+        @{{ year }} Union für Eigentum<br />
+        Alle Rechte vorbehalten.
       </div>
-      <div class="uppercase font-light tracking-wide px-5 subtle">
+      <div
+        class="
+          uppercase
+          font-light
+          tracking-wide
+          px-5
+          text-right
+          leading-snug
+          md:leading-normal
+          subtle
+        "
+      >
         Realisation Sharkbizz Media Gmbh &amp; Co.
       </div>
     </section>
@@ -127,13 +139,28 @@ export default class Footer extends Vue {
   padding-bottom: 50px;
 }
 .meta {
-  height: 84px;
+  @apply h-auto;
+}
+@screen md {
+  .meta {
+    height: 84px;
+  }
 }
 .copyright {
   @apply relative;
-  line-height: 22px;
   padding-left: 30px;
   padding-right: 30px;
+  width: 40%;
+}
+@screen md {
+  .copyright {
+    line-height: 22px;
+  }
+}
+@screen xl {
+  .copyright {
+    @apply w-1/4;
+  }
 }
 .copyright::after {
   background: url("../assets/img/bevel-turquoise-r.svg") no-repeat;
@@ -148,8 +175,13 @@ export default class Footer extends Vue {
   @apply w-8;
 }
 .subtle {
+  @apply text-2xs;
   color: #444;
-  font-size: 11px;
-  line-height: 22px;
+}
+@screen lg {
+  .subtle {
+    font-size: 11px;
+    line-height: 22px;
+  }
 }
 </style>
