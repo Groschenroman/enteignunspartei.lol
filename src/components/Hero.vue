@@ -83,6 +83,11 @@ section {
   @apply bg-bottom;
   background-image: url("../assets/img/hero.jpg");
 }
+@media screen and (orientation: portrait) and (max-width: 768px) {
+  section {
+    background-image: url("../assets/img/hero-portrait.jpg");
+  }
+}
 .headlines {
   max-width: 80vw;
 }
