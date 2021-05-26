@@ -80,6 +80,7 @@ export default defineComponent({
   }
 }
 section {
+  @apply bg-bottom;
   background-image: url("../assets/img/hero.jpg");
 }
 .headlines {
