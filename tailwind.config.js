@@ -16,6 +16,9 @@ module.exports = {
       fontFamily: {
         chivo: "Chivo, sans-serif",
       },
+      fontSize: {
+        "2xs": "0.625rem", // 10px
+      },
       maxWidth: {
         "2xs": "17.5rem", // 280px
         xl: "1216px",
