@@ -14,7 +14,7 @@
         text-white
       "
     >
-      Wir ernten, was wir sähen
+      Wir ernten, was wir säen
     </h2>
     <div class="max-w-max xl:max-w-xl mx-auto mt-12 px-5">
       <p>
