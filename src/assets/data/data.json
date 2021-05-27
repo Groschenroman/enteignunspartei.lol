@@ -39,7 +39,8 @@
             "B39",
             "B14/B311",
             "B463"
-          ]
+          ],
+          "parties": ["Bündnis 90/Grüne", "CDU"]
         }
       ]
     },
@@ -82,7 +83,8 @@
             "B286",
             "B299/B304",
             "B27"
-          ]
+          ],
+          "parties": ["CSU", "Freie Wähler"]
         }
       ]
     },
@@ -126,7 +128,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 100", "A 113"]
+          "affected": ["A 100", "A 113"],
+          "parties": ["SPD", "Die Linke", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -191,7 +194,8 @@
             "B96",
             "B96a",
             "B101n"
-          ]
+          ],
+          "parties": ["SPD", "CDU", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -234,7 +238,8 @@
               "status": "planned",
               "validity": "für 2021–2024"
             }
-          ]
+          ],
+          "parties": ["SPD", "Bündnis 90/Grüne", "Die Linke"]
         }
       ]
     },
@@ -276,7 +281,8 @@
               "status": "planned",
               "validity": "für 2021–2024"
             }
-          ]
+          ],
+          "parties": ["SPD", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -319,7 +325,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["B49"]
+          "affected": ["B49"],
+          "parties": ["CDU", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -362,7 +369,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 14"]
+          "affected": ["A 14"],
+          "parties": ["SPD", "CDU"]
         }
       ]
     },
@@ -416,7 +424,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 7", "B51", "B211", "B214"]
+          "affected": ["A 7", "B51", "B211", "B214"],
+          "parties": ["SPD", "CDU"]
         }
       ]
     },
@@ -459,7 +468,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"]
+          "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"],
+          "parties": ["CDU", "FDP"]
         }
       ]
     },
@@ -492,7 +502,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["B50/B327", "B50 (neu)", "B420", "B417"]
+          "affected": ["B50/B327", "B50 (neu)", "B420", "B417"],
+          "parties": ["SPD", "Bündnis 90/Grüne", "FDP"]
         }
       ]
     },
@@ -535,7 +546,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["B423"]
+          "affected": ["B423"],
+          "parties": ["CDU", "SPD"]
         }
       ]
     },
@@ -601,7 +613,8 @@
             "B173",
             "B174",
             "B186"
-          ]
+          ],
+          "parties": ["CDU", "Bündnis 90/Grüne", "SPD"]
         }
       ]
     },
@@ -644,7 +657,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"]
+          "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"],
+          "parties": ["CDU", "SPD", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -688,7 +702,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"]
+          "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"],
+          "parties": ["CDU", "Bündnis 90/Grüne", "FDP"]
         }
       ]
     },
@@ -731,7 +746,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "affected": ["A 71", "B88"]
+          "affected": ["A 71", "B88"],
+          "parties": ["Die Linke", "SPD", "Bündnis 90/Grüne"]
         }
       ]
     }
