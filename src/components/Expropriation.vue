@@ -59,12 +59,12 @@
           title="200 Enteignungen für den Straßenbau | Tagesspiegel"
           class="text-secondary underline hover:no-underline"
           >wiederkehrenden</a
-        >&nbsp;
+        >
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
           title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
-          class="text-secondary underline hover:no-underline"
+          class="text-secondary underline hover:no-underline ml-1"
           >Presseberichten</a
         >
         entnehmen lässt, ist die Zahl an Verfahren in Sachsen, einem Bundesland,
