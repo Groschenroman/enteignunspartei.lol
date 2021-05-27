@@ -176,10 +176,12 @@ export default class Footer extends Vue {
 }
 .subtle {
   @apply text-2xs;
+  @apply max-w-min;
   color: #444;
 }
 @screen lg {
   .subtle {
+    @apply max-w-max;
     font-size: 11px;
     line-height: 22px;
   }
