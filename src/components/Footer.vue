@@ -60,7 +60,7 @@
         href="https://www.facebook.com/citycdu/"
         target="_blank"
         title="CDU Charlottenburg-Wilmersdorf auf Facebook"
-        ><i class="icon-facebook block my-6"></i
+        ><i class="icon-facebook inline-block mt-6"></i
       ></a>
       <ul class="flex mt-6 text-base leading-6 uppercase">
         <li><a href="/impressum" title="Impressum">Impressum</a></li>
