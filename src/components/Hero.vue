@@ -1,5 +1,5 @@
 <template>
-  <section class="text-white w-screen h-screen bg-cover bg-fixed">
+  <section class="text-white w-screen h-screen bg-cover bg-fixed bg-no-repeat">
     <h1 class="h-full mx-auto px-5 flex flex-col justify-center headlines">
       <span
         :class="{ animate: isMounted }"
@@ -81,11 +81,11 @@ export default defineComponent({
 }
 section {
   @apply bg-bottom;
-  background-image: url("../assets/img/hero.jpg");
+  background-image: url("../assets/img/hero-portrait.jpg");
 }
-@media screen and (orientation: portrait) and (max-width: 768px) {
+@screen md {
   section {
-    background-image: url("../assets/img/hero-portrait.jpg");
+    background-image: url("../assets/img/hero.jpg");
   }
 }
 .headlines {
