@@ -8,6 +8,7 @@ module.exports = {
         lg: "900px",
         "lg-down": { min: "0px", max: "900px" },
         "2lg": "1024px",
+        x2l: "1440px",
       },
       colors: {
         primary: "#32302e", // dark (black-ish)
@@ -20,21 +21,27 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: [
-          "Kievit",
-          "Ubuntu",
-          "system-ui",
-          "BlinkMacSystemFont",
-          "-apple-system",
-          "Segoe UI",
-          "Roboto",
-          "Oxygen",
-          "Cantarell",
-          "Fira Sans",
-          "Droid Sans",
-          "Helvetica Neue",
-          "sans-serif",
-        ],
+        // sans: [
+        //   "Kievit",
+        //   "Ubuntu",
+        //   "system-ui",
+        //   "BlinkMacSystemFont",
+        //   "-apple-system",
+        //   "Segoe UI",
+        //   "Roboto",
+        //   "Oxygen",
+        //   "Cantarell",
+        //   "Fira Sans",
+        //   "Droid Sans",
+        //   "Helvetica Neue",
+        //   "sans-serif",
+        // ],
+      },
+      fontSize: {
+        "2xs": "0.625rem", // 10px
+      },
+      zIndex: {
+        "-10": "-10",
       },
     },
   },
