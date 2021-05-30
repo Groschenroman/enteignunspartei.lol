@@ -2,7 +2,7 @@
   <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
     Enteignungen in Deutschland von 2009 bis 2020
   </h3>
-  <div id="chart" style="height: 70vh; width: 90vw"></div>
+  <div id="column-chart" style="height: 70vh; width: 90vw"></div>
   <div class="max-w-6xl mx-auto text-center text-sm text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
@@ -59,7 +59,7 @@ export default class ExpropriationChart extends Vue {
   }
 
   private initChart(): void {
-    const el = document.getElementById("chart") as HTMLElement;
+    const el = document.getElementById("column-chart") as HTMLElement;
     const categories = this.annualTotals?.map(
       (annualTotal: IAnnualTotalActions) => `${annualTotal.year}`
     );
@@ -153,7 +153,7 @@ export default class ExpropriationChart extends Vue {
 </script>
 
 <style scoped>
-#chart {
+#column-chart {
   @apply max-w-6xl;
   @apply mx-auto;
 }
