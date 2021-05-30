@@ -1,7 +1,7 @@
 {
   "states": [
     {
-      "state": "Baden-Württemberg",
+      "name": "Baden-Württemberg",
       "code": "BW",
       "coordinates": [9.17702, 48.78232],
       "annualActions": [
@@ -40,12 +40,12 @@
             "B14/B311",
             "B463"
           ],
-          "parties": ["Bündnis 90/Grüne", "CDU"]
+          "parties": ["Bündnis 90/Grüne", "Union (CDU/CSU)"]
         }
       ]
     },
     {
-      "state": "Bayern",
+      "name": "Bayern",
       "code": "BY",
       "coordinates": [11.42372, 48.76508],
       "annualActions": [
@@ -84,12 +84,12 @@
             "B299/B304",
             "B27"
           ],
-          "parties": ["CSU", "Freie Wähler"]
+          "parties": ["Union (CDU/CSU)", "Freie Wähler"]
         }
       ]
     },
     {
-      "state": "Berlin",
+      "name": "Berlin",
       "code": "BE",
       "coordinates": [13.41053, 52.52437],
       "annualActions": [
@@ -134,7 +134,7 @@
       ]
     },
     {
-      "state": "Brandenburg",
+      "name": "Brandenburg",
       "code": "BB",
       "coordinates": [13.891171, 51.941077],
       "annualActions": [
@@ -195,12 +195,12 @@
             "B96a",
             "B101n"
           ],
-          "parties": ["SPD", "CDU", "Bündnis 90/Grüne"]
+          "parties": ["SPD", "Union (CDU/CSU)", "Bündnis 90/Grüne"]
         }
       ]
     },
     {
-      "state": "Bremen",
+      "name": "Bremen",
       "code": "HB",
       "coordinates": [8.80717, 53.07582],
       "annualActions": [
@@ -244,7 +244,7 @@
       ]
     },
     {
-      "state": "Hamburg",
+      "name": "Hamburg",
       "code": "HH",
       "coordinates": [9.99302, 53.55073],
       "annualActions": [
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "state": "Hessen",
+      "name": "Hessen",
       "code": "HE",
       "coordinates": [9.27082, 50.75185],
       "annualActions": [
@@ -326,12 +326,12 @@
             }
           ],
           "affected": ["B49"],
-          "parties": ["CDU", "Bündnis 90/Grüne"]
+          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne"]
         }
       ]
     },
     {
-      "state": "Mecklenburg-Vorpommern",
+      "name": "Mecklenburg-Vorpommern",
       "code": "MV",
       "coordinates": [12.76539, 53.7399],
       "annualActions": [
@@ -370,12 +370,12 @@
             }
           ],
           "affected": ["A 14"],
-          "parties": ["SPD", "CDU"]
+          "parties": ["SPD", "Union (CDU/CSU)"]
         }
       ]
     },
     {
-      "state": "Niedersachsen",
+      "name": "Niedersachsen",
       "code": "NI",
       "coordinates": [9.682677, 52.554495],
       "annualActions": [
@@ -425,12 +425,12 @@
             }
           ],
           "affected": ["A 7", "B51", "B211", "B214"],
-          "parties": ["SPD", "CDU"]
+          "parties": ["SPD", "Union (CDU/CSU)"]
         }
       ]
     },
     {
-      "state": "Nordrhein-Westfalen",
+      "name": "Nordrhein-Westfalen",
       "code": "NW",
       "coordinates": [7.466, 51.51494],
       "annualActions": [
@@ -469,12 +469,12 @@
             }
           ],
           "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"],
-          "parties": ["CDU", "FDP"]
+          "parties": ["Union (CDU/CSU)", "FDP"]
         }
       ]
     },
     {
-      "state": "Rheinland-Pfalz",
+      "name": "Rheinland-Pfalz",
       "code": "RP",
       "coordinates": [7.310417, 49.955139],
       "annualActions": [
@@ -508,7 +508,7 @@
       ]
     },
     {
-      "state": "Saarland",
+      "name": "Saarland",
       "code": "SL",
       "coordinates": [6.878378, 49.37715],
       "annualActions": [
@@ -547,12 +547,12 @@
             }
           ],
           "affected": ["B423"],
-          "parties": ["CDU", "SPD"]
+          "parties": ["Union (CDU/CSU)", "SPD"]
         }
       ]
     },
     {
-      "state": "Sachsen",
+      "name": "Sachsen",
       "code": "SN",
       "coordinates": [13.11672, 51.122932],
       "annualActions": [
@@ -614,12 +614,12 @@
             "B174",
             "B186"
           ],
-          "parties": ["CDU", "Bündnis 90/Grüne", "SPD"]
+          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD"]
         }
       ]
     },
     {
-      "state": "Sachsen-Anhalt",
+      "name": "Sachsen-Anhalt",
       "code": "ST",
       "coordinates": [11.5790389, 51.8608995],
       "annualActions": [
@@ -658,12 +658,12 @@
             }
           ],
           "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"],
-          "parties": ["CDU", "SPD", "Bündnis 90/Grüne"]
+          "parties": ["Union (CDU/CSU)", "SPD", "Bündnis 90/Grüne"]
         }
       ]
     },
     {
-      "state": "Schleswig-Holstein",
+      "name": "Schleswig-Holstein",
       "code": "SH",
       "coordinates": [9.98195, 54.07477],
       "annualActions": [
@@ -703,12 +703,12 @@
             }
           ],
           "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"],
-          "parties": ["CDU", "Bündnis 90/Grüne", "FDP"]
+          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "FDP"]
         }
       ]
     },
     {
-      "state": "Thüringen",
+      "name": "Thüringen",
       "code": "TH",
       "coordinates": [10.95198, 50.84048],
       "annualActions": [
