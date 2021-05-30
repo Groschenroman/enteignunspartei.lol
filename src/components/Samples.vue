@@ -17,26 +17,78 @@
       <div class="max-w-max xl:max-w-xl mx-auto mt-12">
         <p>
           Der scharfe, ideologische Ton, mit dem die CDU das Volksbegehren
-          „Deutsche Wohnen & Co enteignen“ als sozialistisches Teufelszeug
-          stigmatisiert, verschweigt ihr eigenes konkretes Handeln vor Ort. Drei
-          Beispiele:
+          <a
+            href="http://starweb.hessen.de/cache/DRS/20/9/03459.pdf"
+            target="_blank"
+            title="Webseite des Volksbegehrens »Deutsche Wohnen & Co. Enteignen«"
+            class="text-primary underline hover:no-underline"
+          >
+            „Deutsche Wohnen & Co enteignen“</a
+          >
+          als sozialistisches Teufelszeug stigmatisiert, verschweigt ihr eigenes
+          konkretes Handeln vor Ort. Drei Beispiele:
         </p>
-        <br />
-        <p>
-          Am 1. Mai mussten wir bei uns im Bezirk Grunewald wieder erleben, wie
-          tausende Linksextremisten durch die Straßen radelten und munter
-          Parolen riefen wie: "Wir enteignen euch alle!"
+        <hr
+          class="
+            mt-10
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-10">
+          Erst im Oktober 2020 beschloss die hessische CDU zusammen mit den
+          Grünen eine Neufassung des Hessischen Enteignungsgesetzes. Enteignet
+          werden könne demnach, um
+          <a
+            href="http://starweb.hessen.de/cache/DRS/20/9/03459.pdf"
+            target="_blank"
+            title="Gesetzentwurf der Hessischen Landesregierung zur Änderung des Enteignungsgesetzes vom 25.08.2020"
+            class="text-primary underline hover:no-underline"
+          >
+            „Vorhaben zu verwirklichen, die dem Wohle der Allgemeinheit dienen,
+            insbesondere Einrichtungen für den Sport, das Gesundheitswesen und
+            andere soziale Zwecke“</a
+          >. Schon vor der Gesetzesänderung wurde in Hessen
+          <a
+            href="https://www.fr.de/hessen/hessen-enteignungen-grund-boden-sind-alltag-12820169.html"
+            target="_blank"
+            title="Enteignungen sind in Hessen Alltag | Frankfurter Rundschau vom 16.07.2019"
+            class="text-primary underline hover:no-underline"
+          >
+            fast monatlich enteignet.
+          </a>
         </p>
-        <br />
-        <p>
+        <hr
+          class="
+            mt-10
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-10">
           Dass der "Mietendeckel" genannte Betrug von Seiten des
           mieterfeindlichen rot-rot-grünen Senats zu Fall gebracht wurde, ist
           Glück im Unglück. Denn als Konsequenz ist nicht nur die künstliche
           Deckelung für Mietpreise vom Tisch, das Urteil nährt zugleich den
           Boden auf dem die Enteignungsforderungen nun erst recht gedeihen.
         </p>
-        <br />
-        <p>
+        <hr
+          class="
+            mt-10
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-10">
           <strong class="tracking-wide"
             >Wir verstehen das als einen Angriff auf das grundgesetzlich
             verankerte Eigentumsrecht an sich.</strong
@@ -321,6 +373,9 @@ export default defineComponent({
 </script>
 
 <style scoped>
+#beispiele {
+  counter-reset: samples-counter;
+}
 .book-icon {
   font-size: 40px;
   line-height: 1;
@@ -329,10 +384,31 @@ export default defineComponent({
   width: 85px;
   height: 81px;
 }
-h3, h4 {
+h3,
+h4 {
   hyphens: auto;
 }
 p {
   @apply font-medium;
+}
+.divider {
+  @apply relative;
+  counter-increment: samples-counter;
+}
+.divider::before {
+  content: counter(samples-counter);
+  @apply bg-gray-dark;
+  @apply text-white;
+  @apply rounded-full;
+  @apply border-4;
+  @apply border-gray-light;
+  @apply absolute;
+  @apply -top-6;
+  @apply flex;
+  @apply items-center;
+  @apply justify-center;
+  @apply h-11;
+  @apply w-11;
+  left: calc(50% - 1.4rem);
 }
 </style>
