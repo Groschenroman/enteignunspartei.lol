@@ -1,8 +1,10 @@
 body {
-  @apply font-chivo;
+  @apply font-sans;
   scroll-behavior: smooth;
 }
 
-.underline, hover\:underline {
-  text-decoration-skip-ink: auto;
+.underline,
+hover\:underline {
+  text-decoration-skip-ink: all;
+  text-underline-offset: 0.5em;
 }
