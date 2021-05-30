@@ -4,7 +4,6 @@
     <Hero />
     <Expropriation :states="states" :annualTotals="annualTotals" />
     <Analysis />
-    <Demands />
   </main>
   <Footer />
 </template>
@@ -13,7 +12,6 @@
 import { Options, Vue } from "vue-class-component";
 
 import Analysis from "./components/Analysis.vue";
-import Demands from "./components/Demands.vue";
 import Expropriation from "./components/Expropriation.vue";
 import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
@@ -30,7 +28,6 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface
     Hero,
     Expropriation,
     Analysis,
-    Demands,
     Footer,
   },
 })
