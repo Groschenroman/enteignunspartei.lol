@@ -1,9 +1,9 @@
 <template>
-  <h4 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
+  <h4 class="font-semibold text-xl mt-16">
     Enteignungen in Deutschland von 2009 bis 2020
   </h4>
-  <div id="column-chart" style="height: 70vh; width: 90vw"></div>
-  <div class="max-w-6xl mx-auto text-center text-sm text-gray-500">
+  <div id="column-chart" style="height: 70vh; width: 80vw"></div>
+  <div class="text-center text-sm text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
@@ -154,7 +154,7 @@ export default class ExpropriationChart extends Vue {
 
 <style scoped>
 #column-chart {
-  @apply max-w-6xl;
+  @apply container;
   @apply mx-auto;
 }
 </style>

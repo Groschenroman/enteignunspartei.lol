@@ -1,9 +1,9 @@
 <template>
-  <h4 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
+  <h4 class="font-semibold text-xl mt-16 px-5">
     Enteignungen im Jahr 2020 nach beteiligten Regierungsparteien
   </h4>
-  <div id="bar-chart" style="height: 70vh; width: 90vw"></div>
-  <div class="max-w-6xl mx-auto text-center text-sm text-gray-500">
+  <div id="bar-chart" style="height: 70vh; width: 80vw"></div>
+  <div class="text-center text-sm text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
@@ -206,7 +206,7 @@ export default class ExpropriationParties extends Vue {
 
 <style scoped>
 #bar-chart {
-  @apply max-w-6xl;
+  @apply container;
   @apply mx-auto;
 }
 </style>

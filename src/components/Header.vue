@@ -19,7 +19,7 @@
         <a
           href="/"
           title="CDU - Die Enteignungspartei"
-          class="block text-red logo-link"
+          class="block text-gray-dark logo-link"
         >
           <svg
             height="32"
@@ -53,7 +53,7 @@
         <!-- Menu -->
         <div class="flex" aria-label="Main Menu" :aria-expanded="showMenu">
           <button
-            @click="toggleMenu()"
+            @click="toggleMenu($event)"
             class="
               md:hidden
               md:w-0
@@ -88,7 +88,9 @@
                     md:py-0
                   "
                 >
-                  <a @click="toggleMenu()" href="#enteignungen">Enteignungen</a>
+                  <a @click="toggleMenu($event)" href="#zahlen-und-fakten"
+                    >Zahlen und Fakten</a
+                  >
                 </li>
                 <li
                   class="
@@ -98,7 +100,7 @@
                     md:py-0
                   "
                 >
-                  <a @click="toggleMenu()" href="#einschaetzungen"
+                  <a @click="toggleMenu($event)" href="#einschaetzungen"
                     >Einschätzungen</a
                   >
                 </li>
@@ -120,9 +122,16 @@ const window = { smoothScrollToElement: () => {} };
 export default class Header extends Vue {
   public showMenu = false;
 
-  public toggleMenu(): void {
+  public toggleMenu(event: Event): void {
     this.showMenu = !this.showMenu;
-    window.smoothScrollToElement();
+    async () => await window.smoothScrollToElement(); // Wait for scrolling to complete
+    // Close the mobile menu when clicking on a menu item
+    if (event && event.target) {
+      const target = event.target as HTMLElement;
+      if (target.nodeName.toLowerCase() === "a") {
+        this.showMenu = false;
+      }
+    }
   }
 }
 </script>

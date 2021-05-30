@@ -1,6 +1,5 @@
-/* eslint-disable prettier/prettier */
 <template>
-  <section id="enteignungen" class="w-screen bg-white py-16">
+  <section id="zahlen-und-fakten" class="w-screen bg-white py-16">
     <div class="container mx-auto px-5">
       <h3
         class="
@@ -20,7 +19,7 @@
           href="https://cdu-fraktion.berlin.de/index.php?ka=8&ska=47&idn=437"
           target="_blank"
           title="Webseite zum Beschluss der CDU-Fraktion Berlin vom 24.02.2021"
-          class="text-red underline hover:no-underline"
+          class="text-primary underline hover:no-underline"
           >„Auf Enteignung kann Berlin nicht bauen“</a
         >, sagt die Berliner CDU und argumentiert mit dem
         „verfassungsrechtlichen Schutz des Eigentums“ sowie dem „Prinzip der
@@ -35,16 +34,12 @@
         <strong
           >Seit Jahren steigt die Zahl der Enteignungen in Deutschland.</strong
         >
-        Laut einer Antwort, die das Bundesverkehrsministerium im August letzten
-        Jahres auf eine kleine Anfrage im Haushaltsausschuss gab, ist bundesweit
-        im Zeitraum von 2009 bis 2020 in insgesamt
+        Laut einer Antwort, die das Bundesverkehrsministerium im August
+        vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
+        ist bundesweit im Zeitraum von 2009 bis 2020 in insgesamt
         {{ annualTotalsNumber }} Fällen privates Eigentum von Bürgerinnen und
         Bürgern enteignet worden. Das sind im Schnitt
-        {{ annualTotalsAverage }} Enteignungen pro Jahr. Als werteorientierte
-        Christdemokraten nehmen wir diese Zahlen mit größter Besorgnis zur
-        Kenntnis. Zwei Tendenzen sind dabei jedoch besonders alarmierend: Nicht
-        nur werden immer weniger Enteignungsverfahren abgeschlossen, sondern es
-        werden obendrein sogar immer mehr solcher Verfahren eröffnet.
+        {{ annualTotalsAverage }} Enteignungen pro Jahr.
       </p>
       <ExpropriationChart v-if="annualTotals" :annualTotals="annualTotals" />
       <p class="mt-12">
@@ -190,4 +185,8 @@ export default class Expropriation extends Vue {
 }
 </script>
 
-<style scoped></style>
+<style scoped>
+p {
+  @apply font-medium;
+}
+</style>

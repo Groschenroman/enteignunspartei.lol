@@ -8,13 +8,11 @@ module.exports = {
         x2l: "1440px",
       },
       colors: {
-        primary: "#32302e", // dark (black-ish)
+        primary: "#bb232a", // dark (black-ish)
         secondary: "#fab200", // orange
         gray: {
           light: "#e7e7e7",
-        },
-        red: {
-          DEFAULT: "#BB232A",
+          dark: "#32302e",
         },
       },
       fontFamily: {

@@ -1,5 +1,5 @@
 <template>
-  <section id="einschaetzungen" class="w-screen bg-primary py-16">
+  <section id="einschaetzungen" class="w-screen bg-gray-light py-16">
     <h2
       class="
         max-w-max
