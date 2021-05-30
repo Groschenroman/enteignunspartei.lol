@@ -10,7 +10,7 @@
         href="/Antwort-BMVI-Enteignungen-2009-2020.pdf"
         target="_blank"
         title="Auflistung des BMVI über Enteignungsverfahren in Deutschland von 2009 bis 2020"
-        class="text-secondary underline hover:no-underline"
+        class="text-primary underline hover:no-underline"
         download
         >PDF Download</a
       >)</span

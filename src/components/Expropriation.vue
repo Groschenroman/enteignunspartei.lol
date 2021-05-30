@@ -47,43 +47,37 @@
         Jahr in obigem Diagramm ist auf dem Stand von Ende Mai 2020 und daher
         noch unvollständig. Eine erneute Anfrage im Haushaltsausschuss des
         Bundestages vom Februar dieses Jahres bietet eine genauere
-        Aufschlüsselung der Enteignungsverfahren nach Bundesländern. Demnach
-        gehören mit Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg
-        ({{ totalsByState?.BW }}), Brandenburg ({{ totalsByState?.BB }}),
-        Sachsen ({{ totalsByState?.SN }}), Nordrhein-Westfalen ({{
-          totalsByState?.NW
-        }}), Bayern ({{ totalsByState?.BY }}) und Schleswig-Holstein ({{
-          totalsByState?.SH
-        }})
-        <strong
-          >ausgerechnet <em>unionsgeführte</em> Länder zu den Spitzenreitern
-          beim Enteignen von Privateigentum.</strong
-        >
+        Aufschlüsselung der Enteignungsverfahren nach Bundesländern.
       </p>
       <ExpropriationMap v-if="states" :states="states" />
       <p class="mt-12">
-        Wie sich auch
+        <strong
+          >Ausgerechnet <em>unionsgeführte</em> Bundesländer sind die
+          Spitzenreiter beim Enteignen von Privateigentum:</strong
+        >
+        Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg ({{
+          totalsByState?.BW
+        }}), Brandenburg ({{ totalsByState?.BB }}), Sachsen ({{
+          totalsByState?.SN
+        }}), Nordrhein-Westfalen ({{ totalsByState?.NW }}), Bayern ({{
+          totalsByState?.BY
+        }}) und Schleswig-Holstein ({{ totalsByState?.SH }}) Wie sich auch
         <a
           href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
           target="_blank"
           title="200 Enteignungen für den Straßenbau | Tagesspiegel"
-          class="text-secondary underline hover:no-underline"
+          class="text-primary underline hover:no-underline"
           >wiederkehrenden</a
         >
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
           title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
-          class="text-secondary underline hover:no-underline ml-1"
+          class="text-primary underline hover:no-underline ml-1"
           >Presseberichten</a
         >
-        entnehmen lässt, ist die Zahl an Verfahren in Sachsen, einem Bundesland,
-        das von unserer Partei seit der Wende mit Sachverstand und
-        Wirtschaftskompetenz geführt wird, konstant hoch. Wir sind erschüttert
-        darüber, dass die Union gerade in Bezug auf die Bedeutung des Schutzes
-        und der Garantie von Privateigentum seit Jahrzehnten keine konsequente
-        Haltung zeigt. Enteignungen von Seiten der Union schaden dem Ansehen
-        unserer Partei.
+        entnehmen lässt, ist insbesondere die Zahl an Verfahren im seit jeher
+        CDU-geführten Sachsen konstant hoch.
       </p>
       <ExpropriationParties v-if="states" :states="states" />
     </div>

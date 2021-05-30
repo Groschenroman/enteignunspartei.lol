@@ -1,8 +1,8 @@
 <template>
-  <h4 class="max-w-6xl mx-auto font-semibold text-xl mt-10 px-5">
+  <h4 class="font-semibold text-xl mt-10">
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h4>
-  <p class="max-w-6xl mx-auto px-5">Diagramme anklicken für konkrete Zahlen</p>
+  <p>Diagramme anklicken für konkrete Zahlen</p>
   <div id="map" class="mt-11"></div>
   <dl
     class="
@@ -10,7 +10,6 @@
       sm:max-w-6xl
       mx-auto
       mt-8
-      px-5
       text-sm
       leading-tight
       flex flex-col
@@ -147,9 +146,9 @@
       </div>
     </div>
   </dl>
-  <div class="max-w-6xl mx-auto text-center text-sm text-gray-500 mt-10">
+  <div class="text-center text-sm text-gray-500 mt-10">
     <div class="text-gray-700 mb-2">
-      <i class="fa fa-exclamation-circle text-secondary mr-2"></i
+      <i class="fa fa-exclamation-circle text-gray-dark mr-2"></i
       ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum
     </div>
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
@@ -158,7 +157,7 @@
         href="/Antwort-BMVI-Enteignungen-2020-Bundesländer.pdf"
         target="_blank"
         title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
-        class="text-secondary underline hover:no-underline"
+        class="text-primary underline hover:no-underline"
         download
         >PDF Download</a
       >)</span

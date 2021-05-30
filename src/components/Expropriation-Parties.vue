@@ -1,5 +1,5 @@
 <template>
-  <h4 class="font-semibold text-xl mt-16 px-5">
+  <h4 class="font-semibold text-xl mt-16">
     Enteignungen im Jahr 2020 nach beteiligten Regierungsparteien
   </h4>
   <div id="bar-chart" style="height: 70vh; width: 80vw"></div>
@@ -10,7 +10,7 @@
         href="/Antwort-BMVI-Enteignungen-2020-Bundesländer.pdf"
         target="_blank"
         title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
-        class="text-secondary underline hover:no-underline"
+        class="text-primary underline hover:no-underline"
         download
         >PDF Download</a
       >)</span
