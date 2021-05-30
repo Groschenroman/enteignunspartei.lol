@@ -102,16 +102,6 @@
                     >Einschätzungen</a
                   >
                 </li>
-                <li
-                  class="
-                    p-4
-                    border-b-2 border-white border-opacity-50
-                    md:border-none
-                    md:py-0
-                  "
-                >
-                  <a @click="toggleMenu()" href="#forderungen">Forderungen</a>
-                </li>
               </ul>
             </nav>
           </div>
