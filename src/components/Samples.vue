@@ -38,7 +38,7 @@
             divider
           "
         />
-        <p class="mt-10">
+        <p class="mt-10 first-letter">
           Erst im Oktober 2020 beschloss die hessische CDU zusammen mit den
           Grünen eine Neufassung des Hessischen Enteignungsgesetzes. Enteignet
           werden könne demnach, um
@@ -390,6 +390,17 @@ h4 {
 }
 p {
   @apply font-medium;
+}
+p.first-letter::first-letter {
+  @apply text-6xl;
+  @apply leading-none;
+  @apply float-left;
+  @apply mr-1;
+}
+@supports (initial-letter: 1) or (-webkit-initial-letter: 1) {
+  p.first-letter::first-letter {
+    initial-letter: 3;
+  }
 }
 .divider {
   @apply relative;
