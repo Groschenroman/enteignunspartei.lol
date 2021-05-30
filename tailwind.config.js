@@ -20,25 +20,24 @@ module.exports = {
         },
       },
       fontFamily: {
-        chivo: "Chivo, sans-serif",
-      },
-      fontSize: {
-        "2xs": "0.625rem", // 10px
-      },
-      maxWidth: {
-        "2xs": "17.5rem", // 280px
-        xl: "1216px",
-      },
-      zIndex: {
-        "-10": "-10",
+        sans: [
+          "Kievit",
+          "Ubuntu",
+          "system-ui",
+          "BlinkMacSystemFont",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "Oxygen",
+          "Cantarell",
+          "Fira Sans",
+          "Droid Sans",
+          "Helvetica Neue",
+          "sans-serif",
+        ],
       },
     },
   },
-  variants: {
-    extend: {
-      order: ["responsive"],
-      backgroundColor: ["responsive", "hover", "odd", "even"],
-    },
-  },
+  variants: {},
   plugins: [],
 };

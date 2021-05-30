@@ -1,66 +1,28 @@
-/* chivo-300 - latin */
 @font-face {
-  font-family: 'Chivo';
-  font-style: normal;
-  font-weight: 300;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-300.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Light"), local("Chivo-Light"), url("../assets/fonts/chivo/chivo-v11-latin-300.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-300.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-300.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-300.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-300.svg#Chivo") format("svg");
-  /* Legacy iOS */
-}
-/* chivo-300italic - latin */
-@font-face {
-  font-family: 'Chivo';
-  font-style: italic;
-  font-weight: 300;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-300italic.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Light Italic"), local("Chivo-LightItalic"), url("../assets/fonts/chivo/chivo-v11-latin-300italic.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-300italic.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-300italic.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-300italic.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-300italic.svg#Chivo") format("svg");
-  /* Legacy iOS */
-}
-/* chivo-regular - latin */
-@font-face {
-  font-family: 'Chivo';
-  font-style: normal;
+  font-family: Kievit;
+  src: url(/fonts/kievit/CDUKievitWeb-Medium.eot);
+  src: url(/fonts/kievit/CDUKievitWeb-Medium.woff) format("woff");
   font-weight: 400;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-regular.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Regular"), local("Chivo-Regular"), url("../assets/fonts/chivo/chivo-v11-latin-regular.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-regular.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-regular.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-regular.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-regular.svg#Chivo") format("svg");
-  /* Legacy iOS */
-}
-/* chivo-900 - latin */
-@font-face {
-  font-family: 'Chivo';
   font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-900.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Black"), local("Chivo-Black"), url("../assets/fonts/chivo/chivo-v11-latin-900.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-900.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-900.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-900.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-900.svg#Chivo") format("svg");
-  /* Legacy iOS */
 }
-/* chivo-700italic - latin */
 @font-face {
-  font-family: 'Chivo';
+  font-family: Kievit;
+  src: url(/fonts/kievit/CDUKievitWeb-MediumItalic.eot);
+  src: url(/fonts/kievit/CDUKievitWeb-MediumItalic.woff) format("woff");
+  font-weight: 400;
   font-style: italic;
-  font-weight: 700;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-700.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Bold"), local("Chivo-Bold"), url("../assets/fonts/chivo/chivo-v11-latin-700italic.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-700italic.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-700italic.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-700italic.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-700italic.svg#Chivo") format("svg");
-  /* Legacy iOS */
 }
-/* chivo-700 - latin */
 @font-face {
-  font-family: 'Chivo';
-  font-style: normal;
+  font-family: Kievit;
+  src: url(/fonts/kievit/CDUKievitWeb-Bold.eot);
+  src: url(/fonts/kievit/CDUKievitWeb-Bold.woff) format("woff");
   font-weight: 700;
-  font-display: swap;
-  src: url("../assets/fonts/chivo/chivo-v11-latin-700.eot");
-  /* IE9 Compat Modes */
-  src: local("Chivo Bold"), local("Chivo-Bold"), url("../assets/fonts/chivo/chivo-v11-latin-700.eot?#iefix") format("embedded-opentype"), url("../assets/fonts/chivo/chivo-v11-latin-700.woff2") format("woff2"), url("../assets/fonts/chivo/chivo-v11-latin-700.woff") format("woff"), url("../assets/fonts/chivo/chivo-v11-latin-700.ttf") format("truetype"), url("../assets/fonts/chivo/chivo-v11-latin-700.svg#Chivo") format("svg");
-  /* Legacy iOS */
+  font-style: normal;
+}
+@font-face {
+  font-family: Kievit;
+  src: url(/fonts/kievit/CDUKievitWeb-BoldItalic.eot);
+  src: url(/fonts/kievit/CDUKievitWeb-BoldItalic.woff) format("woff");
+  font-weight: 700;
+  font-style: italic;
 }
