@@ -79,7 +79,7 @@
           </button>
           <div class="menu-wrapper">
             <nav class="mt-24 md:mt-0 w-3/5 md:w-full">
-              <ul class="md:flex text-sm uppercase font-semibold">
+              <ul class="md:flex text-sm uppercase tracking-wide font-semibold">
                 <li
                   class="
                     p-4
