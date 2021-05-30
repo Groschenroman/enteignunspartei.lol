@@ -1,28 +1,68 @@
 <template>
   <header class="fixed top-0 left-0 w-full z-50">
-    <div class="main-mobile-nav py-4 text-white">
-      <div class="flex w-full px-2 items-center justify-between">
+    <div class="header-menu md:flex md:items-center h-20 py-4 text-white">
+      <div
+        class="
+          flex
+          w-full
+          sm:max-w-screen-sm
+          md:max-w-screen-md
+          xl:max-w-screen-xl
+          x2l:max-w-screen-x2l
+          mx-auto
+          px-2
+          items-center
+          justify-between
+        "
+      >
         <!-- Logo -->
         <a
           href="/"
           title="CDU - Die Enteignungspartei"
           class="block text-red logo-link"
         >
-          <img
-            alt="CDU - Die Enteignungspartei"
-            title="CDU - Die Enteignungspartei"
-            src="../assets/img/cdu-logo.svg"
-            id="logo"
+          <svg
             height="32"
+            viewBox="0 0 54 16"
             width="108"
-            class="block h-full w-full text-red"
-          />
+            xmlns="http://www.w3.org/2000/svg"
+            class="cdu-logo"
+          >
+            <g
+              fill="#BB232A"
+              fill-rule="evenodd"
+              id="cdu-logo-group"
+              stroke="none"
+              stroke-width="1"
+            >
+              <path
+                d="M42.199.26L40.9 8.726c-.29 1.892.754 3.303 2.778 3.303 1.723 0 3.175-1.16 3.503-3.303L48.48.26h5.092l-1.22 7.952c-.672 4.383-3.116 7.4-9.036 7.4-3.934 0-6.116-1.422-7.057-3.256-.704-1.372-.736-2.987-.528-4.341L36.92.26h5.279z"
+                id="cdu-c"
+              ></path>
+              <path
+                d="M28.946 7.762c-.342 2.24-1.289 4.272-4.467 4.272h-2.756l1.31-8.548h2.456c1.177 0 1.888.184 2.428.628.897.74 1.262 2.12 1.029 3.648m-1.798-7.5h-8.693l-2.313 15.092h9.21c5.771 0 8.253-3.005 8.768-7.593.525-4.677-2.16-7.5-6.972-7.5"
+                id="cdu-D"
+              ></path>
+              <path
+                d="M14.78 11.335c-.76.235-2.502.435-4.236.435-3.911 0-5.265-1.838-5.12-4.009.16-2.417 2.248-4.125 6.304-4.125 1.636 0 3.385.419 3.81.551l.546-3.546C15.332.429 13.188 0 10.25 0 3.036 0 .569 3.987.099 6.905c-.66 4.104 1.958 8.709 8.91 8.709 2.216 0 4.48-.328 5.212-.668l.559-3.611z"
+                id="cdu-U"
+              ></path>
+            </g>
+          </svg>
         </a>
         <!-- Menu -->
         <div class="flex" aria-label="Main Menu" :aria-expanded="showMenu">
           <button
             @click="toggleMenu()"
-            class="lg:hidden lg:w-0 relative z-10 cursor-pointer menu-btn"
+            class="
+              md:hidden
+              md:w-0
+              md:h-0
+              relative
+              z-10
+              cursor-pointer
+              menu-btn
+            "
             :class="{ open: showMenu }"
           >
             <svg viewBox="0 0 100 100" width="50px" height="50px">
@@ -37,31 +77,39 @@
               ></path>
             </svg>
           </button>
-          <div
-            v-if="showMenu"
-            class="
-              absolute
-              top-0
-              left-0
-              h-screen
-              w-screen
-              flex
-              justify-center
-              text-center
-              bg-primary
-            "
-          >
-            <nav class="mt-24 w-3/5">
-              <ul class="text-base uppercase">
-                <li class="p-4 border-b-2 border-white border-opacity-50">
+          <div class="menu-wrapper">
+            <nav class="mt-24 md:mt-0 w-3/5 md:w-full">
+              <ul class="md:flex text-sm uppercase font-semibold">
+                <li
+                  class="
+                    p-4
+                    border-b-2 border-white border-opacity-50
+                    md:border-none
+                    md:py-0
+                  "
+                >
                   <a @click="toggleMenu()" href="#enteignungen">Enteignungen</a>
                 </li>
-                <li class="p-4 border-b-2 border-white border-opacity-50">
+                <li
+                  class="
+                    p-4
+                    border-b-2 border-white border-opacity-50
+                    md:border-none
+                    md:py-0
+                  "
+                >
                   <a @click="toggleMenu()" href="#einschaetzungen"
                     >Einschätzungen</a
                   >
                 </li>
-                <li class="p-4 border-b-2 border-white border-opacity-50">
+                <li
+                  class="
+                    p-4
+                    border-b-2 border-white border-opacity-50
+                    md:border-none
+                    md:py-0
+                  "
+                >
                   <a @click="toggleMenu()" href="#forderungen">Forderungen</a>
                 </li>
               </ul>
@@ -90,7 +138,8 @@ export default class Header extends Vue {
 </script>
 
 <style scoped>
-.main-mobile-nav {
+.header-menu {
+  @apply border-none;
   background-image: linear-gradient(
     to bottom,
     rgba(50, 48, 46, 0.8),
@@ -101,6 +150,22 @@ export default class Header extends Vue {
   @apply h-8;
   width: 108px;
 }
+/* Mobile menu */
+.menu-wrapper {
+  @apply absolute;
+  @apply top-0;
+  @apply left-0;
+  @apply hidden;
+  @apply h-screen;
+  @apply w-screen;
+  @apply bg-primary;
+  @apply justify-center;
+  @apply text-center;
+}
+.menu-btn.open + .menu-wrapper {
+  @apply flex;
+}
+/* Burger Icon */
 .menu-btn .line {
   fill: none;
   stroke: currentColor;
@@ -125,5 +190,18 @@ export default class Header extends Vue {
 .menu-btn.open .line2 {
   stroke-dasharray: 1 60;
   stroke-dashoffset: -30;
+}
+
+/* Main menu */
+@screen md {
+  .menu-wrapper {
+    @apply flex;
+    @apply static;
+    @apply bg-transparent;
+    @apply w-full;
+    @apply h-auto;
+    top: unset;
+    left: unset;
+  }
 }
 </style>
