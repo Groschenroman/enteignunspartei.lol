@@ -33,7 +33,7 @@ import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interfa
     annualTotals: Array,
   },
 })
-export default class ExpropriationChart extends Vue {
+export default class FactsChart extends Vue {
   annualTotals!: IAnnualTotalActions[];
   chart!: ColumnChart;
 

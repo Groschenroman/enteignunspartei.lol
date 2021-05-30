@@ -41,7 +41,7 @@
         Bürgern enteignet worden. Das sind im Schnitt
         {{ annualTotalsAverage }} Enteignungen pro Jahr.
       </p>
-      <ExpropriationChart v-if="annualTotals" :annualTotals="annualTotals" />
+      <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />
       <p class="mt-12">
         <strong>Aber damit nicht genug.</strong> Die Zahl für das vergangene
         Jahr in obigem Diagramm ist auf dem Stand von Ende Mai 2020 und daher
@@ -49,7 +49,7 @@
         Bundestages vom Februar dieses Jahres bietet eine genauere
         Aufschlüsselung der Enteignungsverfahren nach Bundesländern.
       </p>
-      <ExpropriationMap v-if="states" :states="states" />
+      <FactsMap v-if="states" :states="states" />
       <p class="mt-12">
         <strong
           >Ausgerechnet <em>unionsgeführte</em> Bundesländer sind die
@@ -79,7 +79,7 @@
         entnehmen lässt, ist insbesondere die Zahl an Verfahren im seit jeher
         CDU-geführten Sachsen konstant hoch.
       </p>
-      <ExpropriationParties v-if="states" :states="states" />
+      <FactsParties v-if="states" :states="states" />
     </div>
   </section>
 </template>
@@ -93,17 +93,17 @@ import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interfa
 import { IAnnualStateActions } from "src/interfaces/annual-state-actions.interface";
 import { IAction } from "src/interfaces/action.interface";
 
-const ExpropriationChart = defineAsyncComponent(
+const FactsChart = defineAsyncComponent(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  () => import("./Expropriation-Chart.vue") as any
+  () => import("./Facts-Chart.vue") as any
 );
-const ExpropriationMap = defineAsyncComponent(
+const FactsMap = defineAsyncComponent(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  () => import("./Expropriation-Map.vue") as any
+  () => import("./Facts-Map.vue") as any
 );
-const ExpropriationParties = defineAsyncComponent(
+const FactsParties = defineAsyncComponent(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  () => import("./Expropriation-Parties.vue") as any
+  () => import("./Facts-Parties.vue") as any
 );
 
 @Options({
@@ -112,12 +112,12 @@ const ExpropriationParties = defineAsyncComponent(
     annualTotals: Array,
   },
   components: {
-    ExpropriationChart,
-    ExpropriationMap,
-    ExpropriationParties,
+    FactsChart,
+    FactsMap,
+    FactsParties,
   },
 })
-export default class Expropriation extends Vue {
+export default class Facts extends Vue {
   // Statistical data
   states!: IState[];
   annualTotals!: IAnnualTotalActions[];

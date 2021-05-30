@@ -100,9 +100,7 @@
                     md:py-0
                   "
                 >
-                  <a @click="toggleMenu($event)" href="#einschaetzungen"
-                    >Einschätzungen</a
-                  >
+                  <a @click="toggleMenu($event)" href="#beispiele">Beispiele</a>
                 </li>
               </ul>
             </nav>

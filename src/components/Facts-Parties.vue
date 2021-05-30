@@ -31,7 +31,7 @@ import { IAction } from "src/interfaces/action.interface";
     states: Array,
   },
 })
-export default class ExpropriationParties extends Vue {
+export default class FactsParties extends Vue {
   states!: IState[];
   chart!: BarChart;
   totalsByState: { [key: string]: number } = {};

@@ -192,7 +192,7 @@ import { IAction } from "src/interfaces/action.interface";
     states: Array,
   },
 })
-export default class ExpropriationMap extends Vue {
+export default class FactsMap extends Vue {
   states!: IState[];
 
   // Map stuff

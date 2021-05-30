@@ -2,7 +2,7 @@
   <Header />
   <main>
     <Hero />
-    <Expropriation :states="states" :annualTotals="annualTotals" />
+    <Facts :states="states" :annualTotals="annualTotals" />
     <Analysis />
   </main>
   <Footer />
@@ -12,7 +12,7 @@
 import { Options, Vue } from "vue-class-component";
 
 import Analysis from "./components/Analysis.vue";
-import Expropriation from "./components/Expropriation.vue";
+import Facts from "./components/Facts.vue";
 import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
@@ -26,7 +26,7 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface
   components: {
     Header,
     Hero,
-    Expropriation,
+    Facts,
     Analysis,
     Footer,
   },
