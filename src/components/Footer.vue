@@ -56,12 +56,6 @@
         Union für Eigentum<br />
         im CDU Kreisverband Charlottenburg-Wilmersdorf
       </p>
-      <a
-        href="https://www.facebook.com/citycdu/"
-        target="_blank"
-        title="CDU Charlottenburg-Wilmersdorf auf Facebook"
-        ><i class="icon-facebook inline-block mt-6"></i
-      ></a>
       <ul class="flex mt-6 text-base leading-6 uppercase">
         <li><a href="/impressum" title="Impressum">Impressum</a></li>
         <li>
@@ -121,18 +115,11 @@ export default class Footer extends Vue {
 </script>
 
 <style scoped>
+h3 {
+  hyphens: auto;
+}
 .bottomlogo {
   width: 140px;
-}
-.icon-facebook::before {
-  content: "";
-  background-image: url("../assets/img/icon-facebook.svg");
-  width: 18px;
-  height: 18px;
-  @apply inline-block;
-  @apply bg-no-repeat;
-  @apply bg-contain;
-  @apply bg-center;
 }
 .py-50 {
   padding-top: 50px;

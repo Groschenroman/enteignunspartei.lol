@@ -21,9 +21,13 @@
             lg:text-5xl
             xl:text-6xl
             leading-normal
+            lg:leading-normal
+            xl:leading-normal
             font-semibold
             bg-gray-light
             p-2
+            md:px-3
+            lg:px-4
           "
         >
           Egal, was wir euch erzählen: wir #enteignen.
@@ -36,12 +40,16 @@
           inline-block
           mx-auto
           md:text-6xl
-          xl:text-5xl
+          xl:text-7xl
           leading-normal
+          md:leading-normal
+          xl:leading-normal
           font-medium
           bg-gray-light
           px-3
-          md:py-2
+          md:py-1
+          md:px-4
+          lg:px-5
         "
       >
         Seit Jahren.
@@ -78,6 +86,11 @@ h1,
 h2 {
   box-decoration-break: clone;
 }
+@media screen and (max-width: 640px) and (orientation: landscape) {
+  .hero {
+    @apply h-screen;
+  }
+}
 @media screen and (max-width: 767px) {
   h2 {
     font-size: 9vw;
@@ -87,6 +100,12 @@ h2 {
   .hero {
     background-image: url("../assets/img/Konrad-Adenauer-Haus_(Berlin)-by-Ansgar_Koreng-CC-BY-SA-3.0_(DE).jpg");
     height: 60vh;
+  }
+}
+@screen lg {
+  .hero {
+    background-image: url("../assets/img/Konrad-Adenauer-Haus_(Berlin)-by-Ansgar_Koreng-CC-BY-SA-3.0_(DE).jpg");
+    height: 80vh;
   }
 }
 </style>

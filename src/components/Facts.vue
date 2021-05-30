@@ -14,7 +14,7 @@
       >
         CDU – Die Enteignungspartei
       </h3>
-      <p class="mt-12">
+      <p class="mt-12 first-letter">
         <a
           href="https://cdu-fraktion.berlin.de/index.php?ka=8&ska=47&idn=437"
           target="_blank"
@@ -180,6 +180,9 @@ export default class Facts extends Vue {
 </script>
 
 <style scoped>
+h3 {
+  hyphens: auto;
+}
 p {
   @apply font-medium;
 }

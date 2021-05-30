@@ -1,20 +1,7 @@
 <template>
   <header class="fixed top-0 left-0 w-full z-50">
     <div class="header-menu md:flex md:items-center h-20 py-4 text-white">
-      <div
-        class="
-          flex
-          w-full
-          sm:max-w-screen-sm
-          md:max-w-screen-md
-          xl:max-w-screen-xl
-          x2l:max-w-screen-x2l
-          mx-auto
-          px-2
-          items-center
-          justify-between
-        "
-      >
+      <div class="container mx-auto px-5 flex items-center justify-between">
         <!-- Logo -->
         <a
           href="/"
@@ -82,25 +69,45 @@
               <ul class="md:flex text-sm uppercase tracking-wide font-semibold">
                 <li
                   class="
-                    p-4
                     border-b-2 border-white border-opacity-50
                     md:border-none
-                    md:py-0
                   "
                 >
-                  <a @click="toggleMenu($event)" href="#zahlen-und-fakten"
+                  <a
+                    @click="toggleMenu($event)"
+                    href="#zahlen-und-fakten"
+                    class="
+                      p-4
+                      md:py-0
+                      transition-colors
+                      duration-300
+                      ease-in-out
+                      md:hover:bg-secondary
+                      md:hover:text-gray-dark
+                    "
                     >Zahlen und Fakten</a
                   >
                 </li>
                 <li
                   class="
-                    p-4
                     border-b-2 border-white border-opacity-50
                     md:border-none
-                    md:py-0
                   "
                 >
-                  <a @click="toggleMenu($event)" href="#beispiele">Beispiele</a>
+                  <a
+                    @click="toggleMenu($event)"
+                    href="#beispiele"
+                    class="
+                      p-4
+                      md:py-0
+                      transition-colors
+                      duration-300
+                      ease-in-out
+                      md:hover:bg-secondary
+                      md:hover:text-gray-dark
+                    "
+                    >Beispiele</a
+                  >
                 </li>
               </ul>
             </nav>
