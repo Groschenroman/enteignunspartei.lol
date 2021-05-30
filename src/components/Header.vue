@@ -1,35 +1,20 @@
 <template>
-  <header
-    class="
-      fixed
-      h-9
-      w-screen
-      z-50
-      flex
-      justify-between
-      items-center
-      bg-secondary
-      text-white
-    "
-  >
-    <!-- Logo -->
-    <a
-      href="/"
-      title="Union für Eigentum | Arbeitskreis in der CDU Charlottenburg-Wilmersdorf"
-      class="relative block h-full bg-black logo-wrapper"
-    >
-      <img
-        alt="Union für Eigentum | Arbeitskreis in der CDU Charlottenburg-Wilmersdorf"
-        title="Union für Eigentum | Arbeitskreis in der CDU Charlottenburg-Wilmersdorf"
-        src="../assets/img/logo.svg"
-        id="logo"
-      />
-      <img
-        src="../assets/img/skew.svg"
-        class="skew absolute h-full w-auto top-0 right-0"
-        id="skew"
-      />
-    </a>
+  <header class="fixed top-0 left-0 w-full z-50">
+    <div class="main-mobile-nav py-4 text-white">
+      <div class="container flex w-full px-2 items-center justify-between">
+        <!-- Logo -->
+        <a href="/" title="CDU - Die Enteignungspartei" class="text-red">
+          <img
+            alt="CDU - Die Enteignungspartei"
+            title="CDU - Die Enteignungspartei"
+            src="../assets/img/cdu-logo.svg"
+            id="logo"
+            height="32"
+            class="text-red h-8 block"
+          />
+        </a>
+      </div>
+    </div>
     <div
       id="sharkmenu"
       class="
@@ -127,96 +112,11 @@ export default class Header extends Vue {
 </script>
 
 <style scoped>
-@screen lg {
-  header,
-  #sharkmenu,
-  nav {
-    height: 60px;
-  }
-}
-
-.logo-wrapper {
-  min-width: 141px;
-}
-@screen lg {
-  .logo-wrapper {
-    min-width: 192px;
-  }
-}
-
-#logo {
-  width: calc(140px - 40px);
-  padding-top: 10px;
-  margin-left: 20px;
-}
-@screen lg {
-  #logo {
-    @apply ml-5;
-    width: 135px;
-    padding-top: 15px;
-  }
-}
-.menu {
-  letter-spacing: 1.8px;
-  font-size: 18px;
-  padding-left: 6px;
-  padding-right: 6px;
-}
-@screen lg-down {
-  /* Hamburger Icon */
-  .menu-btn {
-    @apply pl-4;
-    @apply pr-10;
-    @apply text-sm;
-  }
-  .menu-btn::before,
-  .menu-btn::after {
-    content: "";
-    @apply block;
-    @apply box-content;
-    @apply border-t;
-    @apply border-t-2;
-    @apply border-solid;
-    @apply border-white;
-    @apply absolute;
-    height: 3px;
-    width: 22px;
-    right: 10px;
-    top: 22px;
-  }
-  .menu-btn::after {
-    @apply border-b;
-    @apply border-b-2;
-    @apply border-solid;
-    @apply border-white;
-    top: 12px;
-  }
-
-  .menu-btn + nav {
-    @apply absolute;
-    @apply bg-primary;
-    @apply border-t;
-    @apply border-solid;
-    @apply h-auto;
-    @apply py-3;
-    @apply right-0;
-    @apply w-screen;
-    top: 35px;
-    border-top-color: rgb(110, 110, 110);
-  }
-  .menu-btn + nav > .menu {
-    @apply bg-primary;
-  }
-  .menu-btn + nav:not(.flex) {
-    @apply hidden;
-  }
-  .social-icon {
-    @apply font-semibold;
-    @apply px-5;
-    @apply mt-px;
-    @apply mb-3;
-    @apply text-base;
-    margin-left: 3px;
-  }
+.main-mobile-nav {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(theme("colors.primary"), 0.8),
+    rgba(theme("colors.primary"), 0)
+  );
 }
 </style>
