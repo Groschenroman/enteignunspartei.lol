@@ -1,7 +1,7 @@
 <template>
-  <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
+  <h4 class="max-w-6xl mx-auto font-semibold text-xl mt-16 px-5">
     Enteignungen in Deutschland von 2009 bis 2020
-  </h3>
+  </h4>
   <div id="column-chart" style="height: 70vh; width: 90vw"></div>
   <div class="max-w-6xl mx-auto text-center text-sm text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur

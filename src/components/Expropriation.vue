@@ -1,12 +1,11 @@
 /* eslint-disable prettier/prettier */
 <template>
-  <section id="enteignungen" class="w-screen py-16">
-    <div class="max-w-max xl:max-w-xl mx-auto px-5">
-      <h2
+  <section id="enteignungen" class="w-screen bg-white py-16">
+    <div class="container mx-auto px-5">
+      <h3
         class="
           max-w-max
           xl:max-w-xl
-          mx-auto
           font-black
           text-3xl
           leading-9
@@ -14,8 +13,24 @@
           uppercase
         "
       >
-        Eigentum verpflichtet – zu seinem Schutz
-      </h2>
+        CDU – Die Enteignungspartei
+      </h3>
+      <p class="mt-12">
+        <a
+          href="https://cdu-fraktion.berlin.de/index.php?ka=8&ska=47&idn=437"
+          target="_blank"
+          title="Webseite zum Beschluss der CDU-Fraktion Berlin vom 24.02.2021"
+          class="text-red underline hover:no-underline"
+          >„Auf Enteignung kann Berlin nicht bauen“</a
+        >, sagt die Berliner CDU und argumentiert mit dem
+        „verfassungsrechtlichen Schutz des Eigentums“ sowie dem „Prinzip der
+        sozialen Marktwirtschaft“. Diese Argumentation fällt der Partei
+        ausgerechnet in dem Moment ein, wo von einer Enteignung privater
+        Immobilienkonzerne endlich einmal eine ganze Stadtgesellschaft
+        profitieren könnte. Wenn es aber gerade mal nicht um Mieter*innen geht,
+        dann ist die CDU bundesweit geradezu begeistert dabei vom Instrument der
+        Enteignung Gebrauch zu machen.
+      </p>
       <p class="mt-12">
         <strong
           >Seit Jahren steigt die Zahl der Enteignungen in Deutschland.</strong

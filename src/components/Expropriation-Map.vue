@@ -1,7 +1,7 @@
 <template>
-  <h3 class="max-w-6xl mx-auto font-semibold text-xl mt-10 px-5">
+  <h4 class="max-w-6xl mx-auto font-semibold text-xl mt-10 px-5">
     Enteignungsverfahren im Jahr 2020 nach Ländern
-  </h3>
+  </h4>
   <p class="max-w-6xl mx-auto px-5">Diagramme anklicken für konkrete Zahlen</p>
   <div id="map" class="mt-11"></div>
   <dl
