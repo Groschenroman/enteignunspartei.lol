@@ -1,57 +1,130 @@
 <!DOCTYPE html>
 <html lang="de">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Union für Eigentum | Arbeitskreis in der CDU Charlottenburg-Wilmersdorf</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="/apple-icon-114x114.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="/apple-icon-120x120.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="144x144"
+      href="/apple-icon-144x144.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="152x152"
+      href="/apple-icon-152x152.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/apple-icon-180x180.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/android-icon-192x192.png"
+    />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <title>CDU - Die Enteignungspartei</title>
+    <meta name="title" content="CDU - Die Enteignungspartei" />
+    <meta
+      name="description"
+      content="Die CDU Deutschlands ist die starke Enteignungspartei der Konzerne."
+    />
+
+    <meta property="og:title" content="CDU - Die Enteignungspartei" />
+    <meta
+      property="og:description"
+      content="Die CDU Deutschlands ist die starke Enteignungspartei der Konzerne."
+    />
+    <meta property="og:image" content="src/assets/img/lpp--default.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:title" content="CDU - Die Enteignungspartei" />
+    <meta
+      name="twitter:description"
+      content="Die CDU Deutschlands ist die starke Enteignungspartei der Konzerne."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="src/assets/img/lpp--default.jpg" />
   </head>
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
     <script src="src/assets/js/jquery-3.6.0.min.js"></script>
     <script>
-      $.when( $.ready ).then(function() {
+      $.when($.ready).then(function () {
         window.smoothScrollToElement = () => {
           // Select all links with hashes
           $('a[href*="#"]')
             // Remove links that don't actually link to anything
             .not('[href="#"]')
             .not('[href="#0"]')
-            .on('click', function(event) {
+            .on("click", function (event) {
               // On-page links
               if (
-                location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') 
-                && 
+                location.pathname.replace(/^\//, "") ==
+                  this.pathname.replace(/^\//, "") &&
                 location.hostname == this.hostname
               ) {
                 // Figure out element to scroll to
                 var target = $(this.hash);
-                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+                target = target.length
+                  ? target
+                  : $("[name=" + this.hash.slice(1) + "]");
                 // Does a scroll target exist?
                 if (target.length) {
                   // Only prevent default if animation is actually gonna happen
                   event.preventDefault();
-                  $('html, body').animate({
-                    scrollTop: (target.offset().top - 30)
-                  }, 600, function() {
-                    // Callback after animation
-                    // Must change focus!
-                    var $target = $(target);
-                    $target.trigger('focus');
-                    if ($target.is(":focus")) { // Checking if the target was focused
-                      return false;
-                    } else {
-                      $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
-                      $target.trigger('focus'); // Set focus again
-                    };
-                  });
+                  $("html, body").animate(
+                    {
+                      scrollTop: target.offset().top - 30,
+                    },
+                    600,
+                    function () {
+                      // Callback after animation
+                      // Must change focus!
+                      var $target = $(target);
+                      $target.trigger("focus");
+                      if ($target.is(":focus")) {
+                        // Checking if the target was focused
+                        return false;
+                      } else {
+                        $target.attr("tabindex", "-1"); // Adding tabindex for elements not focusable
+                        $target.trigger("focus"); // Set focus again
+                      }
+                    }
+                  );
                 }
               }
             });
-          }
+        };
         window.smoothScrollToElement();
       });
-    </script>  
+    </script>
   </body>
 </html>
