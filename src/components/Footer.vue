@@ -48,7 +48,7 @@
         <img
           alt="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
           title="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
-          src="../assets/img/logo.svg"
+          src="../assets/img/cdu-logo.svg"
         />
       </a>
       <p class="mt-8 text-sm font-light">
@@ -150,7 +150,6 @@ h3 {
   }
 }
 .copyright::after {
-  background: url("../assets/img/bevel-turquoise-r.svg") no-repeat;
   content: "";
   @apply absolute;
   @apply bg-contain;
