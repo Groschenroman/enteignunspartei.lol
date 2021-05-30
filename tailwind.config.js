@@ -10,8 +10,14 @@ module.exports = {
         "2lg": "1024px",
       },
       colors: {
-        primary: "#F7A600",
-        secondary: "#00B3CD",
+        primary: "#32302e", // dark (black-ish)
+        secondary: "#fab200", // orange
+        gray: {
+          light: "#e7e7e7",
+        },
+        red: {
+          DEFAULT: "#BB232A",
+        },
       },
       fontFamily: {
         chivo: "Chivo, sans-serif",
