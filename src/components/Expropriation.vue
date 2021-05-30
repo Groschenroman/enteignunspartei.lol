@@ -75,6 +75,7 @@
         Haltung zeigt. Enteignungen von Seiten der Union schaden dem Ansehen
         unserer Partei.
       </p>
+      <ExpropriationParties v-if="states" :states="states" />
     </div>
   </section>
 </template>
@@ -96,6 +97,10 @@ const ExpropriationMap = defineAsyncComponent(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   () => import("./Expropriation-Map.vue") as any
 );
+const ExpropriationParties = defineAsyncComponent(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  () => import("./Expropriation-Parties.vue") as any
+);
 
 @Options({
   props: {
@@ -105,6 +110,7 @@ const ExpropriationMap = defineAsyncComponent(
   components: {
     ExpropriationChart,
     ExpropriationMap,
+    ExpropriationParties,
   },
 })
 export default class Expropriation extends Vue {
