@@ -4,9 +4,6 @@ module.exports = {
   theme: {
     extend: {
       screens: {
-        "md-down": { max: "768px" },
-        lg: "900px",
-        "lg-down": { min: "0px", max: "900px" },
         "2lg": "1024px",
         x2l: "1440px",
       },
