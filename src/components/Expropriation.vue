@@ -1,6 +1,6 @@
 /* eslint-disable prettier/prettier */
 <template>
-  <section id="enteignungen" class="w-screen bg-white py-16">
+  <section id="enteignungen" class="w-screen py-16">
     <div class="max-w-max xl:max-w-xl mx-auto px-5">
       <h2
         class="

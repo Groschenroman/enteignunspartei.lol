@@ -90,7 +90,6 @@
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
           <div
             class="
-              bg-white
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
@@ -164,7 +163,6 @@
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
           <div
             class="
-              bg-white
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
@@ -252,7 +250,6 @@
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
           <div
             class="
-              bg-white
               text-secondary
               mr-6
               bg-contain bg-no-repeat bg-right-top
