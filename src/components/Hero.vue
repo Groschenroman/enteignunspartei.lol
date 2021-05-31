@@ -59,22 +59,19 @@
 </template>
 
 <script lang="ts">
-import { defineComponent } from "vue";
-export default defineComponent({
-  name: "Hero",
-  data() {
-    return {
-      isMounted: false,
-    };
-  },
+import { Vue } from "vue-class-component";
+
+export default class Hero extends Vue {
+  public isMounted = false;
+
   mounted(): void {
     this.$nextTick(() => {
       setTimeout(() => {
-        console.log("is mounted: ", this.isMounted);
+        console.log("isMounted: ", this.isMounted);
       }, 800);
     });
-  },
-});
+  }
+}
 </script>
 
 <style scoped>

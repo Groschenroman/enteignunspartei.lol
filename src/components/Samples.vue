@@ -361,15 +361,9 @@
 </template>
 
 <script lang="ts">
-import { ref, defineComponent } from "vue";
-export default defineComponent({
-  name: "Samples",
-  props: {},
-  setup: () => {
-    const count = ref(0);
-    return { count };
-  },
-});
+import { Vue } from "vue-class-component";
+
+export default class Samples extends Vue {}
 </script>
 
 <style scoped>
