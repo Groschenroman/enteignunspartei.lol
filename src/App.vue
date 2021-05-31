@@ -4,6 +4,7 @@
     <Hero />
     <Facts :states="states" :annualTotals="annualTotals" />
     <Samples />
+    <Context />
   </main>
   <Footer />
 </template>
@@ -11,6 +12,7 @@
 <script lang="ts">
 import { Options, Vue } from "vue-class-component";
 
+import Context from "./components/Context.vue";
 import Facts from "./components/Facts.vue";
 import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
@@ -24,6 +26,7 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface
 
 @Options({
   components: {
+    Context,
     Header,
     Hero,
     Facts,
