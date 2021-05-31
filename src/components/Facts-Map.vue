@@ -1,5 +1,5 @@
 <template>
-  <h4 class="font-semibold text-xl mt-10">
+  <h4 class="font-semibold text-2xl mt-10">
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h4>
   <p>Diagramme anklicken für konkrete Zahlen</p>
@@ -146,7 +146,7 @@
       </div>
     </div>
   </dl>
-  <div class="text-center text-sm text-gray-500 mt-10">
+  <div class="text-center text-base text-gray-500 mt-10">
     <div class="text-gray-700 mb-2">
       <i class="fa fa-exclamation-circle text-gray-dark mr-2"></i
       ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum

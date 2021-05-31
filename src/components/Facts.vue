@@ -183,7 +183,4 @@ export default class Facts extends Vue {
 h3 {
   hyphens: auto;
 }
-p {
-  @apply font-medium;
-}
 </style>

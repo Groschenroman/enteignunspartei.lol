@@ -9,3 +9,17 @@ hover\:underline {
   text-decoration-skip-ink: all;
   text-underline-offset: 0.15em;
 }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  hyphens: auto;
+}
+
+p {
+  @apply font-medium;
+  @apply text-xl;
+}
