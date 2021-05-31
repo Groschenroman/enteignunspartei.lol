@@ -29,9 +29,17 @@
         3 Beispiele
       </h3>
       <hr
-        class="mt-12 border-t border-gray-dark w-full sm:w-4/5 mx-auto divider"
+        class="
+          mt-12
+          relative
+          border-t border-gray-dark
+          w-full
+          sm:w-4/5
+          mx-auto
+          divider
+        "
       />
-      <p class="mt-10 first-letter">
+      <p class="mt-12 first-letter">
         Erst im Oktober 2020 beschloss die hessische CDU zusammen mit den Grünen
         eine Neufassung des Hessischen Enteignungsgesetzes. Enteignet werden
         könne demnach, um
@@ -55,9 +63,17 @@
         </a>
       </p>
       <hr
-        class="mt-10 border-t border-gray-dark w-full sm:w-4/5 mx-auto divider"
+        class="
+          mt-12
+          relative
+          border-t border-gray-dark
+          w-full
+          sm:w-4/5
+          mx-auto
+          divider
+        "
       />
-      <p class="mt-10">
+      <p class="mt-12">
         Dass der "Mietendeckel" genannte Betrug von Seiten des mieterfeindlichen
         rot-rot-grünen Senats zu Fall gebracht wurde, ist Glück im Unglück. Denn
         als Konsequenz ist nicht nur die künstliche Deckelung für Mietpreise vom
@@ -65,9 +81,17 @@
         Enteignungsforderungen nun erst recht gedeihen.
       </p>
       <hr
-        class="mt-10 border-t border-gray-dark w-full sm:w-4/5 mx-auto divider"
+        class="
+          mt-12
+          relative
+          border-t border-gray-dark
+          w-full
+          sm:w-4/5
+          mx-auto
+          divider
+        "
       />
-      <p class="mt-10 mb-5">
+      <p class="mt-12 mb-5">
         <strong class="tracking-wide"
           >Wir verstehen das als einen Angriff auf das grundgesetzlich
           verankerte Eigentumsrecht an sich.</strong
@@ -78,7 +102,7 @@
           href="https://www.eigentum-schuetzen.de/"
           target="_blank"
           title="Eigentum-Schützen"
-          class="underline hover:no-underline"
+          class="text-primary underline hover:no-underline"
           >www.eigentum-schuetzen.de</a
         >
         einen wichtigen Beitrag zum gesellschaftlichen Diskurs über Enteignung
@@ -112,23 +136,22 @@ p.first-letter::first-letter {
   }
 }
 .divider {
-  @apply relative;
   counter-increment: samples-counter;
 }
 .divider::before {
   content: counter(samples-counter);
-  @apply bg-gray-dark;
-  @apply text-white;
+  @apply bg-white;
   @apply rounded-full;
-  @apply border-4;
-  @apply border-gray-light;
+  @apply border;
+  @apply border-gray-dark;
+  @apply font-bold;
   @apply absolute;
-  @apply -top-6;
+  @apply -top-7;
   @apply flex;
   @apply items-center;
   @apply justify-center;
-  @apply h-11;
-  @apply w-11;
+  @apply h-14;
+  @apply w-14;
   left: calc(50% - 1.4rem);
 }
 </style>

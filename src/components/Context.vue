@@ -15,22 +15,12 @@
         Hintergrund
       </h3>
       <p class="mt-12">
-        Doch nun kommen linke Demagogen und propagieren die Vergesellschaftung
-        privater Immobilienkonzerne und wer weiß was noch alles folgen soll. Wir
-        haben eine Saat gesäht, die nun wie Unkraut aus dem Boden schießt. Wir
-        müssen unsere freiheitlich demokratische Grundordnung gegen die
-        Ideologie des Sozialismus verteidigen! Und das heißt im konkreten Fall,
-        unseren Grundrechtskatalog von jenen überflüssigen Reliquien zu
-        befreien, die ihn bedrohen.
-      </p>
-      <br />
-      <p>
         <strong class="tracking-wide"
-          >Ja, Enteignung ist laut Grundgesetz möglich - aber ist es deshalb
-          auch ökonomisch sinnvoll?</strong
+          >Enteignungen sind laut Grundgesetz ausdrücklich erlaubt.</strong
         >
-        Die Enteignungen für den Bau von Autobahnen und Bundesstraßen berufen
-        sich im Wesentlichen auf zwei gesetzliche Grundlagen.
+        Und sie sind ein bewährtes Mittel bei der Umsetzung von Vorhaben zum
+        Wohle der Allgemeinheit. Enteignungen für den Bau von Autobahnen und
+        Bundesstraßen fußen im Wesentlichen auf zwei gesetzlichen Grundlagen:
       </p>
       <article class="flex flex-col md:flex-row items-stretch mt-16">
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
@@ -62,8 +52,8 @@
           class="
             block
             w-full
-            bg-gray-300
-            text-gray-600
+            bg-gray-light
+            text-gray-dark
             py-6
             px-8
             mb-4
@@ -135,8 +125,8 @@
           class="
             block
             w-full
-            bg-gray-300
-            text-gray-600
+            bg-gray-light
+            text-gray-dark
             py-6
             px-8
             mb-4
@@ -187,10 +177,10 @@
         </main>
       </article>
       <p class="mt-12">
-        Die Enteignungsbefürworter berufen sich zudem auf einen
-        Grundgesetzartikel, der zu recht noch nie in der Geschichte der
-        Bundesrepublik zur Anwendung kam und die Enteignung von Immobilien, noch
-        dazu unter Marktwert, überhaupt erst ermöglicht.
+        Das Berliner Volksbegehren "Deutsche Wohnen &amp; Co Enteignen" beruft
+        sich zudem auf einen Grundgesetzartikel, der die Enteignung von
+        Immobilien ermöglicht, aber noch nie in der Geschichte der
+        Bundesrepublik zur Anwendung kam.
       </p>
       <article class="flex flex-col md:flex-row items-stretch mt-16">
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
@@ -222,8 +212,8 @@
           class="
             block
             w-full
-            bg-gray-300
-            text-gray-600
+            bg-gray-light
+            text-gray-dark
             py-6
             px-8
             mb-4
@@ -253,6 +243,22 @@
           </blockquote>
         </main>
       </article>
+      <p class="mt-12">
+        Ob der Bau neuer Autobahnen und Bundesstraßen allerdings zweifelsfrei
+        dem Wohle der Allgemeinheit dient, muss angesichts des Klimawandels, der
+        benötigten Verkehrswende und der Abgasmanipulationen der kriminellen
+        Autolobby radikal in Zweifel gezogen werden. Deutlich wohler wird der
+        Allgemeinheit hingegen, wenn wir dank der Enteignung profitorientierter
+        Immobilienkonzerne endlich wieder bezahlbare Wohnungen in unseren
+        Städten zurückgewinnen. Das wäre einen Riesenschritt weg vom Holzweg des
+        <a
+          href="https://www.mietenwahnsinn.info/"
+          target="_blank"
+          title="Berliner Bündnis gegen Mietenwahnsinn"
+          class="text-primary underline hover:no-underline"
+          >#Mietenwahnsinns</a
+        >.
+      </p>
     </div>
   </section>
 </template>

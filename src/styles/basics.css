@@ -23,3 +23,8 @@ p {
   @apply font-medium;
   @apply text-xl;
 }
+article p,
+article ol,
+article ul {
+  @apply text-lg;
+}
