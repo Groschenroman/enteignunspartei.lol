@@ -9,15 +9,8 @@
         </p>
         <p class="mt-12">
           <strong
-            >Für die Union beginnt und endet das Wohl der Allgemeinheit
-            allerdings auf dem Asphalt.</strong
-          >
-          <br />
-          <span class="font-mono bg-white py-1 px-2">ODER:</span>
-          <br />
-          <strong
-            >Für die Union beschränkt sich das Wohl der Allgemeinheit allerdings
-            auf das Fahren schneller Autos.</strong
+            >Für die Union reicht das Wohl der Allgemeinheit aber offenbar nur
+            bis zu den Leitplanken.</strong
           >
         </p>
         <p class="mt-12">
@@ -116,18 +109,19 @@
           "
         />
         <p class="mt-12 mb-5">
-          Im Rheinischen Braunkohlerevier werden trotz Kohleausstieg unter
-          anderem für den Tagebau Garzweiler II Dorfbewohner*innen enteignet und
-          zwangsumgesiedelt. Die
+          Im Rheinischen Braunkohlerevier werden trotz Kohleausstieg u.a. für
+          den Tagebau Garzweiler II ganze Dörfer zwangsumgesiedelt und ihre
+          Bewohner*innen zuvor enteignet.
           <a
             href="https://www.alle-doerfer-bleiben.de/doerfer/"
             target="_blank"
             title="Webseite der Initiative »Alle Dörfer bleiben«"
             class="text-primary underline hover:no-underline"
-            >betroffenen Dörfer</a
+            >Viele betroffene Dörfer</a
           >
-          wehren sich gegen die Zwangsumsiedlungen wegen privater Konzernprofite
-          und einer dreckigen Technologie ohne Zukunft. Und obwohl es bspw.
+          wehren sich gegen die Verwüstung ihrer Wohnorte für private
+          Konzernprofite und eine dreckige Technologie ohne Zukunft. Und obwohl
+          es bspw.
           <a
             href="https://www.youtube.com/watch?v=aJ6EaA_8ftk"
             target="_blank"
@@ -135,8 +129,8 @@
             class="text-primary underline hover:no-underline"
             >für das Dorf Pödelwitz einen Erfolg</a
           >
-          zu feiern gibt, kämpfen andere Dörfer weiterhin gegen CDU, RWE &amp;
-          Co.
+          zu feiern gibt, kämpfen andere noch immer gegen RWE, die Kohlelobby
+          und ihr politisches Rückgrat, die CDU.
         </p>
         <hr
           class="
@@ -160,8 +154,8 @@
           >
           demgemäß der Eigentümer eines fast ungenutzten Innenstadtgrundstücks
           zum Zwecke des Wohnungsbaus zu einteignen sei. Der politische Druck,
-          die Baulücke endlich zu schließen, war offenbar hoch genung, um die
-          CDU zur Einsicht in die Notwendigkeit zu bewegen.
+          die Baulücke endlich zu schließen, war so hoch, dass selbst CDU und
+          FDP zur Einsicht in die Notwendigkeit zu bewegen waren.
         </p>
       </div>
     </div>
