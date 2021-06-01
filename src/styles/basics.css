@@ -33,3 +33,9 @@ article ol,
 article ul {
   @apply text-lg;
 }
+@screen lg {
+  .max-read-width {
+    @apply w-2/3;
+    @apply mx-auto;
+  }
+}

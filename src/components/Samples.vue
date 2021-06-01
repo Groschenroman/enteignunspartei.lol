@@ -1,166 +1,169 @@
 <template>
   <section id="beispiele" class="w-screen bg-gray-light py-16">
     <div class="container mx-auto px-5">
-      <p>
-        Dass das Wohl der Allgemeinheit beim Bau einer länderverbindenden
-        Bundesstraße höher wiegt als das private Eigentumsrecht einer Person an
-        einem Stück Land, ist völlig einleuchtend.
-      </p>
-      <p class="mt-12">
-        <strong
-          >Für die Union beginnt und endet das Wohl der Allgemeinheit allerdings
-          auf dem Asphalt.</strong
+      <div class="max-read-width">
+        <p>
+          Dass das Wohl der Allgemeinheit beim Bau einer länderverbindenden
+          Bundesstraße höher wiegt als das private Eigentumsrecht einer Person
+          an einem Stück Land, ist völlig einleuchtend.
+        </p>
+        <p class="mt-12">
+          <strong
+            >Für die Union beginnt und endet das Wohl der Allgemeinheit
+            allerdings auf dem Asphalt.</strong
+          >
+          <br />
+          <span class="font-mono bg-white py-1 px-2">ODER:</span>
+          <br />
+          <strong
+            >Für die Union beschränkt sich das Wohl der Allgemeinheit allerdings
+            auf das Fahren schneller Autos.</strong
+          >
+        </p>
+        <p class="mt-12">
+          Denn was sie für Autofahrer*innen aktiv durchsetzt, will die Union ums
+          Verrecken nicht für Mieter*innen gelten lassen. Deshalb bedient sie
+          sich eines
+          <a
+            href="https://info.cdu-fraktion-berlin.de/de/eigentum-schuetzen"
+            target="_blank"
+            title="Anti-Volksbegehren Seite der Berliner CDU-Fraktion"
+            class="text-primary underline hover:no-underline"
+          >
+            scharfen, ideologischen Tons</a
+          >
+          und
+          <a
+            href="https://mitmachen.cdu.berlin/enteignung-stoppen/#lp-pom-text-695"
+            target="_blank"
+            title="Anti-Volksbegehren Seite der Berliner CDU-Fraktion"
+            class="text-primary underline hover:no-underline"
+          >
+            falschen Tatsachenbehauptungen</a
+          >
+          bei ihrem Kreuzzug gegen das Berliner Volksbegehren
+          <a
+            href="https://www.dwenteignen.de"
+            target="_blank"
+            title="Berliner Volksbegehren »Deutsche Wohnen & Co. Enteignen«"
+            class="text-primary underline hover:no-underline"
+          >
+            „Deutsche Wohnen & Co enteignen“.</a
+          >
+        </p>
+        <p class="mt-12">
+          Enteignungen für Hundertausende Mieter*innen als sozialistisches
+          Teufelszeug zu diffamieren, entblößt die verlogene Haltung der CDU zu
+          ihrem eigenen konkreten Handeln.
+        </p>
+        <h3
+          class="
+            max-w-max
+            xl:max-w-xl
+            font-black
+            text-3xl
+            leading-9
+            tracking-wide
+            uppercase
+            mt-12
+          "
         >
-        <br />
-        <span class="font-mono bg-white py-1 px-2">ODER:</span>
-        <br />
-        <strong
-          >Für die Union beschränkt sich das Wohl der Allgemeinheit allerdings
-          auf das Fahren schneller Autos.</strong
-        >
-      </p>
-      <p class="mt-12">
-        Denn was sie für Autofahrer*innen aktiv durchsetzt, will die Union ums
-        Verrecken nicht für Mieter*innen gelten lassen. Deshalb bedient sie sich
-        eines
-        <a
-          href="https://info.cdu-fraktion-berlin.de/de/eigentum-schuetzen"
-          target="_blank"
-          title="Anti-Volksbegehren Seite der Berliner CDU-Fraktion"
-          class="text-primary underline hover:no-underline"
-        >
-          scharfen, ideologischen Tons</a
-        >
-        und
-        <a
-          href="https://mitmachen.cdu.berlin/enteignung-stoppen/#lp-pom-text-695"
-          target="_blank"
-          title="Anti-Volksbegehren Seite der Berliner CDU-Fraktion"
-          class="text-primary underline hover:no-underline"
-        >
-          falschen Tatsachenbehauptungen</a
-        >
-        bei ihrem Kreuzzug gegen das Berliner Volksbegehren
-        <a
-          href="https://www.dwenteignen.de"
-          target="_blank"
-          title="Berliner Volksbegehren »Deutsche Wohnen & Co. Enteignen«"
-          class="text-primary underline hover:no-underline"
-        >
-          „Deutsche Wohnen & Co enteignen“.</a
-        >
-      </p>
-      <p class="mt-12">
-        Enteignungen für Hundertausende Mieter*innen als sozialistisches
-        Teufelszeug zu diffamieren, entblößt die verlogene Haltung der CDU zu
-        ihrem eigenen konkreten Handeln.
-      </p>
-      <h3
-        class="
-          max-w-max
-          xl:max-w-xl
-          font-black
-          text-3xl
-          leading-9
-          tracking-wide
-          uppercase
-          mt-12
-        "
-      >
-        3 Beispiele
-      </h3>
-      <hr
-        class="
-          mt-12
-          relative
-          border-t border-gray-dark
-          w-full
-          sm:w-4/5
-          mx-auto
-          divider
-        "
-      />
-      <p class="mt-12">
-        Erst im Oktober 2020 beschloss die hessische CDU zusammen mit den Grünen
-        eine Neufassung des Hessischen Enteignungsgesetzes. Enteignet werden
-        könne demnach, um
-        <a
-          href="http://starweb.hessen.de/cache/DRS/20/9/03459.pdf"
-          target="_blank"
-          title="Gesetzentwurf der Hessischen Landesregierung zur Änderung des Enteignungsgesetzes vom 25.08.2020"
-          class="text-primary underline hover:no-underline"
-        >
-          „Vorhaben zu verwirklichen, die dem Wohle der Allgemeinheit dienen,
-          insbesondere Einrichtungen für den Sport, das Gesundheitswesen und
-          andere soziale Zwecke“</a
-        >. Schon vor der Gesetzesänderung wurde in Hessen
-        <a
-          href="https://www.fr.de/hessen/hessen-enteignungen-grund-boden-sind-alltag-12820169.html"
-          target="_blank"
-          title="Enteignungen sind in Hessen Alltag | Frankfurter Rundschau vom 16.07.2019"
-          class="text-primary underline hover:no-underline"
-        >
-          fast monatlich enteignet.
-        </a>
-      </p>
-      <hr
-        class="
-          mt-12
-          relative
-          border-t border-gray-dark
-          w-full
-          sm:w-4/5
-          mx-auto
-          divider
-        "
-      />
-      <p class="mt-12 mb-5">
-        Im Rheinischen Braunkohlerevier werden trotz Kohleausstieg unter anderem
-        für den Tagebau Garzweiler II Dorfbewohner*innen enteignet und
-        zwangsumgesiedelt. Die
-        <a
-          href="https://www.alle-doerfer-bleiben.de/doerfer/"
-          target="_blank"
-          title="Webseite der Initiative »Alle Dörfer bleiben«"
-          class="text-primary underline hover:no-underline"
-          >betroffenen Dörfer</a
-        >
-        wehren sich gegen die Zwangsumsiedlungen wegen privater Konzernprofite
-        und einer dreckigen Technologie ohne Zukunft. Und obwohl es bspw.
-        <a
-          href="https://www.youtube.com/watch?v=aJ6EaA_8ftk"
-          target="_blank"
-          title="Youtube-Beitrag »Pödelwitz bleibt! Wie wir das Dorf vor der Braunkohle gerettet haben"
-          class="text-primary underline hover:no-underline"
-          >für das Dorf Pödelwitz einen Erfolg</a
-        >
-        zu feiern gibt, kämpfen andere Dörfer weiterhin gegen CDU, RWE &amp; Co.
-      </p>
-      <hr
-        class="
-          mt-12
-          relative
-          border-t border-gray-dark
-          w-full
-          sm:w-4/5
-          mx-auto
-          divider
-        "
-      />
-      <p class="mt-12">
-        2018
-        <a
-          href="https://www.welt.de/politik/deutschland/article192667349/Wohnungsnot-Wenn-CDU-und-FDP-ploetzlich-pro-Enteignung-sind.html"
-          target="_blank"
-          title="»Wenn CDU und FDP plötzlich für Enteignung sind«, Welt vom 29.04.2019"
-          class="text-primary underline hover:no-underline"
-          >stimmte die CDU in Köln für einen Antrag der Partei Die Linke,</a
-        >
-        demgemäß der Eigentümer eines fast ungenutzten Innenstadtgrundstücks zum
-        Zwecke des Wohnungsbaus zu einteignen sei. Der politische Druck, die
-        Baulücke endlich zu schließen, war offenbar hoch genung, um die CDU zur
-        Einsicht in die Notwendigkeit zu bewegen.
-      </p>
+          3 Beispiele
+        </h3>
+        <hr
+          class="
+            mt-12
+            relative
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-12">
+          Erst im Oktober 2020 beschloss die hessische CDU zusammen mit den
+          Grünen eine Neufassung des Hessischen Enteignungsgesetzes. Enteignet
+          werden könne demnach, um
+          <a
+            href="http://starweb.hessen.de/cache/DRS/20/9/03459.pdf"
+            target="_blank"
+            title="Gesetzentwurf der Hessischen Landesregierung zur Änderung des Enteignungsgesetzes vom 25.08.2020"
+            class="text-primary underline hover:no-underline"
+          >
+            „Vorhaben zu verwirklichen, die dem Wohle der Allgemeinheit dienen,
+            insbesondere Einrichtungen für den Sport, das Gesundheitswesen und
+            andere soziale Zwecke“</a
+          >. Schon vor der Gesetzesänderung wurde in Hessen
+          <a
+            href="https://www.fr.de/hessen/hessen-enteignungen-grund-boden-sind-alltag-12820169.html"
+            target="_blank"
+            title="Enteignungen sind in Hessen Alltag | Frankfurter Rundschau vom 16.07.2019"
+            class="text-primary underline hover:no-underline"
+          >
+            fast monatlich enteignet.
+          </a>
+        </p>
+        <hr
+          class="
+            mt-12
+            relative
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-12 mb-5">
+          Im Rheinischen Braunkohlerevier werden trotz Kohleausstieg unter
+          anderem für den Tagebau Garzweiler II Dorfbewohner*innen enteignet und
+          zwangsumgesiedelt. Die
+          <a
+            href="https://www.alle-doerfer-bleiben.de/doerfer/"
+            target="_blank"
+            title="Webseite der Initiative »Alle Dörfer bleiben«"
+            class="text-primary underline hover:no-underline"
+            >betroffenen Dörfer</a
+          >
+          wehren sich gegen die Zwangsumsiedlungen wegen privater Konzernprofite
+          und einer dreckigen Technologie ohne Zukunft. Und obwohl es bspw.
+          <a
+            href="https://www.youtube.com/watch?v=aJ6EaA_8ftk"
+            target="_blank"
+            title="Youtube-Beitrag »Pödelwitz bleibt! Wie wir das Dorf vor der Braunkohle gerettet haben"
+            class="text-primary underline hover:no-underline"
+            >für das Dorf Pödelwitz einen Erfolg</a
+          >
+          zu feiern gibt, kämpfen andere Dörfer weiterhin gegen CDU, RWE &amp;
+          Co.
+        </p>
+        <hr
+          class="
+            mt-12
+            relative
+            border-t border-gray-dark
+            w-full
+            sm:w-4/5
+            mx-auto
+            divider
+          "
+        />
+        <p class="mt-12">
+          2018
+          <a
+            href="https://www.welt.de/politik/deutschland/article192667349/Wohnungsnot-Wenn-CDU-und-FDP-ploetzlich-pro-Enteignung-sind.html"
+            target="_blank"
+            title="»Wenn CDU und FDP plötzlich für Enteignung sind«, Welt vom 29.04.2019"
+            class="text-primary underline hover:no-underline"
+            >stimmte die CDU in Köln für einen Antrag der Partei Die Linke,</a
+          >
+          demgemäß der Eigentümer eines fast ungenutzten Innenstadtgrundstücks
+          zum Zwecke des Wohnungsbaus zu einteignen sei. Der politische Druck,
+          die Baulücke endlich zu schließen, war offenbar hoch genung, um die
+          CDU zur Einsicht in die Notwendigkeit zu bewegen.
+        </p>
+      </div>
     </div>
   </section>
 </template>

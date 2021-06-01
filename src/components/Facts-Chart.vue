@@ -2,7 +2,7 @@
   <h4 class="font-semibold text-2xl mt-12">
     Enteignungen in Deutschland von 2009 bis 2020
   </h4>
-  <div id="column-chart" style="height: 70vh; width: 90vw"></div>
+  <div id="column-chart" style="height: 70vh; width: 59vw"></div>
   <div class="text-center text-base text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
@@ -156,5 +156,15 @@ export default class FactsChart extends Vue {
 #column-chart {
   @apply container;
   @apply mx-auto;
+}
+@media screen and (max-width: 768px) {
+  #column-chart {
+    width: 90vw !important;
+  }
+}
+@media screen and (min-width: 1749px) {
+  #column-chart {
+    width: 55vw !important;
+  }
 }
 </style>

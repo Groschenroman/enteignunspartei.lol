@@ -399,6 +399,11 @@ export default class FactsMap extends Vue {
     width: 75vw;
   }
 }
+@media screen and (min-width: 992px) {
+  #map {
+    width: 52.5vw;
+  }
+}
 .color::before {
   content: "";
   @apply absolute;

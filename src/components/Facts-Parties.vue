@@ -209,4 +209,19 @@ export default class FactsParties extends Vue {
   @apply container;
   @apply mx-auto;
 }
+@screen md {
+  #bar-chart {
+    width: 65vw !important;
+  }
+}
+@screen lg {
+  #bar-chart {
+    width: 60vw !important;
+  }
+}
+@media screen and (min-width: 1749px) {
+  #bar-chart {
+    width: 55vw !important;
+  }
+}
 </style>

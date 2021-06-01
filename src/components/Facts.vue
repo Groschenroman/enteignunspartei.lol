@@ -1,94 +1,96 @@
 <template>
   <section id="zahlen-und-fakten" class="w-screen bg-white py-16">
     <div class="container mx-auto px-5">
-      <h3
-        class="
-          max-w-max
-          xl:max-w-xl
-          font-black
-          text-3xl
-          leading-9
-          tracking-wide
-          uppercase
-        "
-      >
-        CDU – Die Enteignungspartei
-      </h3>
-      <p class="mt-12">
-        <a
-          href="https://cdu-fraktion.berlin.de/index.php?ka=8&ska=47&idn=437"
-          target="_blank"
-          title="Webseite zum Beschluss der CDU-Fraktion Berlin vom 24.02.2021"
-          class="text-primary underline hover:no-underline"
-          >„Auf Enteignung kann Berlin nicht bauen“</a
-        >, sagt die Berliner CDU und argumentiert mit dem
-        „verfassungsrechtlichen Schutz des Eigentums“ sowie dem „Prinzip der
-        sozialen Marktwirtschaft“. Diese Argumentation fällt der Partei
-        ausgerechnet in dem Moment ein, wo von einer Enteignung privater
-        Immobilienkonzerne endlich einmal eine ganze Stadtgesellschaft
-        profitieren könnte.
-      </p>
-      <p class="mt-12">
-        <strong
-          >Wenn es aber gerade mal nicht um die Interessen von Mieter*innen,
-          sondern von Konzernen, Baufirmen und der Autolobby geht, dann ist die
-          CDU bundesweit geradezu begeistert dabei vom Instrument der Enteignung
-          Gebrauch zu machen.</strong
+      <div class="max-read-width">
+        <h3
+          class="
+            max-w-max
+            xl:max-w-xl
+            font-black
+            text-3xl
+            leading-9
+            tracking-wide
+            uppercase
+          "
         >
-      </p>
-      <p class="mt-12">
-        Laut einer Antwort, die das Bundesverkehrsministerium im August
-        vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
-        gab es bundesweit im Zeitraum von 2009 bis 2020 insgesamt
-        {{ annualTotalsNumber }} Enteignungsverfahren. Im Schnitt also
-        {{ annualTotalsAverage }} Enteignungen pro Jahr.
-      </p>
-      <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />
-      <p class="mt-12">
-        Die Zahl für das Jahr 2020 in obigem Diagramm ist allerdings auf dem
-        Stand von Ende Mai vergangenen Jahres und daher noch unvollständig. Eine
-        erneute Anfrage im Haushaltsausschuss des Bundestages vom Februar 2021
-        lieferte neuere Zahlen und eine genauere Aufschlüsselung der
-        Enteignungsverfahren nach Bundesländern.
-      </p>
-      <FactsMap v-if="states" :states="states" />
-      <p class="mt-12">
-        <strong
-          >Ausgerechnet <em>unionsgeführte</em> Bundesländer sind die
-          Spitzenreiter beim Enteignen:</strong
-        >
-        Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg ({{
-          totalsByState?.BW
-        }}), Brandenburg ({{ totalsByState?.BB }}), Sachsen ({{
-          totalsByState?.SN
-        }}), Nordrhein-Westfalen ({{ totalsByState?.NW }}), Bayern ({{
-          totalsByState?.BY
-        }}) und Schleswig-Holstein ({{ totalsByState?.SH }}). Wie sich auch
-        <a
-          href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
-          target="_blank"
-          title="200 Enteignungen für den Straßenbau | Tagesspiegel vom 14.05.2019"
-          class="text-primary underline hover:no-underline mr-1:5"
-          >regelmäßig</a
-        >
-        <a
-          href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
-          target="_blank"
-          title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland vom 18.02.2020"
-          class="text-primary underline hover:no-underline mr-1:5"
-          >wiederkehrenden</a
-        >
-        <a
-          href="https://www.nd-aktuell.de/artikel/1149373.vergesellschaftung-sachsen-ist-beim-enteignen-spitzenreiter.html?sstr=sachsen|spitzenreiter|enteignen"
-          target="_blank"
-          title="Sachsen ist beim Enteignen Spitzenreiter | Neues Deutschland vom 11.03.2021"
-          class="text-primary underline hover:no-underline"
-          >Presseberichten</a
-        >
-        entnehmen lässt, ist insbesondere die Zahl an Verfahren im seit jeher
-        CDU-regierten Sachsen konstant hoch.
-      </p>
-      <FactsParties v-if="states" :states="states" />
+          CDU – Die Enteignungspartei
+        </h3>
+        <p class="mt-12">
+          <a
+            href="https://cdu-fraktion.berlin.de/index.php?ka=8&ska=47&idn=437"
+            target="_blank"
+            title="Webseite zum Beschluss der CDU-Fraktion Berlin vom 24.02.2021"
+            class="text-primary underline hover:no-underline"
+            >„Auf Enteignung kann Berlin nicht bauen“</a
+          >, sagt die Berliner CDU und argumentiert mit dem
+          „verfassungsrechtlichen Schutz des Eigentums“ sowie dem „Prinzip der
+          sozialen Marktwirtschaft“. Diese Argumentation fällt der Partei
+          ausgerechnet in dem Moment ein, wo von einer Enteignung privater
+          Immobilienkonzerne endlich einmal eine ganze Stadtgesellschaft
+          profitieren könnte.
+        </p>
+        <p class="mt-12">
+          <strong
+            >Wenn es aber gerade mal nicht um die Interessen von Mieter*innen,
+            sondern von Konzernen, Baufirmen und der Autolobby geht, dann ist
+            die CDU bundesweit geradezu begeistert dabei vom Instrument der
+            Enteignung Gebrauch zu machen.</strong
+          >
+        </p>
+        <p class="mt-12">
+          Laut einer Antwort, die das Bundesverkehrsministerium im August
+          vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
+          gab es bundesweit im Zeitraum von 2009 bis 2020 insgesamt
+          {{ annualTotalsNumber }} Enteignungsverfahren. Im Schnitt also
+          {{ annualTotalsAverage }} Enteignungen pro Jahr.
+        </p>
+        <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />
+        <p class="mt-12">
+          Die Zahl für das Jahr 2020 in obigem Diagramm ist allerdings auf dem
+          Stand von Ende Mai vergangenen Jahres und daher noch unvollständig.
+          Eine erneute Anfrage im Haushaltsausschuss des Bundestages vom Februar
+          2021 lieferte neuere Zahlen und eine genauere Aufschlüsselung der
+          Enteignungsverfahren nach Bundesländern.
+        </p>
+        <FactsMap v-if="states" :states="states" />
+        <p class="mt-12">
+          <strong
+            >Ausgerechnet <em>unionsgeführte</em> Bundesländer sind die
+            Spitzenreiter beim Enteignen:</strong
+          >
+          Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg ({{
+            totalsByState?.BW
+          }}), Brandenburg ({{ totalsByState?.BB }}), Sachsen ({{
+            totalsByState?.SN
+          }}), Nordrhein-Westfalen ({{ totalsByState?.NW }}), Bayern ({{
+            totalsByState?.BY
+          }}) und Schleswig-Holstein ({{ totalsByState?.SH }}). Wie sich auch
+          <a
+            href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
+            target="_blank"
+            title="200 Enteignungen für den Straßenbau | Tagesspiegel vom 14.05.2019"
+            class="text-primary underline hover:no-underline mr-1:5"
+            >regelmäßig</a
+          >
+          <a
+            href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
+            target="_blank"
+            title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland vom 18.02.2020"
+            class="text-primary underline hover:no-underline mr-1:5"
+            >wiederkehrenden</a
+          >
+          <a
+            href="https://www.nd-aktuell.de/artikel/1149373.vergesellschaftung-sachsen-ist-beim-enteignen-spitzenreiter.html?sstr=sachsen|spitzenreiter|enteignen"
+            target="_blank"
+            title="Sachsen ist beim Enteignen Spitzenreiter | Neues Deutschland vom 11.03.2021"
+            class="text-primary underline hover:no-underline"
+            >Presseberichten</a
+          >
+          entnehmen lässt, ist insbesondere die Zahl an Verfahren im seit jeher
+          CDU-regierten Sachsen konstant hoch.
+        </p>
+        <FactsParties v-if="states" :states="states" />
+      </div>
     </div>
   </section>
 </template>
