@@ -77,6 +77,7 @@
                     @click="toggleMenu($event)"
                     href="#zahlen-und-fakten"
                     class="
+                      block
                       p-4
                       transition-colors
                       duration-300
@@ -97,6 +98,7 @@
                     @click="toggleMenu($event)"
                     href="#beispiele"
                     class="
+                      block
                       p-4
                       transition-colors
                       duration-300
@@ -117,6 +119,7 @@
                     @click="toggleMenu($event)"
                     href="#hintergrund"
                     class="
+                      block
                       p-4
                       transition-colors
                       duration-300
