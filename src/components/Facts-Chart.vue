@@ -1,5 +1,5 @@
 <template>
-  <h4 class="font-semibold text-2xl mt-16">
+  <h4 class="font-semibold text-2xl mt-12">
     Enteignungen in Deutschland von 2009 bis 2020
   </h4>
   <div id="column-chart" style="height: 70vh; width: 90vw"></div>

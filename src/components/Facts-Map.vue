@@ -1,5 +1,5 @@
 <template>
-  <h4 class="font-semibold text-2xl mt-10">
+  <h4 class="font-semibold text-2xl mt-12">
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h4>
   <p>Diagramme anklicken für konkrete Zahlen</p>
