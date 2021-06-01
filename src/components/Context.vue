@@ -1,5 +1,5 @@
 <template>
-  <section id="beispiele" class="w-screen bg-white py-16">
+  <section id="hintergrund" class="w-screen bg-white py-16">
     <div class="container mx-auto px-5">
       <h3
         class="

@@ -78,7 +78,6 @@
                     href="#zahlen-und-fakten"
                     class="
                       p-4
-                      md:py-0
                       transition-colors
                       duration-300
                       ease-in-out
@@ -99,7 +98,6 @@
                     href="#beispiele"
                     class="
                       p-4
-                      md:py-0
                       transition-colors
                       duration-300
                       ease-in-out
@@ -107,6 +105,26 @@
                       md:hover:text-gray-dark
                     "
                     >Beispiele</a
+                  >
+                </li>
+                <li
+                  class="
+                    border-b-2 border-white border-opacity-50
+                    md:border-none
+                  "
+                >
+                  <a
+                    @click="toggleMenu($event)"
+                    href="#hintergrund"
+                    class="
+                      p-4
+                      transition-colors
+                      duration-300
+                      ease-in-out
+                      md:hover:bg-secondary
+                      md:hover:text-gray-dark
+                    "
+                    >Hintergrund</a
                   >
                 </li>
               </ul>
@@ -162,7 +180,7 @@ export default class Header extends Vue {
   @apply hidden;
   @apply h-screen;
   @apply w-screen;
-  @apply bg-primary;
+  @apply bg-gray-dark;
   @apply justify-center;
   @apply text-center;
 }

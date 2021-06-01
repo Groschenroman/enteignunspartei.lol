@@ -23,6 +23,11 @@ p {
   @apply font-medium;
   @apply text-xl;
 }
+a {
+  @apply whitespace-normal;
+  @apply break-words;
+  hyphens: auto;
+}
 article p,
 article ol,
 article ul {
