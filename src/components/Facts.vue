@@ -67,21 +67,21 @@
         <a
           href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
           target="_blank"
-          title="200 Enteignungen für den Straßenbau | Tagesspiegel"
+          title="200 Enteignungen für den Straßenbau | Tagesspiegel vom 14.05.2019"
           class="text-primary underline hover:no-underline mr-1:5"
           >regelmäßig</a
         >
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
-          title="200 Enteignungen für den Straßenbau | Tagesspiegel"
+          title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland vom 18.02.2020"
           class="text-primary underline hover:no-underline mr-1:5"
           >wiederkehrenden</a
         >
         <a
           href="https://www.nd-aktuell.de/artikel/1149373.vergesellschaftung-sachsen-ist-beim-enteignen-spitzenreiter.html?sstr=sachsen|spitzenreiter|enteignen"
           target="_blank"
-          title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
+          title="Sachsen ist beim Enteignen Spitzenreiter | Neues Deutschland vom 11.03.2021"
           class="text-primary underline hover:no-underline"
           >Presseberichten</a
         >
