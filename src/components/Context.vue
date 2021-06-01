@@ -18,22 +18,15 @@
         <strong class="tracking-wide"
           >Enteignungen sind laut Grundgesetz ausdrücklich erlaubt.</strong
         >
-        Für den Bau von Autobahnen und Bundesstraßen fußen die Verfahren
-        <a
-          href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
-          target="_blank"
-          title="200 Enteignungen für den Straßenbau | Tagesspiegel vom 14.05.2019"
-          class="text-primary underline hover:no-underline mr-1:5"
-          >Presseberichten</a
-        >
+        Für den Bau von Autobahnen und Bundesstraßen fußen die Verfahren im
+        Wesentlichen auf
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
           title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland vom 18.02.2020"
           class="text-primary underline hover:no-underline"
-          >zufolge</a
-        >
-        auf zwei gesetzlichen Grundlagen:
+          >zwei gesetzlichen Grundlagen</a
+        >:
       </p>
       <article class="flex flex-col md:flex-row items-stretch mt-16">
         <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
