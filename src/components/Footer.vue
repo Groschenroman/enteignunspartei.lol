@@ -1,7 +1,7 @@
 <template>
   <footer class="relative bottom-0 bg-primary text-white">
     <section class="bg-gray-dark py-20">
-      <div class="container mx-auto">
+      <div class="container mx-auto px-5">
         <div class="max-w-max">
           <h3
             class="
@@ -37,7 +37,7 @@
       </div>
     </section>
     <section class="bg-secondary py-20">
-      <div class="container mx-auto">
+      <div class="container mx-auto px-5">
         <div class="max-w-max">
           <h3
             class="
