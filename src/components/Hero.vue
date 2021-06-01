@@ -15,7 +15,7 @@
     "
   >
     <div class="container mx-auto px-4">
-      <div class="max-w-max lg:w-4/5">
+      <div class="max-w-max lg:w-4/5 2xl:w-3/5">
         <h1
           :class="{ animate: isMounted }"
           class="
@@ -25,7 +25,7 @@
             xl:text-6xl
             leading-normal
             lg:leading-normal
-            xl:leading-normal
+            xl:leading-snug
             font-semibold
             bg-gray-light
             p-2
@@ -111,7 +111,10 @@ export default class Hero extends Vue {
 }
 h1,
 h2 {
+  @apply break-words;
+  @apply whitespace-normal;
   box-decoration-break: clone;
+  hyphens: none;
 }
 @media screen and (max-width: 640px) and (orientation: landscape) {
   .hero {
