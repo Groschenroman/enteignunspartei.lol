@@ -1,104 +1,86 @@
 <template>
   <footer class="relative bottom-0 bg-primary text-white">
-    <section class="bg-secondary py-50">
-      <h3
-        class="
-          max-w-max
-          xl:max-w-xl
-          mx-auto
-          px-5
-          font-black
-          text-3xl text-center
-          leading-9
-          tracking-wide
-          uppercase
-        "
-      >
-        Du willst mitreden? Mitmachen?
-      </h3>
-      <h3
-        class="
-          max-w-max
-          xl:max-w-xl
-          mx-auto
-          px-5
-          font-light
-          text-3xl text-center
-          leading-9
-          tracking-wide
-          uppercase
-          mb-8
-        "
-      >
-        Super! Misch Dich ein!
-      </h3>
-      <p class="max-w-max xl:max-w-xl mx-auto text-center px-5">
-        <a href="https://www.city-cdu.de/" class="underline hover:no-underline"
-          >Hier</a
-        >
-        geht's zur Homepage des Kreisverbands CDU Charlottenburg-Wilmdersdorf
-      </p>
-    </section>
-    <section class="max-w-xl mx-auto px-6 lg:px-5 py-50">
-      <a
-        href="/"
-        title="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
-        class="relative block p-5 bg-black bottomlogo"
-      >
-        <img
-          alt="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
-          title="CDU Charlottenburg-Wilmersdorf | Union für Eigentum"
-          src="../assets/img/cdu-logo.svg"
-        />
-      </a>
-      <p class="mt-8 text-sm font-light">
-        Homepage des Arbeitskreises<br />
-        Union für Eigentum<br />
-        im CDU Kreisverband Charlottenburg-Wilmersdorf
-      </p>
-      <ul class="flex mt-6 text-base leading-6 uppercase">
-        <li><a href="/impressum" title="Impressum">Impressum</a></li>
-        <li>
-          <a href="/datenschutz" title="Datenschutz" class="ml-7"
-            >Datenschutz</a
+    <section class="bg-gray-dark py-20">
+      <div class="container mx-auto">
+        <div class="max-w-max">
+          <h3
+            class="
+              bg-white
+              text-black
+              py-1
+              px-3
+              font-semibold
+              text-2xl
+              tracking-wide
+              inline
+              title
+            "
           >
-        </li>
-      </ul>
-    </section>
-    <section class="bg-black flex justify-between items-center meta">
-      <div
-        class="
-          bg-secondary
-          h-full
-          py-5
-          text-2xs
-          leading-snug
-          sm:text-xs
-          md:leading-normal
-          font-light
-          text-left
-          md:text-right
-          copyright
-        "
-      >
-        @{{ year }} Union für Eigentum<br />
-        Alle Rechte vorbehalten.
-      </div>
-      <div
-        class="
-          uppercase
-          font-light
-          tracking-wide
-          px-5
-          text-right
-          leading-snug
-          md:leading-normal
-          subtle
-        "
-      >
-        Realisation Sharkbizz Media Gmbh &amp; Co.
+            Weiterführende Links
+          </h3>
+        </div>
+
+        <p class="mt-12 text-base flex flex-col">
+          <a
+            href="https://www.dwenteignen.de/"
+            title="Berliner Volksbegehren »Deutsche Wohnen &amp; Co. enteignen«"
+            class="no-underline hover:underline"
+            >Berliner Volksbegehren »Deutsche Wohnen &amp; Co. enteignen«</a
+          >
+          <a
+            href="https://www.mietenwahnsinn.info/"
+            title="Berliner Bündnis gegen #Mietenwahnsinn"
+            class="mt-8 no-underline hover:underline"
+            >Berliner Bündnis gegen #Mietenwahnsinn</a
+          >
+        </p>
       </div>
     </section>
+    <section class="bg-secondary py-20">
+      <div class="container mx-auto">
+        <div class="max-w-max">
+          <h3
+            class="
+              bg-white
+              text-black
+              py-1
+              px-3
+              font-semibold
+              text-2xl
+              tracking-wide
+              inline
+              title
+            "
+          >
+            Bleiben Sie informiert.<br />Jetzt aktiv werden und für eine
+            gerechtere Gesellschaft kämpfen:
+          </h3>
+        </div>
+        <p class="mt-12">
+          <a
+            href="https://www.werhatdergibt.org/"
+            title="Bündnis für Umverteilung »Wer hat, der gibt«"
+            class="
+              block
+              text-center
+              w-full
+              md:w-4/5
+              lg:w-2/5
+              bg-primary
+              px-5
+              py-2
+              text-lg
+              rounded-sm
+              btn
+            "
+            >Wer hat, der gibt</a
+          >
+        </p>
+      </div>
+    </section>
+    <section
+      class="bg-gray-dark flex justify-between items-center meta"
+    ></section>
   </footer>
 </template>
 
@@ -115,61 +97,17 @@ export default class Footer extends Vue {
 </script>
 
 <style scoped>
-h3 {
-  hyphens: auto;
+.title {
+  @apply whitespace-normal;
+  box-decoration-break: clone;
+  hyphens: none;
 }
-.bottomlogo {
-  width: 140px;
+.btn {
+  transform: scale(1);
+  transition: transform 0.2s ease-out;
+  will-change: transform;
 }
-.py-50 {
-  padding-top: 50px;
-  padding-bottom: 50px;
-}
-.meta {
-  @apply h-auto;
-}
-@screen md {
-  .meta {
-    height: 84px;
-  }
-}
-.copyright {
-  @apply relative;
-  padding-left: 30px;
-  padding-right: 30px;
-  width: 40%;
-}
-@screen md {
-  .copyright {
-    line-height: 22px;
-  }
-}
-@screen xl {
-  .copyright {
-    @apply w-1/4;
-  }
-}
-.copyright::after {
-  content: "";
-  @apply absolute;
-  @apply bg-contain;
-  @apply block;
-  @apply h-full;
-  @apply left-full;
-  @apply right-0;
-  @apply top-0;
-  @apply w-8;
-}
-.subtle {
-  @apply text-2xs;
-  @apply max-w-min;
-  color: #444;
-}
-@screen lg {
-  .subtle {
-    @apply max-w-max;
-    font-size: 11px;
-    line-height: 22px;
-  }
+.btn:hover {
+  transform: scale(0.95);
 }
 </style>
