@@ -68,14 +68,21 @@
           href="https://www.tagesspiegel.de/politik/verkehrsministerium-200-enteignungen-fuer-den-strassenbau/24341202.html"
           target="_blank"
           title="200 Enteignungen für den Straßenbau | Tagesspiegel"
-          class="text-primary underline hover:no-underline"
-          >wiederkehrenden</a
+          class="text-primary underline hover:no-underline mr-1:5"
+          >regelmäßig</a
         >
         <a
           href="https://www.rnd.de/politik/so-viele-enteignungen-gibt-es-in-deutschland-fur-den-strassenbau-WEIFUKTDVFF77JMAENZ3JB6FA4.html"
           target="_blank"
+          title="200 Enteignungen für den Straßenbau | Tagesspiegel"
+          class="text-primary underline hover:no-underline mr-1:5"
+          >wiederkehrenden</a
+        >
+        <a
+          href="https://www.nd-aktuell.de/artikel/1149373.vergesellschaftung-sachsen-ist-beim-enteignen-spitzenreiter.html?sstr=sachsen|spitzenreiter|enteignen"
+          target="_blank"
           title="So viele Enteignungen gibt es in Deutschland für den Straßenbau | Redaktionsnetzwerk Deutschland"
-          class="text-primary underline hover:no-underline ml-1"
+          class="text-primary underline hover:no-underline"
           >Presseberichten</a
         >
         entnehmen lässt, ist insbesondere die Zahl an Verfahren im seit jeher

@@ -35,6 +35,9 @@ module.exports = {
       fontSize: {
         "2xs": "0.625rem", // 10px
       },
+      margin: {
+        "1:5": "0.375rem", // 6px
+      },
       zIndex: {
         "-10": "-10",
       },
