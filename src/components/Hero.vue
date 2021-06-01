@@ -2,7 +2,9 @@
   <section
     class="
       w-screen
-      bg-bottom bg-cover bg-fixed bg-no-repeat
+      bg-bottom bg-cover
+      md:bg-fixed
+      bg-no-repeat
       flex flex-col
       justify-between
       pt-32
@@ -15,6 +17,7 @@
     <div class="container mx-auto px-4">
       <div class="max-w-max lg:w-4/5">
         <h1
+          :class="{ animate: isMounted }"
           class="
             inline
             text-2xl
@@ -28,6 +31,7 @@
             p-2
             md:px-3
             lg:px-4
+            title
           "
         >
           Egal, was wir euch erzählen: wir #enteignen.
@@ -36,6 +40,7 @@
     </div>
     <div class="container mx-auto text-center px-4">
       <h2
+        :class="{ animate: isMounted }"
         class="
           inline-block
           mx-auto
@@ -50,6 +55,7 @@
           md:py-1
           md:px-4
           lg:px-5
+          sub-title
         "
       >
         Seit Jahren.
@@ -67,14 +73,38 @@ export default class Hero extends Vue {
   mounted(): void {
     this.$nextTick(() => {
       setTimeout(() => {
-        console.log("isMounted: ", this.isMounted);
-      }, 800);
+        this.isMounted = true;
+      }, 1000);
     });
   }
 }
 </script>
 
 <style scoped>
+/* animations */
+@keyframes fadeInDown {
+  0% {
+    transform: translateY(-50%);
+    @apply opacity-0;
+  }
+  100% {
+    transform: translateY(0%);
+    @apply opacity-100;
+  }
+}
+.title,
+.sub-title {
+  transform: translateY(-50%);
+  @apply opacity-0;
+}
+.title.animate,
+.sub-title.animate {
+  animation: fadeInDown 800ms ease-in-out forwards;
+}
+.sub-title.animate {
+  animation-delay: 1s;
+}
+
 .hero {
   background-image: url("../assets/img/CDU_Bundesgeschaeftsstelle_Berlin-by-Thomas_Rhiele-CC-BY-SA-2.0-DE-Wikimedia.jpg");
   height: 85vh;
