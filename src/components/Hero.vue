@@ -14,7 +14,7 @@
       hero
     "
   >
-    <div class="container mx-auto px-4">
+    <div class="container mx-auto px-5">
       <div class="max-w-max lg:w-4/5 2xl:w-3/5">
         <h1
           :class="{ animate: isMounted }"
@@ -38,7 +38,7 @@
         </h1>
       </div>
     </div>
-    <div class="container mx-auto text-center px-4">
+    <div class="container mx-auto text-center px-5">
       <h2
         :class="{ animate: isMounted }"
         class="
