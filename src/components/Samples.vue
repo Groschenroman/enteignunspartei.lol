@@ -114,12 +114,27 @@
           divider
         "
       />
-      <p class="mt-12">
-        Dass der "Mietendeckel" genannte Betrug von Seiten des mieterfeindlichen
-        rot-rot-grünen Senats zu Fall gebracht wurde, ist Glück im Unglück. Denn
-        als Konsequenz ist nicht nur die künstliche Deckelung für Mietpreise vom
-        Tisch, das Urteil nährt zugleich den Boden auf dem die
-        Enteignungsforderungen nun erst recht gedeihen.
+      <p class="mt-12 mb-5">
+        Im Rheinischen Braunkohlerevier werden trotz Kohleausstieg unter anderem
+        für den Tagebau Garzweiler II Dorfbewohner*innen enteignet und
+        zwangsumgesiedelt. Die
+        <a
+          href="https://www.alle-doerfer-bleiben.de/doerfer/"
+          target="_blank"
+          title="Webseite der Initiative »Alle Dörfer bleiben«"
+          class="text-primary underline hover:no-underline"
+          >betroffenen Dörfer</a
+        >
+        wehren sich gegen die Zwangsumsiedlungen wegen privater Konzernprofite
+        und einer dreckigen Technologie ohne Zukunft. Und obwohl es bspw.
+        <a
+          href="https://www.youtube.com/watch?v=aJ6EaA_8ftk"
+          target="_blank"
+          title="Youtube-Beitrag »Pödelwitz bleibt! Wie wir das Dorf vor der Braunkohle gerettet haben"
+          class="text-primary underline hover:no-underline"
+          >für das Dorf Pödelwitz einen Erfolg</a
+        >
+        zu feiern gibt, kämpfen andere Dörfer weiterhin gegen CDU, RWE &amp; Co.
       </p>
       <hr
         class="
@@ -132,24 +147,19 @@
           divider
         "
       />
-      <p class="mt-12 mb-5">
-        <strong class="tracking-wide"
-          >Wir verstehen das als einen Angriff auf das grundgesetzlich
-          verankerte Eigentumsrecht an sich.</strong
-        >
-        Unsere Kollegen aus der Fraktion im Berliner Abgeordnetenhaus haben mit
-        der Seite
+      <p class="mt-12">
+        2018
         <a
-          href="https://www.eigentum-schuetzen.de/"
+          href="https://www.welt.de/politik/deutschland/article192667349/Wohnungsnot-Wenn-CDU-und-FDP-ploetzlich-pro-Enteignung-sind.html"
           target="_blank"
-          title="Eigentum-Schützen"
+          title="»Wenn CDU und FDP plötzlich für Enteignung sind«, Welt vom 29.04.2019"
           class="text-primary underline hover:no-underline"
-          >www.eigentum-schuetzen.de</a
+          >stimmte die CDU in Köln für einen Antrag der Partei Die Linke,</a
         >
-        einen wichtigen Beitrag zum gesellschaftlichen Diskurs über Enteignung
-        und den Wert des Privateigentums geleistet. Doch wir dürfen und können
-        uns vor der innerparteilichen Debatte in diesem Punkt nicht länger
-        herumdrücken.
+        demgemäß der Eigentümer eines fast ungenutzten Innenstadtgrundstücks zum
+        Zwecke des Wohnungsbaus zu einteignen sei. Der politische Druck, die
+        Baulücke endlich zu schließen, war offenbar hoch genung, um die CDU zur
+        Einsicht in die Notwendigkeit zu bewegen.
       </p>
     </div>
   </section>
