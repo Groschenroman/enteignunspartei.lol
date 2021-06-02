@@ -2,6 +2,9 @@
   <h4 class="font-semibold text-2xl mt-12">
     Enteignungen in Deutschland von 2009 bis 2020
   </h4>
+  <p class="text-gray-500">
+    im Rahmen des Baus von Autobahnen und Bundesstraßen
+  </p>
   <div id="column-chart" style="height: 70vh; width: 59vw"></div>
   <div class="text-center text-base text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur

@@ -172,10 +172,30 @@
           </main>
         </article>
         <p class="mt-12">
-          Das Berliner Volksbegehren "Deutsche Wohnen &amp; Co Enteignen" beruft
-          sich zudem auf einen Grundgesetzartikel, der die Enteignung von
-          Immobilien ermöglicht, aber noch nie in der Geschichte der
-          Bundesrepublik zur Anwendung kam.
+          Das Berliner Volksbegehren
+          <a
+            href="https://www.dwenteignen.de/"
+            target="_blank"
+            title="Berliner Volksbegehren »Deutsche Wohnen & Co. Enteignen«"
+            class="text-primary underline hover:no-underline"
+          >
+            „Deutsche Wohnen &amp; Co enteignen“</a
+          >
+          beruft sich zudem auf den Grundgesetzartikel 15, der in der Geschichte
+          der Bundesrepublik noch nie zur Anwendung kam und
+          <strong
+            >die angestrebte Überführung von Immobilien aus privatem
+            Konzerneigentum in öffentlichen, nicht-staatlichen Besitz</strong
+          >
+          mit demokratischen Kontrollmöglichkeiten, überhaupt erst ermöglicht.
+          Die FDP steht diesem Punkt der Verfassung feindlich gegenüber und
+          <a
+            href="https://www.fdp.de/sites/default/files/import/2019-05/7397-2019-04-26-bpt-entschieden-gegen-enteignung-durch-vergesellschaftung-bauen-statt-klauen.pdf"
+            target="_blank"
+            title="Beschluss der FDP zur Streichung von Grundgesetz Artikel 15 | PDF"
+            class="text-primary underline hover:no-underline"
+            >hat beschlossen, dieses Recht abzuschaffen.
+          </a>
         </p>
         <article class="flex flex-col md:flex-row items-stretch mt-16">
           <header class="flex flex-row items-center sm:flex-col mb-4 md:mb-0">
@@ -232,23 +252,6 @@
             </blockquote>
           </main>
         </article>
-        <p class="mt-12">
-          Ob der Bau neuer Autobahnen und Bundesstraßen allerdings zweifelsfrei
-          dem Wohle der Allgemeinheit dient, muss angesichts des Klimawandels,
-          der benötigten Verkehrswende und der Abgasmanipulationen der
-          kriminellen Autolobby radikal in Zweifel gezogen werden. Deutlich
-          wohler wird der Allgemeinheit hingegen, wenn wir dank der Enteignung
-          profitorientierter Immobilienkonzerne endlich wieder bezahlbare
-          Wohnungen in unseren Städten zurückgewinnen. Das wäre einen
-          Riesenschritt weg vom Holzweg des
-          <a
-            href="https://www.mietenwahnsinn.info/"
-            target="_blank"
-            title="Berliner Bündnis gegen Mietenwahnsinn"
-            class="text-primary underline hover:no-underline"
-            >#Mietenwahnsinns</a
-          >.
-        </p>
       </div>
     </div>
   </section>

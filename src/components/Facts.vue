@@ -31,17 +31,18 @@
         </p>
         <p class="mt-12">
           <strong
-            >Wenn es aber gerade mal nicht um die Interessen von Mieter*innen,
-            sondern von Konzernen, Baufirmen und der Autolobby geht, dann ist
-            die CDU bundesweit geradezu begeistert dabei vom Instrument der
-            Enteignung Gebrauch zu machen.</strong
+            >Wenn es aber gerade mal nicht um Mieter*innen, sondern um die
+            Interessen von Konzernen, Baufirmen oder der Autolobby geht, dann
+            greift die CDU so oft zum Mittel der Enteignung wie keine andere
+            Partei im Bundesgebiet.</strong
           >
         </p>
         <p class="mt-12">
           Laut einer Antwort, die das Bundesverkehrsministerium im August
           vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
-          gab es bundesweit im Zeitraum von 2009 bis 2020 insgesamt
-          {{ annualTotalsNumber }} Enteignungsverfahren. Im Schnitt also
+          fanden im Zeitraum von 2009 bis 2020 bundesweit insgesamt
+          {{ annualTotalsNumber }} Enteignungsverfahren im Zusammenhang mit dem
+          Bau von Autobahnen und Bundesstraßen statt. Im Schnitt also
           {{ annualTotalsAverage }} Enteignungen pro Jahr.
         </p>
         <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />

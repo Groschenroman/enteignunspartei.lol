@@ -130,6 +130,27 @@
                     >Hintergrund</a
                   >
                 </li>
+                <li
+                  class="
+                    border-b-2 border-white border-opacity-50
+                    md:border-none
+                  "
+                >
+                  <a
+                    @click="toggleMenu($event)"
+                    href="#fazit"
+                    class="
+                      block
+                      p-4
+                      transition-colors
+                      duration-300
+                      ease-in-out
+                      md:hover:bg-secondary
+                      md:hover:text-gray-dark
+                    "
+                    >Fazit</a
+                  >
+                </li>
               </ul>
             </nav>
           </div>

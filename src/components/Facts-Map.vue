@@ -2,7 +2,7 @@
   <h4 class="font-semibold text-2xl mt-12">
     Enteignungsverfahren im Jahr 2020 nach Ländern
   </h4>
-  <p>Diagramme anklicken für konkrete Zahlen</p>
+  <p class="text-gray-500">Diagramme anklicken für konkrete Zahlen</p>
   <div id="map" class="mt-11"></div>
   <dl
     class="

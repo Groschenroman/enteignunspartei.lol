@@ -5,6 +5,7 @@
     <Facts :states="states" :annualTotals="annualTotals" />
     <Samples />
     <Context />
+    <Summary />
   </main>
   <Footer />
 </template>
@@ -18,6 +19,7 @@ import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 import Samples from "./components/Samples.vue";
+import Summary from "./components/Summary.vue";
 
 import * as data from "./assets/data/data.json";
 import { IDb } from "./interfaces/db.interface";
@@ -31,6 +33,7 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface
     Hero,
     Facts,
     Samples,
+    Summary,
     Footer,
   },
 })

@@ -48,6 +48,32 @@
               ></i>
             </a>
             <a
+              href="https://www.dwenteignen.de/on-air-list/"
+              title="Podcast der Kampagne »Deutsche Wohnen &amp; Co. enteignen"
+              target="_blank"
+              class="mt-8 no-underline hover:underline max-w-max"
+            >
+              Podcast mit Hintergründen und Infos zur Kampagne »Deutsche Wohnen
+              &amp; Co. enteignen
+              <i
+                class="
+                  fas
+                  fa-angle-right
+                  inline-block
+                  bg-white
+                  text-gray-dark text-2xl
+                  px-2
+                  h-8
+                  w-8
+                  rounded-full
+                  text-center
+                  ml-2
+                  no-underline
+                  hover:no-underline
+                "
+              ></i>
+            </a>
+            <a
               href="https://www.mietenwahnsinn.info/"
               title="Berliner Bündnis gegen #Mietenwahnsinn"
               target="_blank"

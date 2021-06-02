@@ -36,16 +36,16 @@
           >
           bei ihrem Kreuzzug gegen das Berliner Volksbegehren
           <a
-            href="https://www.dwenteignen.de"
+            href="https://www.dwenteignen.de/"
             target="_blank"
             title="Berliner Volksbegehren »Deutsche Wohnen & Co. Enteignen«"
             class="text-primary underline hover:no-underline"
           >
-            „Deutsche Wohnen & Co enteignen“.</a
+            „Deutsche Wohnen &amp; Co enteignen“.</a
           >
         </p>
         <p class="mt-12">
-          Enteignungen für Hundertausende Mieter*innen als sozialistisches
+          Enteignungen für Hunderttausende Mieter*innen als sozialistisches
           Teufelszeug zu diffamieren, entblößt die verlogene Haltung der CDU zu
           ihrem eigenen konkreten Handeln.
         </p>
