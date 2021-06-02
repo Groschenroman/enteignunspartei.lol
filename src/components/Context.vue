@@ -30,15 +30,8 @@
           >:
         </p>
         <article class="flex flex-col md:flex-row items-stretch mt-16">
-          <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
-            <div
-              class="
-                text-secondary
-                mr-6
-                bg-contain bg-no-repeat bg-right-top
-                book-icon
-              "
-            >
+          <header class="flex flex-row items-center sm:flex-col mb-4 md:mb-0">
+            <div class="book-icon">
               <i class="fa fa-book"></i>
             </div>
             <h4
@@ -103,15 +96,8 @@
           </main>
         </article>
         <article class="flex flex-col md:flex-row items-stretch mt-16">
-          <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
-            <div
-              class="
-                text-secondary
-                mr-6
-                bg-contain bg-no-repeat bg-right-top
-                book-icon
-              "
-            >
+          <header class="flex flex-row items-center sm:flex-col mb-4 md:mb-0">
+            <div class="book-icon">
               <i class="fa fa-book"></i>
             </div>
             <h4
@@ -190,15 +176,8 @@
           Bundesrepublik zur Anwendung kam.
         </p>
         <article class="flex flex-col md:flex-row items-stretch mt-16">
-          <header class="flex flex-row sm:flex-col mb-4 md:mb-0">
-            <div
-              class="
-                text-secondary
-                mr-6
-                bg-contain bg-no-repeat bg-right-top
-                book-icon
-              "
-            >
+          <header class="flex flex-row items-center sm:flex-col mb-4 md:mb-0">
+            <div class="book-icon">
               <i class="fa fa-book"></i>
             </div>
             <h4
@@ -280,12 +259,19 @@ export default class Context extends Vue {}
 
 <style scoped>
 .book-icon {
-  font-size: 40px;
-  line-height: 1;
-  padding: 20px 30px 20px 15px;
-  min-width: 85px;
-  width: 85px;
-  height: 81px;
+  @apply flex;
+  @apply justify-center;
+  @apply items-center;
+  @apply text-secondary;
+  @apply bg-white;
+  @apply shadow;
+  @apply mr-6;
+  @apply text-4xl;
+  @apply leading-none;
+  @apply w-20;
+  @apply h-20;
+  @apply rounded-full;
+  min-width: 5rem;
 }
 h3,
 h4 {
