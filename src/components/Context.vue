@@ -54,6 +54,7 @@
               w-full
               bg-gray-light
               text-gray-dark
+              shadow-md
               py-6
               px-8
               mb-4
@@ -120,6 +121,7 @@
               w-full
               bg-gray-light
               text-gray-dark
+              shadow-md
               py-6
               px-8
               mb-4
@@ -200,6 +202,7 @@
               w-full
               bg-gray-light
               text-gray-dark
+              shadow-md
               py-6
               px-8
               mb-4
