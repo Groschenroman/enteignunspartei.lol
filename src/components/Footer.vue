@@ -209,9 +209,9 @@
               "
             >
               <div class="max-w-max text-sm">
-                <div class="mb-1">Wer hat, der gibt</div>
-                <div>Bündnis für Umverteilung</div>
-                <div class="text-gray-500">und Enteignung ;)</div>
+                <div>Wer hat, der gibt</div>
+                <div class="mt-1">Bündnis für Umverteilung</div>
+                <div class="mt-1 text-gray-500">und Enteignung ;)</div>
               </div>
               <div class="max-w-max mt-10 sm:mt-0">
                 <a
