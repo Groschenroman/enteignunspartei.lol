@@ -41,7 +41,7 @@
                   w-8
                   rounded-full
                   text-center
-                  ml-3
+                  ml-2
                   no-underline
                   hover:no-underline
                 "
@@ -66,7 +66,7 @@
                   w-8
                   rounded-full
                   text-center
-                  ml-3
+                  ml-2
                   no-underline
                   hover:no-underline
                 "
@@ -91,7 +91,7 @@
                   w-8
                   rounded-full
                   text-center
-                  ml-3
+                  ml-2
                   no-underline
                   hover:no-underline
                 "
@@ -116,7 +116,7 @@
                   w-8
                   rounded-full
                   text-center
-                  ml-3
+                  ml-2
                   no-underline
                   hover:no-underline
                 "
@@ -141,7 +141,7 @@
                   w-8
                   rounded-full
                   text-center
-                  ml-3
+                  ml-2
                   no-underline
                   hover:no-underline
                 "
