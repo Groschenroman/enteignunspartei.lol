@@ -2,6 +2,7 @@
   <Header />
   <main>
     <Hero />
+    <Sticky-Bar />
     <Facts :states="states" :annualTotals="annualTotals" />
     <Samples />
     <Context />
@@ -19,6 +20,7 @@ import Footer from "./components/Footer.vue";
 import Header from "./components/Header.vue";
 import Hero from "./components/Hero.vue";
 import Samples from "./components/Samples.vue";
+import StickyBar from "./components/Sticky-Bar.vue";
 import Summary from "./components/Summary.vue";
 
 import * as data from "./assets/data/data.json";
@@ -33,6 +35,7 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface
     Hero,
     Facts,
     Samples,
+    StickyBar,
     Summary,
     Footer,
   },

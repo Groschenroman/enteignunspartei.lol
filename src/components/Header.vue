@@ -1,12 +1,13 @@
 <template>
-  <header class="fixed top-0 left-0 w-full z-50">
+  <header class="fixed top-0 left-0 w-full z-10">
     <div class="header-menu md:flex md:items-center h-20 py-4 text-white">
       <div class="container mx-auto px-5 flex items-center justify-between">
         <!-- Logo -->
         <a
           href="/"
           title="CDU - Die Enteignungspartei"
-          class="block text-gray-dark logo-link"
+          class="logo-link"
+          id="cdu-logo"
         >
           <svg
             height="32"
@@ -46,7 +47,7 @@
               md:w-0
               md:h-0
               relative
-              z-10
+              z-30
               cursor-pointer
               menu-btn
             "
@@ -192,7 +193,9 @@ export default class Header extends Vue {
     rgba(50, 48, 46, 0)
   );
 }
-.logo-link {
+#cdu-logo {
+  @apply block;
+  @apply relative;
   @apply h-8;
   width: 108px;
 }

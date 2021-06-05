@@ -27,7 +27,15 @@
               title="45 Deutsche besitzen so viel wie die ärmere Hälfte der Bevölkerung | Spiegel Online vom 23.01.2018"
               target="_blank"
               class="underline hover:no-underline"
-              >wenigen alles gehört und sehr vielen nichts,</a
+              >wenigen alles gehört</a
+            >
+            und
+            <a
+              href="https://www.zeit.de/wirtschaft/2020-07/vermoegensverteilung-deutschland-diw-studie-ungleichheit"
+              title="»Das obere Prozent« | Die Zeit vom 14.07.2020"
+              target="_blank"
+              class="underline hover:no-underline"
+              >sehr vielen nichts,</a
             >
             ist nicht zukunftsfähig.</strong
           >
