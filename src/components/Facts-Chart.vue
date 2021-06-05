@@ -1,6 +1,6 @@
 <template>
   <h4 class="font-semibold text-2xl mt-12">
-    Enteignungen in Deutschland von 2009 bis 2020
+    Enteignungen in Deutschland von 2009 bis Mai 2020
   </h4>
   <p class="text-gray-500">
     im Rahmen des Baus von Autobahnen und Bundesstraßen

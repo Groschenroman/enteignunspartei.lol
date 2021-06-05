@@ -138,7 +138,7 @@
                 >
                   <a
                     @click="toggleMenu($event)"
-                    href="#fazit"
+                    href="#wer-hat-der-gibt"
                     class="
                       block
                       p-4
@@ -148,7 +148,7 @@
                       md:hover:bg-secondary
                       md:hover:text-gray-dark
                     "
-                    >Fazit</a
+                    >Wer hat, der gibt</a
                   >
                 </li>
               </ul>

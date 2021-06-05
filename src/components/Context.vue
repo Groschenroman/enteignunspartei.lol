@@ -194,7 +194,7 @@
             target="_blank"
             title="Beschluss der FDP zur Streichung von Grundgesetz Artikel 15 | PDF"
             class="text-primary underline hover:no-underline"
-            >hat beschlossen, dieses Recht abzuschaffen.
+            >hat beschlossen, dieses Recht abschaffen zu wollen.
           </a>
         </p>
         <article class="flex flex-col md:flex-row items-stretch mt-16">

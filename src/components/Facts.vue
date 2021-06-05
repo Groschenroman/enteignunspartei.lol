@@ -34,30 +34,42 @@
             >Wenn es aber gerade mal nicht um Mieter*innen, sondern um die
             Interessen von Konzernen, Baufirmen oder der Autolobby geht, dann
             greift die CDU so oft zum Mittel der Enteignung wie keine andere
-            Partei im Bundesgebiet.</strong
+            Partei in Deutschland.</strong
           >
         </p>
         <p class="mt-12">
           Laut einer Antwort, die das Bundesverkehrsministerium im August
           vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
-          fanden im Zeitraum von 2009 bis 2020 bundesweit insgesamt
+          fanden im Zeitraum von 2009 bis Mai 2020 bundesweit insgesamt
           {{ annualTotalsNumber }} Enteignungsverfahren im Zusammenhang mit dem
           Bau von Autobahnen und Bundesstraßen statt. Im Schnitt also
-          {{ annualTotalsAverage }} Enteignungen pro Jahr.
+          {{ annualTotalsAverage }} Enteignungen pro Jahr. Eine weitere Anfrage
+          von letztem Februar lieferte zudem vollständige Daten für das Jahr
+          2020, aufgeschlüsselt nach Bundesländern.
+        </p>
+        <p class="mt-12">
+          <strong>
+            Weder die Anfragen noch die Antworten sind auf der
+            <a
+              href="https://dip.bundestag.de/"
+              target="_blank"
+              title="Dokumentations- und Informationssystem für Parlamentsmaterialien"
+              class="text-primary underline hover:no-underline"
+              >Dokumentationsseite des Deutschen Bundestages</a
+            >
+            einsehbar. Auszüge waren in gelegentlichen Presseberichten
+            enthalten. Wir veröffentlichen diese Daten hier daher erstmals in
+            Gänze, um sie der Öffentlichkeit zugänglich zu machen.</strong
+          >
         </p>
         <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />
-        <p class="mt-12">
-          Die Zahl für das Jahr 2020 in obigem Diagramm ist allerdings auf dem
-          Stand von Ende Mai vergangenen Jahres und daher noch unvollständig.
-          Eine erneute Anfrage im Haushaltsausschuss des Bundestages vom Februar
-          2021 lieferte neuere Zahlen und eine genauere Aufschlüsselung der
-          Enteignungsverfahren nach Bundesländern.
-        </p>
         <FactsMap v-if="states" :states="states" />
         <p class="mt-12">
+          Obwohl CDU und CSU die DDR-Keule schwingen, sobald sie nur das Wort
+          "Enteignung" hören,
           <strong
-            >Ausgerechnet <em>unionsgeführte</em> Bundesländer sind die
-            Spitzenreiter beim Enteignen:</strong
+            >sind ausgerechnet unionsgeführte Bundesländer die Spitzenreiter
+            beim Enteignen:</strong
           >
           Sachsen-Anhalt ({{ totalsByState?.ST }}), Baden-Württemberg ({{
             totalsByState?.BW

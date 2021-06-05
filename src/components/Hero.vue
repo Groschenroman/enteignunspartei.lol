@@ -8,21 +8,21 @@
       flex flex-col
       justify-between
       pt-32
-      pb-7
+      pb-8
       lg:pt-48
-      lg:pb-10
+      lg:pb-20
       hero
     "
   >
     <div class="container mx-auto px-5">
-      <div class="max-w-max lg:w-4/5 2xl:w-3/5">
+      <div class="max-w-max md:w-3/5">
         <h1
           :class="{ animate: isMounted }"
           class="
             inline
             text-2xl
-            lg:text-5xl
-            xl:text-6xl
+            lg:text-4xl
+            xl:text-5xl
             leading-normal
             lg:leading-normal
             xl:leading-snug
@@ -42,23 +42,24 @@
       <h2
         :class="{ animate: isMounted }"
         class="
-          inline-block
+          inline
           mx-auto
-          md:text-6xl
-          xl:text-7xl
-          leading-normal
+          text-4xl
+          lg:text-5xl
+          xl:text-6xl
+          leading-none
           md:leading-normal
           xl:leading-normal
           font-medium
           bg-gray-light
           px-3
-          md:py-1
-          md:px-4
+          md:py-2
+          md:px-3
           lg:px-5
           sub-title
         "
       >
-        Seit Jahren.
+        Nur nicht da, wo wir sollten.
       </h2>
     </div>
   </section>
@@ -119,11 +120,6 @@ h2 {
 @media screen and (max-width: 640px) and (orientation: landscape) {
   .hero {
     @apply h-screen;
-  }
-}
-@media screen and (max-width: 767px) {
-  h2 {
-    font-size: 9vw;
   }
 }
 @screen md {

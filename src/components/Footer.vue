@@ -341,7 +341,7 @@
                 </a>
               </div>
             </div>
-            <div class="max-w-max text-sm mt-5 mb-8">
+            <div class="max-w-max text-sm mt-5">
               <div class="mt-5">Bildnachweise:</div>
               <a
                 href="https://de.wikipedia.org/wiki/Konrad-Adenauer-Haus_(Berlin)#/media/Datei:CDU_Bundesgeschaeftsstelle_Berlin.jpg"
@@ -375,6 +375,11 @@
               >
                 »Konrad-Adenauer-Haus« | Ansgar Koreng CC-BY-SA-3.0 @ Wikimedia
               </a>
+            </div>
+            <div class="max-w-max text-sm mt-5 mb-6">
+              <div class="mt-5 text-gray-300">
+                Diese Seite verwendet keine Cookies.
+              </div>
             </div>
             <hr class="border-t border-white border-solid my-5" />
             <div
