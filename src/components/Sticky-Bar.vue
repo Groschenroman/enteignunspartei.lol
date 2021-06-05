@@ -54,11 +54,15 @@ export default class StickyBar extends Vue {
       if (this.whdgLogo && this.logoBoxTop) {
         if (window.pageYOffset > this.logoBoxTop) {
           requestAnimationFrame(() => {
-            this.whdgLogo.classList.add("sticks");
+            if (this.whdgLogo) {
+              this.whdgLogo.classList.add("sticks");
+            }
           });
         } else {
           requestAnimationFrame(() => {
-            this.whdgLogo.classList.remove("sticks");
+            if (this.whdgLogo) {
+              this.whdgLogo.classList.remove("sticks");
+            }
           });
         }
       }
