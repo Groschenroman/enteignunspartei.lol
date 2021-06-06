@@ -48,18 +48,19 @@
           2020, aufgeschlüsselt nach Bundesländern.
         </p>
         <p class="mt-12">
-          <strong>
-            Weder die Anfragen noch die Antworten sind auf der
-            <a
-              href="https://dip.bundestag.de/"
-              target="_blank"
-              title="Dokumentations- und Informationssystem für Parlamentsmaterialien"
-              class="text-primary underline hover:no-underline"
-              >Dokumentationsseite des Deutschen Bundestages</a
-            >
-            einsehbar. Auszüge waren in gelegentlichen Presseberichten
-            enthalten. Wir veröffentlichen diese Daten hier daher erstmals in
-            Gänze, um sie der Öffentlichkeit zugänglich zu machen.</strong
+          Weder die Anfragen noch die Antworten sind auf der
+          <a
+            href="https://dip.bundestag.de/"
+            target="_blank"
+            title="Dokumentations- und Informationssystem für Parlamentsmaterialien"
+            class="text-primary underline hover:no-underline"
+            >Dokumentationsseite des Deutschen Bundestages</a
+          >
+          einsehbar. Lediglich Auszüge waren in gelegentlichen Presseberichten
+          enthalten.
+          <strong
+            >Wir veröffentlichen diese Daten hier daher erstmals in Gänze, um
+            sie der Öffentlichkeit zugänglich zu machen.</strong
           >
         </p>
         <FactsChart v-if="annualTotals" :annualTotals="annualTotals" />
