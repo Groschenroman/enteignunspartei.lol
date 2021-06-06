@@ -2,7 +2,7 @@
   <h4 class="font-semibold text-2xl mt-12">
     Enteignungen im Jahr 2020 nach Regierungsparteien
   </h4>
-  <div id="bar-chart" style="height: 70vh; width: 90vw"></div>
+  <div id="bar-chart" style="height: 80vh; width: 90vw"></div>
   <div class="text-center text-base text-gray-500">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
@@ -208,6 +208,21 @@ export default class FactsParties extends Vue {
 #bar-chart {
   @apply container;
   @apply mx-auto;
+}
+@media screen and (orientation: landscape) and (max-height: 440px) {
+  #bar-chart {
+    height: 100vh !important;
+  }
+}
+@media screen and (min-width: 390px) {
+  #bar-chart {
+    width: calc(100vw - 4rem) !important;
+  }
+}
+@screen sm {
+  #bar-chart {
+    height: 70vh !important;
+  }
 }
 @screen md {
   #bar-chart {
