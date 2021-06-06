@@ -170,9 +170,10 @@
             >stimmte die CDU in Köln für einen Antrag der Partei Die Linke,</a
           >
           demgemäß der Eigentümer eines fast ungenutzten Innenstadtgrundstücks
-          zum Zwecke des Wohnungsbaus zu einteignen sei. Der politische Druck,
+          zum Zwecke des Wohnungsbaus zu enteignen sei. Der politische Druck,
           die Baulücke endlich zu schließen, war so hoch, dass selbst CDU und
-          FDP zur Einsicht in die Notwendigkeit zu bewegen waren.
+          FDP – zumindest vorübergehend – zur Einsicht in die Notwendigkeit zu
+          bewegen waren.
         </p>
       </div>
     </div>
