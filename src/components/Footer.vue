@@ -14,7 +14,7 @@
                 text-2xl
                 tracking-wide
                 inline
-                title
+                heading
               "
             >
               Weiterführende Links
@@ -191,7 +191,7 @@
                 text-2xl
                 tracking-wide
                 inline
-                title
+                heading
               "
             >
               Bleiben Sie informiert.<br />Jetzt aktiv werden und für eine
@@ -426,7 +426,7 @@ export default class Footer extends Vue {
 </script>
 
 <style scoped>
-.title {
+.heading {
   @apply whitespace-normal;
   box-decoration-break: clone;
   hyphens: none;

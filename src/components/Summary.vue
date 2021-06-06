@@ -13,7 +13,7 @@
               text-2xl
               tracking-wide
               inline
-              title
+              heading
             "
           >
             Wer hat, der gibt
