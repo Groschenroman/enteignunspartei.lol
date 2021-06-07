@@ -481,7 +481,7 @@ export default class Hero extends Vue {
   animation: fadeInDown 800ms ease-in-out forwards;
 }
 .sub-title.animate {
-  animation-delay: 1s;
+  animation-delay: 1.4s;
 }
 
 .hero {
