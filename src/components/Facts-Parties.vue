@@ -7,7 +7,7 @@
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
-        href="/Antwort-BMVI-Enteignungen-2020-Bundesländer.pdf"
+        href="/Antwort-BMVI-Enteignungen-2020.pdf"
         target="_blank"
         title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
         class="text-primary underline hover:no-underline"
