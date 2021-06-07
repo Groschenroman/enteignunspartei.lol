@@ -44,7 +44,7 @@
           {{ annualTotalsNumber }} Enteignungsverfahren im Zusammenhang mit dem
           Bau von Autobahnen und Bundesstraßen statt. Im Schnitt also
           {{ annualTotalsAverage }} Enteignungen pro Jahr. Eine weitere Anfrage
-          von letztem Februar lieferte zudem vollständige Daten für das Jahr
+          von letztem Februar lieferte zudem vollständigere Daten für das Jahr
           2020, aufgeschlüsselt nach Bundesländern.
         </p>
         <p class="mt-12">
