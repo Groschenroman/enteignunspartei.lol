@@ -335,11 +335,6 @@ export default class FactsMap extends Vue {
     const BaseOSMLayer = new TileLayer({
       source: new OSM(),
     });
-    // const TonerLayer = new TileLayer({
-    //   source: new Stamen({
-    //     layer: "toner-lite",
-    //   }),
-    // });
     const SeaMapLayer = new TileLayer({
       source: new OSM({
         opaque: false,
