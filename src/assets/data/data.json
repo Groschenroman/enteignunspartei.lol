@@ -40,7 +40,7 @@
             "B14/B311",
             "B463"
           ],
-          "parties": ["Bündnis 90/Grüne", "Union (CDU/CSU)"]
+          "coalitionParties": ["Bündnis 90/Grüne", "Union (CDU/CSU)"]
         }
       ]
     },
@@ -84,7 +84,7 @@
             "B299/B304",
             "B27"
           ],
-          "parties": ["Union (CDU/CSU)", "Freie Wähler"]
+          "coalitionParties": ["Union (CDU/CSU)", "Freie Wähler"]
         }
       ]
     },
@@ -129,7 +129,7 @@
             }
           ],
           "affected": ["A 100", "A 113"],
-          "parties": ["SPD", "Die Linke", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Die Linke", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -195,7 +195,7 @@
             "B96a",
             "B101n"
           ],
-          "parties": ["SPD", "Union (CDU/CSU)", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -233,13 +233,13 @@
               "validity": "in 2020"
             },
             {
-              "amount": 0.5,
+              "amount": 0,
               "amountNote": "ggfs. 1",
               "status": "planned",
               "validity": "für 2021–2024"
             }
           ],
-          "parties": ["SPD", "Bündnis 90/Grüne", "Die Linke"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "Die Linke"]
         }
       ]
     },
@@ -282,7 +282,7 @@
               "validity": "für 2021–2024"
             }
           ],
-          "parties": ["SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -326,7 +326,7 @@
             }
           ],
           "affected": ["B49"],
-          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -370,7 +370,7 @@
             }
           ],
           "affected": ["A 14"],
-          "parties": ["SPD", "Union (CDU/CSU)"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)"]
         }
       ]
     },
@@ -418,14 +418,14 @@
               "validity": "in 2020"
             },
             {
-              "amount": -1,
+              "amount": 0,
               "amountNote": "Prognose nicht möglich",
               "status": "planned",
               "validity": "für 2021–2024"
             }
           ],
           "affected": ["A 7", "B51", "B211", "B214"],
-          "parties": ["SPD", "Union (CDU/CSU)"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)"]
         }
       ]
     },
@@ -469,7 +469,7 @@
             }
           ],
           "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"],
-          "parties": ["Union (CDU/CSU)", "FDP"]
+          "coalitionParties": ["Union (CDU/CSU)", "FDP"]
         }
       ]
     },
@@ -503,7 +503,7 @@
             }
           ],
           "affected": ["B50/B327", "B50 (neu)", "B420", "B417"],
-          "parties": ["SPD", "Bündnis 90/Grüne", "FDP"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "FDP"]
         }
       ]
     },
@@ -547,7 +547,7 @@
             }
           ],
           "affected": ["B423"],
-          "parties": ["Union (CDU/CSU)", "SPD"]
+          "coalitionParties": ["Union (CDU/CSU)", "SPD"]
         }
       ]
     },
@@ -614,7 +614,7 @@
             "B174",
             "B186"
           ],
-          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD"]
         }
       ]
     },
@@ -658,7 +658,7 @@
             }
           ],
           "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"],
-          "parties": ["Union (CDU/CSU)", "SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Union (CDU/CSU)", "SPD", "Bündnis 90/Grüne"]
         }
       ]
     },
@@ -696,14 +696,14 @@
               "validity": "in 2020"
             },
             {
-              "amount": -1,
+              "amount": 0,
               "amountNote": "Keine Angabe möglich",
               "status": "planned",
               "validity": "für 2021–2024"
             }
           ],
           "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"],
-          "parties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "FDP"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "FDP"]
         }
       ]
     },
@@ -747,7 +747,7 @@
             }
           ],
           "affected": ["A 71", "B88"],
-          "parties": ["Die Linke", "SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Die Linke", "SPD", "Bündnis 90/Grüne"]
         }
       ]
     }
