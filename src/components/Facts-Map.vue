@@ -148,8 +148,20 @@
   </dl>
   <div class="text-center text-base text-gray-500 mt-10">
     <div class="text-gray-700 mb-2">
-      <i class="fa fa-exclamation-circle text-gray-dark mr-2"></i
-      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum
+      <i class="fa fa-exclamation-circle text-gray-700 mr-2"></i><b>Bremen: </b>
+      <a
+        href="/Antwort-BMVI-Enteignungen-2020.pdf"
+        target="_blank"
+        title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
+        class="text-primary underline hover:no-underline"
+        download
+        >Laut BMVI</a
+      >
+      wurde "ggfs. eine geplant", was hier als
+      <code>0</code> Enteignungen gewertet wird.
+      <br />
+      <i class="fa fa-exclamation-circle text-gray-700 mr-2"></i
+      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
     </div>
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
@@ -232,7 +244,7 @@ export default class FactsMap extends Vue {
       // data has to be an array of numbers (prerequisite of the map chart library)
       const data = feature.get("data").flatMap((action: IAction) => {
         const { amount } = action;
-        if (amount && amount > -1) {
+        if (amount && amount > 0.5) {
           return amount;
         }
         return 0;
