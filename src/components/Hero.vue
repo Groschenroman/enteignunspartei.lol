@@ -259,7 +259,7 @@ export default class Hero extends Vue {
     this.$nextTick(() => {
       setTimeout(() => {
         this.isMounted = true;
-      }, 700);
+      }, 600);
 
       // Make WHDG logo sticky when overlapping CDU
       this.observeStickyHeaderChanges(
