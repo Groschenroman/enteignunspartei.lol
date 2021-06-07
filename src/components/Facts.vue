@@ -114,9 +114,9 @@ import { Options, Vue } from "vue-class-component";
 import { defineAsyncComponent } from "vue";
 // Custom stuff
 import { IState } from "src/interfaces/state.interface";
-import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interface";
-import { IAnnualStateActions } from "src/interfaces/annual-state-actions.interface";
-import { IAction } from "src/interfaces/action.interface";
+import { IAnnualTotalExpropriations } from "src/interfaces/annual-total-expropriations.interface";
+import { IStateExpropriationsByYear } from "src/interfaces/state-expropriations-by-year.interface";
+import { IExpropriation } from "src/interfaces/expropriation.interface";
 
 const FactsChart = defineAsyncComponent(
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -145,12 +145,12 @@ const FactsParties = defineAsyncComponent(
 export default class Facts extends Vue {
   // Statistical data
   states!: IState[];
-  annualTotals!: IAnnualTotalActions[];
+  annualTotals!: IAnnualTotalExpropriations[];
   totalsByState: { [key: string]: number } = {};
 
   public get annualTotalsNumber(): number {
     return this.annualTotals
-      ?.map((annualTotal: IAnnualTotalActions) => annualTotal.total)
+      ?.map((annualTotal: IAnnualTotalExpropriations) => annualTotal.total)
       .reduce((totalsSum: number, currentTotal) => {
         return (totalsSum += currentTotal);
       }, 0);
@@ -158,10 +158,10 @@ export default class Facts extends Vue {
 
   public get annualTotalsAverage(): number {
     const amount = this.annualTotals?.map(
-      (annualTotal: IAnnualTotalActions) => annualTotal.total
+      (annualTotal: IAnnualTotalExpropriations) => annualTotal.total
     ).length;
     const sum = this.annualTotals?.reduce(
-      (totalsSum: number, currentTotal: IAnnualTotalActions) => {
+      (totalsSum: number, currentTotal: IAnnualTotalExpropriations) => {
         return (totalsSum += currentTotal.total);
       },
       0
@@ -173,15 +173,16 @@ export default class Facts extends Vue {
     if (this.states) {
       this.states.forEach((state: IState) => {
         const stateCode = state.code;
-        let actionByState: { [key: string]: number } = {};
-        const actions = state.annualActions
-          .filter((annualActions: IAnnualStateActions) =>
-            annualActions ? annualActions.year === 2020 : false
+        let expropriationByState: { [key: string]: number } = {};
+        const expropriations = state.expropriationsByYear
+          .filter((expropriationsByYear: IStateExpropriationsByYear) =>
+            expropriationsByYear ? expropriationsByYear.year === 2020 : false
           )
           .flatMap(
-            (annualActions: IAnnualStateActions) => annualActions.actions
+            (expropriationsByYear: IStateExpropriationsByYear) =>
+              expropriationsByYear.expropriations
           )
-          .reduce((total: number, currentAction: IAction) => {
+          .reduce((total: number, currentAction: IExpropriation) => {
             if (
               currentAction &&
               currentAction.amount &&
@@ -196,8 +197,8 @@ export default class Facts extends Vue {
               return total;
             }
           }, 0);
-        actionByState[`${stateCode}`] = actions;
-        this.totalsByState = { ...this.totalsByState, ...actionByState };
+        expropriationByState[`${stateCode}`] = expropriations;
+        this.totalsByState = { ...this.totalsByState, ...expropriationByState };
       });
     }
   }

@@ -1,4 +1,4 @@
-export enum ActionStatus {
+export enum Status {
   ONGOING = "ongoing",
   FINISHED = "finished",
   NEW = "new",

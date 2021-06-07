@@ -29,7 +29,7 @@ import {
   ColumnChartOptions,
   BoxSeriesData,
 } from "@toast-ui/chart";
-import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interface";
+import { IAnnualTotalExpropriations } from "src/interfaces/annual-total-expropriations.interface";
 
 @Options({
   props: {
@@ -37,7 +37,7 @@ import { IAnnualTotalActions } from "src/interfaces/annual-total-actions.interfa
   },
 })
 export default class FactsChart extends Vue {
-  annualTotals!: IAnnualTotalActions[];
+  annualTotals!: IAnnualTotalExpropriations[];
   chart!: ColumnChart;
 
   mounted(): void {
@@ -50,10 +50,10 @@ export default class FactsChart extends Vue {
 
   public get annualTotalsAverage(): number {
     const amount = this.annualTotals?.map(
-      (annualTotal: IAnnualTotalActions) => annualTotal.total
+      (annualTotal: IAnnualTotalExpropriations) => annualTotal.total
     ).length;
     const sum = this.annualTotals?.reduce(
-      (totalsSum: number, currentTotal: IAnnualTotalActions) => {
+      (totalsSum: number, currentTotal: IAnnualTotalExpropriations) => {
         return (totalsSum += currentTotal.total);
       },
       0
@@ -64,18 +64,18 @@ export default class FactsChart extends Vue {
   private initChart(): void {
     const el = document.getElementById("column-chart") as HTMLElement;
     const categories = this.annualTotals?.map(
-      (annualTotal: IAnnualTotalActions) => `${annualTotal.year}`
+      (annualTotal: IAnnualTotalExpropriations) => `${annualTotal.year}`
     );
     const finished = {
       name: "Abgeschlossen",
       data: this.annualTotals?.map(
-        (annualTotal: IAnnualTotalActions) => annualTotal.finished
+        (annualTotal: IAnnualTotalExpropriations) => annualTotal.finished
       ),
     };
     const ongoing = {
       name: "Nicht abgeschlossen",
       data: this.annualTotals?.map(
-        (annualTotal: IAnnualTotalActions) => annualTotal.ongoing
+        (annualTotal: IAnnualTotalExpropriations) => annualTotal.ongoing
       ),
     };
     const series = [finished, ongoing];

@@ -4,10 +4,10 @@
       "name": "Baden-Württemberg",
       "code": "BW",
       "coordinates": [9.17702, 48.78232],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 12,
               "status": "ongoing",
@@ -48,10 +48,10 @@
       "name": "Bayern",
       "code": "BY",
       "coordinates": [11.42372, 48.76508],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 16,
               "status": "ongoing",
@@ -92,10 +92,10 @@
       "name": "Berlin",
       "code": "BE",
       "coordinates": [13.41053, 52.52437],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 3,
               "status": "ongoing",
@@ -106,7 +106,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 3,
               "status": "ongoing",
@@ -137,10 +137,10 @@
       "name": "Brandenburg",
       "code": "BB",
       "coordinates": [13.891171, 51.941077],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 19,
               "status": "ongoing",
@@ -150,7 +150,7 @@
         },
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 22,
               "status": "ongoing",
@@ -160,7 +160,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 18,
               "status": "ongoing",
@@ -203,10 +203,10 @@
       "name": "Bremen",
       "code": "HB",
       "coordinates": [8.80717, 53.07582],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -216,7 +216,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -247,10 +247,10 @@
       "name": "Hamburg",
       "code": "HH",
       "coordinates": [9.99302, 53.55073],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -260,7 +260,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -290,10 +290,10 @@
       "name": "Hessen",
       "code": "HE",
       "coordinates": [9.27082, 50.75185],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 3,
               "status": "ongoing",
@@ -303,7 +303,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 1,
               "status": "ongoing",
@@ -334,10 +334,10 @@
       "name": "Mecklenburg-Vorpommern",
       "code": "MV",
       "coordinates": [12.76539, 53.7399],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 1,
               "status": "ongoing",
@@ -347,7 +347,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -378,10 +378,10 @@
       "name": "Niedersachsen",
       "code": "NI",
       "coordinates": [9.682677, 52.554495],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 32,
               "status": "ongoing",
@@ -391,7 +391,7 @@
         },
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 7,
               "status": "ongoing",
@@ -401,7 +401,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 6,
               "status": "ongoing",
@@ -433,10 +433,10 @@
       "name": "Nordrhein-Westfalen",
       "code": "NW",
       "coordinates": [7.466, 51.51494],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 19,
               "status": "ongoing",
@@ -446,7 +446,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 12,
               "status": "ongoing",
@@ -477,10 +477,10 @@
       "name": "Rheinland-Pfalz",
       "code": "RP",
       "coordinates": [7.310417, 49.955139],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 5,
               "status": "ongoing",
@@ -511,10 +511,10 @@
       "name": "Saarland",
       "code": "SL",
       "coordinates": [6.878378, 49.37715],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -524,7 +524,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 1,
               "status": "ongoing",
@@ -555,10 +555,10 @@
       "name": "Sachsen",
       "code": "SN",
       "coordinates": [13.11672, 51.122932],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 61,
               "status": "ongoing",
@@ -568,7 +568,7 @@
         },
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 26,
               "status": "ongoing",
@@ -578,7 +578,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 23,
               "status": "ongoing",
@@ -622,10 +622,10 @@
       "name": "Sachsen-Anhalt",
       "code": "ST",
       "coordinates": [11.5790389, 51.8608995],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 29,
               "status": "ongoing",
@@ -635,7 +635,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 28,
               "status": "ongoing",
@@ -666,10 +666,10 @@
       "name": "Schleswig-Holstein",
       "code": "SH",
       "coordinates": [9.98195, 54.07477],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2019,
-          "actions": [
+          "expropriations": [
             {
               "amount": 5,
               "status": "ongoing",
@@ -679,7 +679,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 11,
               "status": "ongoing",
@@ -711,10 +711,10 @@
       "name": "Thüringen",
       "code": "TH",
       "coordinates": [10.95198, 50.84048],
-      "annualActions": [
+      "expropriationsByYear": [
         {
           "year": 2018,
-          "actions": [
+          "expropriations": [
             {
               "amount": 0,
               "status": "ongoing",
@@ -724,7 +724,7 @@
         },
         {
           "year": 2020,
-          "actions": [
+          "expropriations": [
             {
               "amount": 6,
               "status": "ongoing",

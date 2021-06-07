@@ -76,7 +76,7 @@ import Summary from "./components/Summary.vue";
 import * as data from "./assets/data/data.json";
 import { IDb } from "./interfaces/db.interface";
 import { IState } from "./interfaces/state.interface";
-import { IAnnualTotalActions } from "./interfaces/annual-total-actions.interface";
+import { IAnnualTotalActions } from "./interfaces/annual-total-expropriations.interface";
 
 @Options({
   components: {

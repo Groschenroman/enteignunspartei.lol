@@ -196,8 +196,8 @@ import Feature, { FeatureLike } from "ol/Feature";
 import Map from "ol/Map";
 import View from "ol/View";
 import { IState } from "src/interfaces/state.interface";
-import { IAnnualStateActions } from "src/interfaces/annual-state-actions.interface";
-import { IAction } from "src/interfaces/action.interface";
+import { IStateExpropriationsByYear } from "src/interfaces/state-expropriations-by-year.interface";
+import { IExpropriation } from "src/interfaces/expropriation.interface";
 
 @Options({
   props: {
@@ -242,13 +242,15 @@ export default class FactsMap extends Vue {
       // area proportional to data size: s=PI*r^2
       radius = 10 * Math.sqrt(feature.get("sum") / Math.PI);
       // data has to be an array of numbers (prerequisite of the map chart library)
-      const data = feature.get("data").flatMap((action: IAction) => {
-        const { amount } = action;
-        if (amount && amount > 0.5) {
-          return amount;
-        }
-        return 0;
-      });
+      const data = feature
+        .get("data")
+        .flatMap((expropriation: IExpropriation) => {
+          const { amount } = expropriation;
+          if (amount && amount > 0) {
+            return amount;
+          }
+          return 0;
+        });
       // Slightly increase radius on click
       radius *= selected ? 1.2 : 1;
 
@@ -281,13 +283,13 @@ export default class FactsMap extends Vue {
         const sum = feature.get("sum");
 
         let s = 0;
-        // `data` is an array with all action amounts (incl. `-1` and `0`)
+        // `data` is an array with all expropriation amounts (incl. `-1` and `0`)
         for (let i = 0; i < data.length; i++) {
           const amount = data[i] > -1 ? data[i] : 0;
           const a = ((2 * s + Math.ceil(amount)) / sum) * Math.PI - Math.PI / 2;
 
           if (amount > 0) {
-            // Find the matching action object by the array containing only the `amount` values
+            // Find the matching expropriation object by the array containing only the `amount` values
             let qualifier = "";
             switch (i) {
               case 0:
@@ -359,21 +361,25 @@ export default class FactsMap extends Vue {
     let features: Feature[] = [];
     if (this.states) {
       this.states.forEach((state: IState, i: number) => {
-        let data: IAction[] = [];
+        let data: IExpropriation[] = [];
         let sum = 0;
-        state.annualActions.forEach((stateActions: IAnnualStateActions) => {
-          if (stateActions.year === 2020) {
-            stateActions.actions.forEach((action: IAction) => {
-              if (action) {
-                data.push(action);
-                const { amount } = action;
-                if (amount && amount > -1) {
-                  sum += amount;
+        state.expropriationsByYear.forEach(
+          (stateExpropriations: IStateExpropriationsByYear) => {
+            if (stateExpropriations.year === 2020) {
+              stateExpropriations.expropriations.forEach(
+                (expropriation: IExpropriation) => {
+                  if (expropriation) {
+                    data.push(expropriation);
+                    const { amount } = expropriation;
+                    if (amount && amount > -1) {
+                      sum += amount;
+                    }
+                  }
                 }
-              }
-            });
+              );
+            }
           }
-        });
+        );
 
         features[i] = new Feature({
           geometry: new Point(fromLonLat(state.coordinates)),
