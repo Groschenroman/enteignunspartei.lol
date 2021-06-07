@@ -76,7 +76,7 @@ import Summary from "./components/Summary.vue";
 import * as data from "./assets/data/data.json";
 import { IDb } from "./interfaces/db.interface";
 import { IState } from "./interfaces/state.interface";
-import { IAnnualTotalActions } from "./interfaces/annual-total-expropriations.interface";
+import { IAnnualTotalExpropriations } from "./interfaces/annual-total-expropriations.interface";
 
 @Options({
   components: {
@@ -90,7 +90,7 @@ import { IAnnualTotalActions } from "./interfaces/annual-total-expropriations.in
 })
 export default class App extends Vue {
   states!: IState[];
-  annualTotals!: IAnnualTotalActions[];
+  annualTotals!: IAnnualTotalExpropriations[];
 
   created(): void {
     const { states, annualTotals } = data as IDb;
