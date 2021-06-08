@@ -26,6 +26,10 @@ import { BarChart, BarChartOptions, BoxSeriesData } from "@toast-ui/chart";
 import { IState } from "src/interfaces/state.interface";
 import { IStateExpropriationsByYear } from "src/interfaces/state-expropriations-by-year.interface";
 import { IExpropriation } from "src/interfaces/expropriation.interface";
+import {
+  BoxSeriesDataType,
+  BoxSeriesInput,
+} from "@toast-ui/chart/types/options";
 
 @Options({
   props: {
@@ -39,7 +43,7 @@ export default class FactsParties extends Vue {
   // Collection of state totals to be assigned to the federal ministry
   totalsByStateForFederalMinistry: { [key: string]: number } = {};
 
-  parties = ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD", "FDP"];
+  parties = ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD", "FDP", "Die Linke"];
   chartData = {
     categories: this.parties,
     series: [],
@@ -68,17 +72,13 @@ export default class FactsParties extends Vue {
             (expropriationsByYear: IStateExpropriationsByYear) =>
               expropriationsByYear.expropriations
           )
-          .reduce((total: number, currentAction: IExpropriation) => {
+          .reduce((total: number, currentExpropriation: IExpropriation) => {
             if (
-              currentAction &&
-              currentAction.amount &&
-              currentAction.amount > 0
+              currentExpropriation &&
+              !!currentExpropriation.amount &&
+              currentExpropriation.amount > 0
             ) {
-              if (currentAction.amount === 0.5) {
-                return (total += 1);
-              } else {
-                return (total += currentAction.amount);
-              }
+              return (total += currentExpropriation.amount);
             } else {
               return total;
             }
@@ -97,14 +97,14 @@ export default class FactsParties extends Vue {
   private setSeriesData(): void {
     this.states.forEach((state: IState) => {
       const dataArray = [] as number[];
-      const stateObj = { name: state.name, data: dataArray };
+      let stateObj = { name: state.name, data: dataArray };
       state.expropriationsByYear
         .filter(
           (expropriations: IStateExpropriationsByYear) =>
             expropriations.year === 2020
         )
         .forEach((expropriations: IStateExpropriationsByYear) => {
-          if (expropriations && expropriations.coalitionParties) {
+          if (expropriations && expropriations.ministryOfTransport) {
             for (let i = 0; i < this.parties.length; i++) {
               const total = this.totalsByState[state.name];
               const affectedStreets = expropriations.affected
@@ -115,8 +115,10 @@ export default class FactsParties extends Vue {
                     street.toLowerCase().startsWith("a")
                   ).length
                 : 0;
-              const affectedBundesstrassen = affectedStreets
-                ? affectedStreets - affectedAutobahnen
+              const affectedBundesstrassen = expropriations.affected
+                ? expropriations.affected.filter((street: string) =>
+                    street.toLowerCase().startsWith("b")
+                  ).length
                 : 0;
 
               // If *all* affected streets were Autobahnen
@@ -137,7 +139,7 @@ export default class FactsParties extends Vue {
               else if (
                 affectedStreets > 0 &&
                 affectedStreets === affectedBundesstrassen &&
-                expropriations.coalitionParties.includes(this.parties[i])
+                expropriations.ministryOfTransport === this.parties[i]
               ) {
                 stateObj.data[i] = total;
               }
@@ -170,30 +172,40 @@ export default class FactsParties extends Vue {
                 // If each amount of both street types is identical
                 // we distribute both equally to the federal and the state ministry
                 // with assigning mathematical overflow to the state ministry
+                // This is only the case in Thüringen (no need for complex calculations)
                 else {
-                  const result = (total / affectedStreets) >> 0;
-                  console.log(
-                    `Enteignungen: ${total}, Straßen: ${affectedStreets}\nDivident: ${result}, verbleibend: ${
-                      total % affectedStreets
-                    }`
-                  );
+                  const equalShare = total / affectedStreets;
+                  this.totalsByStateForFederalMinistry[state.name] = equalShare;
+                  stateObj.data[i] = equalShare;
                 }
-              } else {
-                stateObj.data[i] = 0;
               }
             }
           }
         });
       this.chartData.series = [...this.chartData.series, stateObj];
     });
+
     // Sum up all state totals to be assigned to the federal ministry
     const federalTotals = Object.values(
       this.totalsByStateForFederalMinistry
     ).reduce((accumulator, current) => (accumulator += current));
+
+    // Remove all states that have no expropriations at all
+    // OR had only expropriations to be assigned to the federal ministry
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    this.chartData.series = this.chartData.series.filter((stateObj: any) => {
+      return (
+        stateObj.data &&
+        stateObj.data.length &&
+        stateObj.data.reduce((a: number, b: number) => a + b) > 0
+      );
+    }) as BoxSeriesInput<BoxSeriesDataType>[];
+
+    // Final chart series data
     this.chartData.series = [
       {
         name: "Bundesebene (Autobahnen)",
-        data: [federalTotals, 0, 0, 0],
+        data: [federalTotals, 0, 0, 0, 0],
       },
       ...this.chartData.series,
     ];
