@@ -1,6 +1,7 @@
 <template>
   <h4 class="font-semibold text-2xl mt-12">
-    Enteignungen im Jahr 2020 nach beteiligten Parteien
+    Enteignungen im Jahr 2020 nach <dfn>beteiligten Parteien</dfn>
+    <i class="fas fa-question-circle text-gray-400 text-xl ml-1.5"></i>
   </h4>
   <div id="bar-chart" style="height: 80vh; width: 90vw"></div>
   <div class="text-center text-base text-gray-500">
@@ -38,14 +39,7 @@ export default class FactsParties extends Vue {
   // Collection of state totals to be assigned to the federal ministry
   totalsByStateForFederalMinistry: { [key: string]: number } = {};
 
-  parties = [
-    "Union (CDU/CSU)",
-    "Bündnis 90/Grüne",
-    "SPD",
-    "FDP",
-    "Freie Wähler",
-    "Die Linke",
-  ];
+  parties = ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD", "FDP"];
   chartData = {
     categories: this.parties,
     series: [],
@@ -154,13 +148,36 @@ export default class FactsParties extends Vue {
                 affectedStreets > 0 &&
                 affectedAutobahnen > 0 &&
                 affectedBundesstrassen > 0 &&
-                expropriations.coalitionParties.includes(this.parties[i])
+                expropriations.ministryOfTransport === this.parties[i]
               ) {
                 // If more then half of the affected streets were Bundesstraßen
                 // we count only 1 expropriation per Autobahn (conservative calculation)
-                this.totalsByStateForFederalMinistry[state.name] =
-                  affectedAutobahnen; // 1 expropriation per Autobahn
-                stateObj.data[i] = total - affectedAutobahnen;
+                // and the rest of the expropriations is assigned to the responsible
+                // ministry of transport running party
+                if (affectedBundesstrassen > affectedAutobahnen) {
+                  this.totalsByStateForFederalMinistry[state.name] =
+                    affectedAutobahnen; // 1 expropriation per Autobahn
+                  stateObj.data[i] = total - affectedAutobahnen;
+                }
+                // If more then half of the affected streets were Autobahnen
+                // we count only 1 expropriation per Bundesstraße (assigned to the ministry of transport party)
+                // and the rest of the expropriations is assigned to the federal ministry
+                else if (affectedAutobahnen > affectedBundesstrassen) {
+                  stateObj.data[i] = affectedBundesstrassen; // 1 expropriation per Bundestraße
+                  this.totalsByStateForFederalMinistry[state.name] =
+                    total - affectedBundesstrassen;
+                }
+                // If each amount of both street types is identical
+                // we distribute both equally to the federal and the state ministry
+                // with assigning mathematical overflow to the state ministry
+                else {
+                  const result = (total / affectedStreets) >> 0;
+                  console.log(
+                    `Enteignungen: ${total}, Straßen: ${affectedStreets}\nDivident: ${result}, verbleibend: ${
+                      total % affectedStreets
+                    }`
+                  );
+                }
               } else {
                 stateObj.data[i] = 0;
               }
@@ -176,7 +193,7 @@ export default class FactsParties extends Vue {
     this.chartData.series = [
       {
         name: "Bundesebene (Autobahnen)",
-        data: [federalTotals, 0, 0, 0, 0, 0],
+        data: [federalTotals, 0, 0, 0],
       },
       ...this.chartData.series,
     ];
@@ -261,6 +278,12 @@ export default class FactsParties extends Vue {
 </script>
 
 <style scoped>
+dfn {
+  @apply not-italic;
+  @apply border-b;
+  @apply border-dashed;
+  @apply border-gray-400;
+}
 #bar-chart {
   @apply container;
   @apply mx-auto;
