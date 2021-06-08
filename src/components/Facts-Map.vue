@@ -307,8 +307,7 @@ export default class FactsMap extends Vue {
                 break;
             }
             // Label text per pie part
-            const text =
-              amount === 0.5 ? `1 geplant` : `${amount} ${qualifier}`;
+            const text = `${amount} ${qualifier}`;
             style.push(
               new Style({
                 text: new Text({
@@ -351,7 +350,10 @@ export default class FactsMap extends Vue {
         zoom: this.vw <= 768 && this.vh > this.vw ? 5.6 : 6.4,
         maxZoom: 8,
       }),
-      interactions: interactionDefaults({ mouseWheelZoom: false }),
+      interactions: interactionDefaults({
+        mouseWheelZoom: false,
+        dragPan: false,
+      }),
     });
 
     let features: Feature[] = [];
