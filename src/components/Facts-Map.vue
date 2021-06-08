@@ -148,7 +148,8 @@
   </dl>
   <div class="text-center text-base text-gray-500 mt-10">
     <div class="text-gray-700 mb-2">
-      <i class="fa fa-exclamation-circle text-gray-700 mr-2"></i><b>Bremen: </b>
+      <i class="fas fa-exclamation-circle text-gray-700 mr-1.5"></i
+      ><b>Bremen: </b>
       <a
         href="/Antwort-BMVI-Enteignungen-2020.pdf"
         target="_blank"
@@ -160,7 +161,7 @@
       wurde "ggfs. eine geplant", was hier als
       <code>0</code> Enteignungen gewertet wird.
       <br />
-      <i class="fa fa-exclamation-circle text-gray-700 mr-2"></i
+      <i class="fas fa-exclamation-circle text-gray-700 mr-1.5"></i
       ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
     </div>
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
