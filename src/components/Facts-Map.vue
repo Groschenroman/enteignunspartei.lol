@@ -171,7 +171,10 @@
         </li>
         <li>
           <b>Bremen: </b>
-          Laut BMVI wurde "ggfs. eine [Enteignung – <i>Anm. v. WHDG</i>]
+          Laut BMVI wurde "ggfs. eine
+          <span class="font-extralight"
+            >[Enteignung – <i>Anm. v. WHDG</i>]</span
+          >
           geplant", was hier als <code>0</code> Enteignungen gewertet wird.
         </li>
       </ul>
