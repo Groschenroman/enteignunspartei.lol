@@ -20,7 +20,7 @@
           Verrecken nicht für Mieter*innen gelten lassen. Deshalb bedient sie
           sich eines
           <a
-            href="https://twitter.com/HohoholdenK/status/1384206557844426753/photo/1"
+            href="https://pbs.twimg.com/media/EzWwhbwUYAwhPbb?format=jpg"
             target="_blank"
             title="Flugblatt der Berliner CDU-Fraktion"
             class="text-primary underline hover:no-underline"
