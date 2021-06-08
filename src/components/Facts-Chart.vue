@@ -6,7 +6,9 @@
     im Rahmen des Baus von Autobahnen und Bundesstraßen
   </p>
   <div id="column-chart" style="height: 70vh; width: 59vw"></div>
-  <div class="text-center text-base text-gray-500">
+  <div
+    class="text-center text-base text-gray-500 border-b border-gray-300 pb-12"
+  >
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a

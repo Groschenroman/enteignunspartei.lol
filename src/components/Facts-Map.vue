@@ -147,23 +147,6 @@
     </div>
   </dl>
   <div class="text-center text-base text-gray-500 mt-10">
-    <div class="text-gray-700 mb-2">
-      <i class="fas fa-exclamation-circle text-gray-700 mr-1.5"></i
-      ><b>Bremen: </b>
-      <a
-        href="/Antwort-BMVI-Enteignungen-2020.pdf"
-        target="_blank"
-        title="Auflistung des BMVI über Enteignungsverfahren in Deutschland 2020 nach Bundesländern"
-        class="text-primary underline hover:no-underline"
-        download
-        >Laut BMVI</a
-      >
-      wurde "ggfs. eine geplant", was hier als
-      <code>0</code> Enteignungen gewertet wird.
-      <br />
-      <i class="fas fa-exclamation-circle text-gray-700 mr-1.5"></i
-      ><b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
-    </div>
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
@@ -175,6 +158,24 @@
         >PDF Download</a
       >)</span
     >
+  </div>
+  <div class="border-b border-gray-300 text-gray-500 text-xs pb-12 mt-8">
+    <div class="max-w-max mx-auto">
+      <div class="text-center text-sm mb-2">
+        <i class="fas fa-info-circle mr-1.5"></i>
+        <b>Hinweise</b>
+      </div>
+      <ul class="whitespace-normal">
+        <li class="mb-1">
+          <b>Hamburg:</b> Keine Enteignungsverfahren im betreffenden Zeitraum.
+        </li>
+        <li>
+          <b>Bremen: </b>
+          Laut BMVI wurde "ggfs. eine [Enteignung – <i>Anm. v. WHDG</i>]
+          geplant", was hier als <code>0</code> Enteignungen gewertet wird.
+        </li>
+      </ul>
+    </div>
   </div>
 </template>
 
