@@ -4,7 +4,7 @@
     class="
       w-screen
       bg-bottom bg-cover
-      md:bg-fixed
+      xl:bg-fixed
       bg-no-repeat
       flex flex-col
       justify-between
