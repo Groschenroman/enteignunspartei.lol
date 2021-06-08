@@ -35,7 +35,7 @@
           Daraus geht folglich nicht immer eindeutig hervor, wieviele
           Enteignungen für welchen Typ von Straße vorgenommen wurden. Bei
           Bundesländern, in denen sowohl Autobahnen als auch Bundesstraßen
-          betroffen waren, sind wir daher wie folgt verfahren.
+          betroffen waren, sind wir daher wie folgt verfahren:
         </li>
         <li class="mb-2">
           Wenn die Enteignungen eines Bundeslands auf gleich viele Autobahnen
