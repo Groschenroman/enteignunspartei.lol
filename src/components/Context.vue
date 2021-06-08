@@ -90,6 +90,7 @@
                 ><a
                   href="https://www.gesetze-im-internet.de/gg/art_14.html"
                   target="_blank"
+                  class="text-primary underline hover:no-underline"
                   >Gesetze im Internet | Bundesamt für Justiz</a
                 ></cite
               >
@@ -165,6 +166,7 @@
                 ><a
                   href="https://www.gesetze-im-internet.de/fstrg/__19.html"
                   target="_blank"
+                  class="text-primary underline hover:no-underline"
                   >Gesetze im Internet | Bundesamt für Justiz</a
                 ></cite
               >
@@ -246,6 +248,7 @@
                 ><a
                   href="https://www.gesetze-im-internet.de/gg/art_15.html"
                   target="_blank"
+                  class="text-primary underline hover:no-underline"
                   >Gesetze im Internet | Bundesamt für Justiz</a
                 ></cite
               >
