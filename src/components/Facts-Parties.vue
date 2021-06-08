@@ -1,10 +1,9 @@
 <template>
   <h4 class="font-semibold text-2xl mt-12">
-    Enteignungen im Jahr 2020 nach <dfn>beteiligten Parteien</dfn>
-    <i class="fas fa-question-circle text-gray-400 text-xl ml-1.5"></i>
+    Enteignungen im Jahr 2020 nach verantwortlichen Parteien
   </h4>
   <div id="bar-chart" style="height: 80vh; width: 90vw"></div>
-  <div class="text-center text-base text-gray-500">
+  <div class="text-center text-base text-gray-500 mt-4">
     Quelle: Bundesministerium für Verkehr und digitale Infrastruktur
     <span class="whitespace-nowrap"
       >(<a
@@ -16,6 +15,50 @@
         >PDF Download</a
       >)</span
     >
+  </div>
+  <div class="text-gray-500 text-xs mt-8">
+    <div class="max-w-max mx-auto fade-overlay">
+      <div class="text-center text-sm mb-2">
+        <i class="fas fa-info-circle mr-1.5"></i>
+        <b>Hinweise</b>
+      </div>
+      <ul class="whitespace-normal small-print">
+        <li class="mb-2">
+          Enteignungen wurden einer Partei zugeordnet, wenn sie das für den
+          jeweiligen Straßenbau zuständige Ministerium führt. Für Autobahnen ist
+          das Bundesverkehrsministerium (BMVI) zuständig, für Bundesstraßen die
+          jeweiligen Landesministerien.
+        </li>
+        <li class="mb-2">
+          Die Antwort des BMVI enthält pro Bundesland jeweils die Anzahl an
+          Enteignungen sowie die betroffenen Straßen ("A 100", "B207", etc.).
+          Daraus geht folglich nicht immer eindeutig hervor, wieviele
+          Enteignungen für welchen Typ von Straße vorgenommen wurden. Bei
+          Bundesländern, in denen sowohl Autobahnen als auch Bundesstraßen
+          betroffen waren, sind wir daher wie folgt verfahren.
+        </li>
+        <li class="mb-2">
+          Wenn die Enteignungen eines Bundeslands auf gleich viele Autobahnen
+          und Bundesstraßen entfielen, wurden dem Land und dem Bund jeweils die
+          gleichen Anteile zugeordnet. Bei einem ungleichen Verhältnis wurde
+          davon ausgegangen, dass auf den zahlreicher vertretenen Straßentypus
+          auch mehr Enteignungen entfielen. In diesem Fall wurde den Straßen des
+          weniger oft betroffenen Typs jeweils eine Enteignung zugeschrieben und
+          den anderen der verbleibende Rest.
+        </li>
+        <li class="mb-2 md:mb-0">
+          Die Stadtstaaten Bremen und Hamburg führten 2020 keinerlei
+          Enteignungen durch und finden in der obigen Legende daher keine
+          Erwähnung. In Berlin und Mecklenburg-Vorpommern fanden sämtliche
+          Enteignungensverfahren für den Bau von Autobahnen statt, sodass deren
+          Zahl vollständig in den Bereich "Bundesebene (Autobahnen)" einfloss.
+        </li>
+        <hr
+          class="mt-5 md:mt-0 md:hidden mx-auto border-gray-600 border-dotted"
+          width="75"
+        />
+      </ul>
+    </div>
   </div>
 </template>
 
@@ -225,7 +268,7 @@ export default class FactsParties extends Vue {
         },
         dataLabels: {
           visible: true,
-          formatter: () => ``,
+          formatter: (value) => `${value && value > 0 ? value : ""}`,
           anchor: "center",
           stackTotal: {
             visible: true,
@@ -270,6 +313,11 @@ export default class FactsParties extends Vue {
               exportMenu: {
                 visible: false,
               },
+              series: {
+                dataLabels: {
+                  visible: false,
+                },
+              },
             },
           },
         ],
@@ -290,12 +338,6 @@ export default class FactsParties extends Vue {
 </script>
 
 <style scoped>
-dfn {
-  @apply not-italic;
-  @apply border-b;
-  @apply border-dashed;
-  @apply border-gray-400;
-}
 #bar-chart {
   @apply container;
   @apply mx-auto;
@@ -328,6 +370,51 @@ dfn {
 @media screen and (min-width: 1749px) {
   #bar-chart {
     width: 55vw !important;
+  }
+}
+
+.small-print {
+  @apply overflow-y-scroll;
+  @apply px-1;
+  padding-bottom: 12vh;
+  max-height: 30vh;
+}
+.fade-overlay {
+  @apply relative;
+}
+.fade-overlay::after {
+  content: "";
+  height: 15vh;
+  @apply absolute;
+  @apply inset-x-0;
+  @apply bottom-0;
+  @apply z-10;
+  @apply bg-gradient-to-t;
+  @apply from-white;
+  @apply select-none;
+}
+@screen sm {
+  .small-print {
+    max-height: 15vh;
+    padding-bottom: 5.5vh;
+  }
+  .fade-overlay::after {
+    height: 7vh;
+  }
+}
+
+@screen md {
+  .small-print {
+    @apply overflow-y-auto;
+    @apply px-0;
+    @apply pb-0;
+    max-height: unset;
+  }
+  .fade-overlay::after {
+    display: none;
+    width: 0;
+    height: 0;
+    opacity: 0;
   }
 }
 </style>
