@@ -40,7 +40,8 @@
             "B14/B311",
             "B463"
           ],
-          "coalitionParties": ["Bündnis 90/Grüne", "Union (CDU/CSU)"]
+          "coalitionParties": ["Bündnis 90/Grüne", "Union (CDU/CSU)"],
+          "ministryOfTransport": "Bündnis 90/Grüne"
         }
       ]
     },
@@ -84,7 +85,8 @@
             "B299/B304",
             "B27"
           ],
-          "coalitionParties": ["Union (CDU/CSU)", "Freie Wähler"]
+          "coalitionParties": ["Union (CDU/CSU)", "Freie Wähler"],
+          "ministryOfTransport": "Union (CDU/CSU)"
         }
       ]
     },
@@ -129,7 +131,8 @@
             }
           ],
           "affected": ["A 100", "A 113"],
-          "coalitionParties": ["SPD", "Die Linke", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Die Linke", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Bündnis 90/Grüne"
         }
       ]
     },
@@ -195,7 +198,8 @@
             "B96a",
             "B101n"
           ],
-          "coalitionParties": ["SPD", "Union (CDU/CSU)", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Union (CDU/CSU)"
         }
       ]
     },
@@ -239,7 +243,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "Die Linke"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "Die Linke"],
+          "ministryOfTransport": "Bündnis 90/Grüne"
         }
       ]
     },
@@ -282,7 +287,8 @@
               "validity": "für 2021–2024"
             }
           ],
-          "coalitionParties": ["SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Bündnis 90/Grüne"
         }
       ]
     },
@@ -326,7 +332,8 @@
             }
           ],
           "affected": ["B49"],
-          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Bündnis 90/Grüne"
         }
       ]
     },
@@ -370,7 +377,8 @@
             }
           ],
           "affected": ["A 14"],
-          "coalitionParties": ["SPD", "Union (CDU/CSU)"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)"],
+          "ministryOfTransport": "SPD"
         }
       ]
     },
@@ -425,7 +433,8 @@
             }
           ],
           "affected": ["A 7", "B51", "B211", "B214"],
-          "coalitionParties": ["SPD", "Union (CDU/CSU)"]
+          "coalitionParties": ["SPD", "Union (CDU/CSU)"],
+          "ministryOfTransport": "Union (CDU/CSU)"
         }
       ]
     },
@@ -469,7 +478,8 @@
             }
           ],
           "affected": ["A1", "A3", "A4", "A44", "A57", "A61", "B58", "B265"],
-          "coalitionParties": ["Union (CDU/CSU)", "FDP"]
+          "coalitionParties": ["Union (CDU/CSU)", "FDP"],
+          "ministryOfTransport": "Union (CDU/CSU)"
         }
       ]
     },
@@ -503,7 +513,8 @@
             }
           ],
           "affected": ["B50/B327", "B50 (neu)", "B420", "B417"],
-          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "FDP"]
+          "coalitionParties": ["SPD", "Bündnis 90/Grüne", "FDP"],
+          "ministryOfTransport": "FDP"
         }
       ]
     },
@@ -547,7 +558,8 @@
             }
           ],
           "affected": ["B423"],
-          "coalitionParties": ["Union (CDU/CSU)", "SPD"]
+          "coalitionParties": ["Union (CDU/CSU)", "SPD"],
+          "ministryOfTransport": "SPD"
         }
       ]
     },
@@ -614,7 +626,8 @@
             "B174",
             "B186"
           ],
-          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "SPD"],
+          "ministryOfTransport": "SPD"
         }
       ]
     },
@@ -658,7 +671,8 @@
             }
           ],
           "affected": ["A 2", "A 14", "B2n", "B71", "B88", "B176", "B180n"],
-          "coalitionParties": ["Union (CDU/CSU)", "SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Union (CDU/CSU)", "SPD", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Union (CDU/CSU)"
         }
       ]
     },
@@ -703,7 +717,8 @@
             }
           ],
           "affected": ["A 1", "A 7", "B206", "B208", "B209", "B207"],
-          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "FDP"]
+          "coalitionParties": ["Union (CDU/CSU)", "Bündnis 90/Grüne", "FDP"],
+          "ministryOfTransport": "FDP"
         }
       ]
     },
@@ -747,7 +762,8 @@
             }
           ],
           "affected": ["A 71", "B88"],
-          "coalitionParties": ["Die Linke", "SPD", "Bündnis 90/Grüne"]
+          "coalitionParties": ["Die Linke", "SPD", "Bündnis 90/Grüne"],
+          "ministryOfTransport": "Die Linke"
         }
       ]
     }
