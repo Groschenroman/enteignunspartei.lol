@@ -145,21 +145,33 @@
               </span>
               <ol class="ml-4 list-decimal">
                 <li>
-                  Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und
-                  Schranken werden durch die Gesetze bestimmt.
+                  Die Träger der Straßenbaulast der Bundesfernstraßen haben zur
+                  Erfüllung ihrer Aufgaben das Enteignungsrecht. Die Enteignung
+                  ist zulässig, soweit sie zur Unterhaltung oder Ausführung
+                  eines nach § 17 Absatz 1 festgestellten oder genehmigten
+                  Bauvorhabens notwendig ist. Einer weiteren Feststellung der
+                  Zulässigkeit der Enteignung bedarf es nicht.
                 </li>
                 <li>
-                  Eigentum verpflichtet. Sein Gebrauch soll zugleich dem Wohle
-                  der Allgemeinheit dienen.
+                  Der festgestellte oder genehmigte Plan ist dem
+                  Enteignungsverfahren zugrunde zu legen und für die
+                  Enteignungsbehörde bindend.
                 </li>
                 <li>
-                  Eine Enteignung ist nur zum Wohle der Allgemeinheit zulässig.
-                  Sie darf nur durch Gesetz oder auf Grund eines Gesetzes
-                  erfolgen, das Art und Ausmaß der Entschädigung regelt. Die
-                  Entschädigung ist unter gerechter Abwägung der Interessen der
-                  Allgemeinheit und der Beteiligten zu bestimmen. Wegen der Höhe
-                  der Entschädigung steht im Streitfalle der Rechtsweg vor den
-                  ordentlichen Gerichten offen.
+                  Hat sich ein Beteiligter mit der Übertragung oder Beschränkung
+                  des Eigentums oder eines anderen Rechts schriftlich
+                  einverstanden erklärt, kann das Entschädigungsverfahren
+                  unmittelbar durchgeführt werden.
+                </li>
+                <li>
+                  Die Absätze 1, 2 und 2a gelten für die in § 17f genannten
+                  Anlagen entsprechend.
+                </li>
+                <li>(weggefallen)</li>
+                <li>(weggefallen)</li>
+                <li>
+                  Im Übrigen gelten die für öffentliche Straßen geltenden
+                  Enteignungsgesetze der Länder.
                 </li>
               </ol>
               <cite class="block mt-2 cursor-pointer text-blue-900"
