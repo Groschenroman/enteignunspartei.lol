@@ -38,8 +38,9 @@
           >
         </p>
         <p class="mt-12">
-          Laut einer Antwort, die das Bundesverkehrsministerium im August
-          vergangenen Jahres auf eine Kleine Anfrage im Haushaltsausschuss gab,
+          Laut einer Antwort des Bundesministeriums für Verkehr und digitale
+          Infrastruktur auf eine entsprechende Berichtsanforderung des
+          Abgeordneten MdB Sven-Christian Kindler vom August vergangenen Jahres,
           fanden im Zeitraum von 2009 bis Mai 2020 bundesweit insgesamt
           {{ annualTotalsNumber }} Enteignungsverfahren im Zusammenhang mit dem
           Bau von Autobahnen und Bundesstraßen statt. Im Schnitt also
